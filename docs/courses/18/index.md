@@ -47,6 +47,8 @@ outline: [2, 3]
 
 有条件也可用国外工具：[ChatGPT](<https://chat.openai.com>) / [Gemini](<https://gemini.google.com>)等。
 
+> **AICodeWith 模型配置（可选）：**如果想让不同模型分别分析同一条待核查信息，可按[Chatbox 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/chatbox)配置多个模型，再逐个对比答案。需要联网核验时继续使用原搜索工具和原始来源；更换模型不等于获得联网能力或事实保证。
+
 ## **二、动手实操：一条可疑信息的四步核查**
 
 案例素材是一条看起来很专业的健康提醒，里面包含白皮书、数字、专家引语。跟着四步走一遍，你就能判断它能不能信、敢不敢转发。

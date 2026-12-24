@@ -19,6 +19,8 @@ outline: [2, 3]
 
 ## 二、第一种方式：WorkBuddy 内置资料库
 
+> **AICodeWith 模型配置（可选）：**WorkBuddy 可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置语言模型，用于问答和资料整理。其中 ima、企业微信等知识库连接器各有独立授权，模型 Key 不能代替连接器凭据。
+
 打开 WorkBuddy，建立知识库我推荐两种形式。第一种就是它自带的「资料库」功能：我们在任务中生成的一些资料、材料，全都汇总到这个位置，方便我们查找。
 
 点击搜索，可以筛选我们之前已经生成过的文件；这里也会按照文件类型来分类。

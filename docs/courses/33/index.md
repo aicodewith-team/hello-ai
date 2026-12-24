@@ -15,6 +15,8 @@ outline: [2, 3]
 | 查找选题 | 看热点、查原文与讨论、选内容角度 |
 | 使用结果 | 保存选题和资料 |
 
+> **AICodeWith 模型配置（可选）：**原演示用千问办公安装工具。若要让模型请求走 AICodeWith，可选择已配置自定义模型的 WorkBuddy（[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)）或[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)；依旧按 Agent Reach 和 TrendRadar 的官方说明安装，并分别验证 Skill/MCP 工具能否调用，再继续练习。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
+
 ## 第一步｜安装 Agent Reach
 
 ## 1. 打开 千问办公，新建任务
@@ -224,4 +226,4 @@ Agent Reach上一步的调研范围为无需登录的平台，如普通网页、
 
 熟悉主流程后，可以让 Agent Reach 增加自己经常使用的平台；给 TrendRadar 添加资讯订阅源、积累连续日期的数据，再练习周度比较。资讯订阅源（RSS）可以理解为网站提供的更新列表。
 
-想每天收到简报时，再配置定时运行与飞书等通知渠道。本机工具需要在约定时间实际运行才会产生新记录。TrendRadar 独立运行的 AI 筛选、分析和翻译需要另行配置模型接口，用量与费用以你选择的服务为准。
+想每天收到简报时，再配置定时运行与飞书等通知渠道。本机工具需要在约定时间实际运行才会产生新记录。TrendRadar 独立运行的 AI 筛选、分析和翻译需要另行配置模型接口，不能只在 Agent 内设置模型。若启用这些功能，按 [TrendRadar 官方 AI 模型配置](https://github.com/sansan0/TrendRadar/blob/master/README-EN.md) 配置 AICodeWith：先[创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)，在 `config/config.yaml` 的 `ai` 段设置 `model: "openai/<模型ID>"`（从[模型列表](https://aicodewith.ai/zh/models)复制支持 Chat Completions 的模型 ID），`api_base: "https://api.aicodewith.ai/v1"`；在对应部署环境的私有 `.env` 或 Secrets 设置 `AI_API_KEY`，不要写入仓库。先跑一次小型 AI 分析，并核对[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)再启用定时任务。搜索引擎 API 和通知渠道凭据仍分别配置；调用按用量计费。

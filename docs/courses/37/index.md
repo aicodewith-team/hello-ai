@@ -9,7 +9,7 @@ outline: [2, 3]
 
 - 能直接“够到”你本机的文件系统，
 - 生成完的 HTML 文件可以同步预览，
-- 而且整个开发过程的数据不出本机，
+- 生成的应用文件及本地任务数据可以保存在本机；接入云端 AI 模型时，发送给模型的提示词及授权材料会经过网络，
 - 灵犀可以在你完成应用之后帮你部署到线上，省去租服务器和部署的成本🤔
 
 体验最终效果：https://publish.lingxispace.cn/webpages/edb7d521b1d716ba
@@ -17,6 +17,8 @@ outline: [2, 3]
 最终成品下载：[suzy-2027.html](../../public/course-assets/37/suzy-2027.html)（下载后双击即可在浏览器中使用）
 
 在我的基础上直接修改：[个人工作台.zip](../../public/course-assets/37/个人工作台.zip)
+
+> **AICodeWith 模型配置（可选）：**本地迭代也可以使用[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)或[Claude Code 终端](https://docs.aicodewith.ai/zh/docs/claude-code-cli)，在独立项目目录中运行下面的提示词。已有配置建议备份后用[CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch)管理。AICodeWith 是联网模型服务，相关提示词和授权读取的内容可能发送给模型；不要将真实密钥写入最终静态 HTML。应用本身仍可本地运行，线上部署按原流程。
 
 **具体的工作台实现步骤：**
 

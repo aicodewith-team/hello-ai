@@ -43,6 +43,8 @@ Stop（先停一下，不急着转发）；Investigate the Source（了解发布
 
 资料较多时再增加[Zotero](<https://www.zotero.org/>)，用它管理题录、全文、标签和笔记；普通新闻简报不必安装。
 
+> **AICodeWith 模型配置（可选）：**沿用本课 WorkBuddy 简报路线时，先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置模型。搜索、网页读取和飞书文档归档仍需相应工具及权限；模型回答不能替代多源核验。
+
 ## 4. 最基础案例：制作一份“本周 AI 办公产品更新”简报
 
 本案例先做一次性简报，不急着配置自动通知。确认检索结果稳定后，再把同一任务改成每周自动执行。

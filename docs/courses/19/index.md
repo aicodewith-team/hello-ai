@@ -46,6 +46,8 @@ AI for Science 是一个覆盖面很广的方向，本教程聚焦在「用 AI �
 
 **→ 动手玩 AI for Science（真跑一遍）：**[ColabFold](<https://colabfold.com>) ｜ [AlphaFold 蛋白质结构数据库](<https://alphafold.ebi.ac.uk>)
 
+> **AICodeWith 模型配置（可选）：**用于阅读已取得的研究资料、梳理问题和构思时，可使用[Chatbox 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/chatbox)进行对话，或者[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)处理本地非敏感科研文件。论文检索、数据库与科学计算工具仍需按原途径使用，不能让模型编造研究证据。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
+
 ## 二、基础案例：用 AI 探索“为什么熬夜会影响健康？”
 
 ## 案例背景

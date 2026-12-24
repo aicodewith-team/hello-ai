@@ -48,6 +48,8 @@ outline: [2, 3]
 
 **海外或有条件使用：**ChatGPT + Word / WPS
 
+> **AICodeWith 模型配置（可选）：**课堂汇报稿可以使用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)处理文件与导出，也可以使用[Chatbox 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/chatbox)完成文本改写。先选一个客户端配置好，再用下文同一套提示词。
+
 ## 第二部分 动手实操：用 AI 完成一份课堂汇报稿
 
 **任务解释及背景：**目前手上有一份关于《为什么上了大学反而更容易拖延？》的资料，包含零散文字材料的合集word + 若干图片，你需要整理这份资料，完成一份用于《大学生心理健康教育》课程，**5分钟的课堂展示讲稿**。

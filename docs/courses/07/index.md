@@ -48,6 +48,8 @@ outline: [2, 3]
 
 两个工具任选其一，下面的需求和检查清单通用。
 
+> **AICodeWith 模型配置（可选）：**本地编程也可以选择 [Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app) 或[Claude Code 终端配置](https://docs.aicodewith.ai/zh/docs/claude-code-cli)。已在使用官方账号的用户先备份原配置，按[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)配置独立供应商；打开本课的练习项目目录，使用相同提示词生成 HTML、CSS、JS，再在浏览器检查结果。下方 Cursor/Bolt 截图保留供界面参考。
+
 ## 5. 基础案例：制作“每日三件事”
 
 ### 第一步：准备输入
