@@ -21,13 +21,27 @@ outline: [2, 3]
 
 1. 安装办公类AI Agent
 
-常用企微、腾讯文档、腾讯会议选[Workbuddy](<https://www.workbuddy.cn/?fromSource=gwzcw.17039508.17039508.17039508&utm_medium=cpc&utm_id=gwzcw.17039508.17039508.17039508>) 
+常用企微、腾讯文档、腾讯会议选[WorkBuddy](https://www.workbuddy.cn/)
 常用钉钉文档选[千问办公](<https://qwenwork.cn/>)
 
 常用飞书文档选[豆包工作](<https://www.doubao.com/work>) 
-想按APIKEY计费，用过各种CLI，希望和Obsidian等开源工具联动选[Claude Code +DeepSeek](<https://api-docs.deepseek.com/zh-cn/quick_start/agent_integrations/claude_code/>)
+想按 API Key 使用 CLI（如与 Obsidian 等开源工具联动），可选 [Claude Code + AICodeWith](https://docs.aicodewith.ai/zh/docs/claude-code-cli)。
 
 没有内存了[千问办公](<https://qwenwork.cn/>) 支持网页版，提供个人网盘功能区，也能打通飞书文档
+
+### AICodeWith 模型配置
+
+如果希望在办公过程中使用 Claude、GPT 等模型，可以通过 AICodeWith 接入自定义模型服务，无需更换已支持自定义模型的办公客户端。
+
+| 工具 | 安装与配置教程 |
+| --- | --- |
+| WorkBuddy | [查看配置教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) |
+| Claude Code | [查看配置教程](https://docs.aicodewith.ai/zh/docs/claude-code-cli) |
+| Codex 桌面版（备选） | [查看配置教程](https://docs.aicodewith.ai/zh/docs/codex-app) |
+
+首次使用时，先[创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)，按所选客户端的教程设置模型。发送测试消息并到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对调用后，再继续下方的文档实操。API 按实际使用计费；不要在聊天、截图或共享文件中暴露完整密钥。已有配置的用户可跳过；腾讯文档、金山文档等连接器的授权仍需单独完成。已有官方登录或自定义配置时先备份，优先使用[CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch)切换，避免直接覆盖原配置。
+
+**模型推荐：**Claude Sonnet 5.6（日常报告、结构梳理）；GPT-6.1 Sol（较长的文档和多轮修改）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 1. 安装文档相关skill（可跳过）
 

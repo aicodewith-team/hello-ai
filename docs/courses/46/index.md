@@ -29,6 +29,10 @@ outline: [2, 3]
 2. 电脑保持开机、联网，并且 WorkBuddy 正在运行。
 3. 手机微信和电脑端使用同一账号登录，或者已经完成账号关联。
 
+> **AICodeWith 模型配置：**电脑端 WorkBuddy 如需接入自定义模型，先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置并验证。手机远程发起一次试验任务后，在使用记录中核对是否调用了配置的模型；微信扫码绑定仍按下面的独立步骤操作。
+
+**模型推荐：**GPT-6.1 Terra（手机端下达简短办公任务）；GPT-6.1 Sol（跨文件处理和较复杂的远程任务）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 如果需要在电脑锁屏后继续运行任务，还要在设置中打开「允许锁屏远程」。
 
 ![](../../public/course-assets/46/img-01.jpg)

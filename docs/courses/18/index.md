@@ -47,6 +47,10 @@ outline: [2, 3]
 
 有条件也可用国外工具：[ChatGPT](<https://chat.openai.com>) / [Gemini](<https://gemini.google.com>)等。
 
+> **AICodeWith 模型配置：**如果想让不同模型分别分析同一条待核查信息，可按[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)配置多个模型，再逐个对比答案。需要联网核验时继续使用原搜索工具和原始来源；更换模型不等于获得联网能力或事实保证。 已有官方配置先备份，避免直接覆盖原配置。
+
+**模型推荐：**GPT-6.3 Astra（拆解论据与识别逻辑问题）；Gemini 4 Neon（作为另一模型交叉分析，但仍须核对真实来源）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## **二、动手实操：一条可疑信息的四步核查**
 
 案例素材是一条看起来很专业的健康提醒，里面包含白皮书、数字、专家引语。跟着四步走一遍，你就能判断它能不能信、敢不敢转发。

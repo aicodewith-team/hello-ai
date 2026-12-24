@@ -48,6 +48,10 @@ outline: [2, 3]
 
 > AI工具组合：**AI 工具（ChatGPT / Claude / Gemini） + Excel / WPS。有进一步统计分析需求时，再配合 SPSS ****、R、**** Python**
 
+> **AICodeWith 模型配置：**涉及 Excel 清洗、透视分析和可复用 Skill 时，可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)或[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)接入语言模型；文件处理和运行分析脚本由客户端完成。先以练习数据验证结果，不输入真实敏感业务表。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
+
+**模型推荐：**GPT-6.2 Sol（数据清洗、透视分析和脚本）；GPT-6.3 Astra（深入分析和多维交叉检查）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 二、基础案例：数据清洗及制作透视表
 
 **下载素材：**

@@ -33,6 +33,10 @@ outline: [2, 3]
 
 → **如果要写作、改写、润色、检查逻辑**，继续用 [**ChatGPT**](<https://chatgpt.com/>)** / **[**DeepSeek**](<https://chat.deepseek.com/>)** / **[**Kimi**](<https://www.kimi.com/>)
 
+> **AICodeWith 模型配置：**在学术改写、结构分析和实际文档处理阶段，可使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)或[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)。保留知网、Google Scholar、Zotero 等原工具；先取得真实文献，再交给模型分析，引用需逐条核验。 已有官方配置先备份，避免直接覆盖原配置。
+
+**模型推荐：**Gemini 4 Neon（学术措辞、结构与润色）；GPT-6.3 Astra（论证逻辑和综述框架检查，引用仍需人工核实）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 第二部分 动手实操：从找到一篇合适的参考范文，到搭建自己的论文框架
 
 **任务解释：**我想写一篇《糖尿病药物治疗现状与进展》的综述，但完全不知道从哪里开始。

@@ -42,6 +42,10 @@ outline: [2, 3]
 
 如果社团想把活动策划 AI 流程沉淀成可复用的团队模板，可以使用 [WorkBuddy](<https://workbuddy.ai/>) / [Codex](<https://openai.com/codex/>) 等智能体工具，把整套提示词进一步封装成内部 Skill，方便之后的新成员直接复用。
 
+> **AICodeWith 模型配置：**社团策划的提示词、活动方案或后续团队 Skill 可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)或[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)完成模型配置；文档排版、团队协作和实际活动审批仍沿用下方流程。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
+
+**模型推荐：**GPT-6.1 Terra（活动创意与文案）；Claude Sonnet 5.6（执行方案和分工清单）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## **二、基础案例 : 做完一场"中秋游园会"策划方案初稿**
 
 **场景**:高校学生会社团部承办一场面向 200 人的中秋游园会,预算 3000 元,2 小时内含 6 个互动摊位 + 颁奖 + 合影。

@@ -46,6 +46,10 @@ AI for Science 是一个覆盖面很广的方向，本教程聚焦在「用 AI �
 
 **→ 动手玩 AI for Science（真跑一遍）：**[ColabFold](<https://colabfold.com>) ｜ [AlphaFold 蛋白质结构数据库](<https://alphafold.ebi.ac.uk>)
 
+> **AICodeWith 模型配置：**用于阅读已取得的研究资料、梳理问题和构思时，可使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)进行对话，并处理本地非敏感科研文件。论文检索、数据库与科学计算工具仍需按原途径使用，不能让模型编造研究证据。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
+
+**模型推荐：**GPT-6.3 Astra（复杂科研问题的分析与推理）；Gemini 4 Neon（长篇科研材料的结构梳理）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 二、基础案例：用 AI 探索“为什么熬夜会影响健康？”
 
 ## 案例背景

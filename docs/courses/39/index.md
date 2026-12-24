@@ -25,6 +25,10 @@ outline: [2, 3]
 
 ## 二、还是那个备课空间，多请一位专家
 
+> **AICodeWith 模型配置：**已经完成备课空间设置的老师无需重复配置。如果第一次使用 WorkBuddy，先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)接入模型，再继续分层作业和随堂测。使用练习资料，生成试题需教师核验。
+
+**模型推荐：**GPT-6.1 Terra（日常练习题生成）；GPT-6.3 Astra（分层题目、答案逻辑和难度核验）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ### 1. 还是选第 5 单元的工作空间
 
 首先，我们用到的还是刚才建立好的备课工作空间，也就是以第 5 单元的内容为例。<cite doc-id="Q9ECw31Cii9a16kx2eYcD9GVnff" file-type="wiki" title="AI备课的提示词怎么写出Word版好结果？✅教案更准确" type="doc"></cite>

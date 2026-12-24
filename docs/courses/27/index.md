@@ -50,6 +50,10 @@ AI 可以辅助整理、提问和反馈，但不能替你虚构经历，也不�
 
 如果你的材料已经存放在其他平台，也可以直接选用熟悉的国内 AI 助手。使用前查看该产品的隐私政策和数据处理说明。
 
+> **AICodeWith 模型配置：**面试问答模拟和简历文字润色可以使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)，需要处理文件时可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置；语音练习继续用手机录音。练习材料请删去联系方式、证件号等不必要的敏感信息。 已有官方配置先备份，避免直接覆盖原配置。
+
+**模型推荐：**Gemini 4 Neon（多轮模拟面试和回答润色）；GPT-6.1 Terra（日常题库练习及岗位分析）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 5. 基础案例：准备产品运营实习生面试
 
 下面使用模拟岗位和模拟经历，目标是在 30～45 分钟内得到“岗位能力清单、8 个面试问题、3 个经历素材和一轮模拟反馈”。

@@ -47,6 +47,10 @@ outline: [2, 3]
 
 ![这张图片展示了WorkBuddy应用的操作界面，左侧导航栏的“新建任务”选项被红框标注，并用红色箭头指向界面中部的操作区域。该区域有“选择工作空间”选项，其旁有对勾标识，界面底部的红色文字提示需在这里选择工作空间，也就是新建的文件夹，这一操作和小红书账号数据分析流程中“打开WorkBuddy，新建任务”并选择对应工作空间的步骤相关，用于完成新建任务时的空间指定操作。](../../public/course-assets/32/img-04.png)
 
+> **AICodeWith 模型配置：**先按照[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)接入 WorkBuddy 的语言模型。Skill 的多模态分析还需单独配置接口，见本课第二步；WorkBuddy 能回复不表示 Skill 已接通。
+
+**模型推荐：**GPT-6.1 Terra（WorkBuddy 中的账号数据归纳）；GPT-6.3 Astra（公开封面看图分析，Skill 端须验证图像输入兼容性）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ### 等待执行，按提示完成本机操作
 
 复制下面的安装请求：
@@ -96,11 +100,7 @@ WorkBuddy 如果报告具体错误，就先处理错误，不要继续发送后�
 
 ## 第二步｜配置接口，做一次真实验证
 
-**这里必须要配置Key，否则会触发小红书风控。**
-
-**这里必须要配置Key，否则会触发小红书风控。**
-
-**这里必须要配置Key，否则会触发小红书风控。**
+**看图/视频分析使用独立的模型 API Key。** 模型密钥只用于内容分析，不代替平台数据源登录或授权，也不能保证规避平台风控。请遵守平台访问规则。
 
 官方给出的配置要求如下：
 
@@ -128,7 +128,15 @@ Agent会这样回答，此时把地址栏的内容复制粘贴一下，打开后
 
 ![这张图片是配置Key环节的内容，对应第二步配置接口操作中的必填填写项，用于完成真实验证的配置需求。图片中展示了三行代码配置内容，分别是第13行的VIDEO\_ANALYSIS\_API\_KEY，第14行的VIDEO\_ANALYSIS\_BASE\_URL，第15行的VIDEO\_ANALYSIS\_MODEL\_NAME。其中第13行、第14行均标注为根据实际情况自行填写，第15行则固定为gemini-3.1-pro-preview，且这三项均需填写正确才能确保使用Gemini 3.1 pro支持看图的大模型完成后续的小红书账号数据分析。](../../public/course-assets/32/img-13.png)
 
-**这三行都要根据实际情况填写（Key，地址，模型名称）**，保证是一个可以支持看图的大模型，教程里采用的是Gemini 3.1 pro。在这里将Key配置好并保存。
+将 Skill 安装目录的 `.env` 中这三项配置为 AICodeWith。先[创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)，从[模型列表](https://aicodewith.ai/zh/models)选择支持图片输入、且可通过 OpenAI Chat Completions 接口调用的模型，复制准确的模型 ID。
+
+```dotenv
+VIDEO_ANALYSIS_API_KEY=YOUR_AICODEWITH_API_KEY
+VIDEO_ANALYSIS_BASE_URL=https://api.aicodewith.ai/v1
+VIDEO_ANALYSIS_MODEL_NAME=YOUR_VISION_MODEL_ID
+```
+
+替换两个占位符后保存：真实 Key 仅由本人填入本地 `.env`，不得贴到对话或提交到版本库。Base URL 只写到 `/v1`，具体协议见[Chat Completions](https://docs.aicodewith.ai/zh/docs/developer-chat-completions)；三项变量由 [Skill 的 .env.example](https://github.com/JuneYaooo/social-account-doctor/blob/main/.env.example) 定义。原截图中的旧模型名称仅作界面参考，实际以当前模型列表为准。此处只配置看图接口；视频输入须额外验证该模型及客户端是否兼容，平台数据源与语音转写的 Key 单独处理。
 
 ### 上传一张测试封面
 

@@ -51,6 +51,10 @@ outline: [2, 3]
 
 初次练习只分析一个月。只授权访问账单所在文件夹，不提供无关文件；生成的报告仍需自己核对。
 
+> **AICodeWith 模型配置：**用 WorkBuddy 整理账单前，可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置语言模型。优先使用练习数据或脱敏副本，隐藏账号、完整卡号和交易对手身份；不要给 AI 支付权限，WPS 核对步骤不变。
+
+**模型推荐：**GPT-6.2 Sol（账单清洗、分类和汇总）；GPT-6.3 Astra（疑难数据口径核查与对比）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 5. 基础案例：生成一份月度收支报告
 
 练习目标：用一个月的个人账单，生成一份简短的财务分析报告和可核对的分类明细。

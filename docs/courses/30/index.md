@@ -51,6 +51,10 @@ AI 适合快速探索视觉方向；重要文字、事实信息、人物肖像�
 
 不要把个人敏感照片或未公开的商业资料上传到不熟悉的平台。商业项目需单独核对平台授权范围和素材来源。
 
+> **AICodeWith 模型配置：**可直接在[AICodeWith AI 生图](https://aicodewith.ai/zh/ai-image)选择合适模型、填写提示词并上传有权使用的参考图；需要生成视频时使用[AICodeWith AI 视频](https://aicodewith.ai/zh/ai-video)。准备海报文字或绘图提示词可使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)。原示例截图来自即梦等工具，具体参数、画幅与费用以所选模型页面为准，后续文字排版不变。 已有官方配置先备份，避免直接覆盖原配置。
+
+**模型推荐：**Nano Banana 2（海报底图、参考图创作）；Nano Banana 2.1（更注重画面细节的出图）；GPT-6.1 Terra（绘图提示词）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 5. 基础案例：做一张咖啡店秋日活动海报底图
 
 以下练习中的“山岚咖啡”和活动文案均为模拟信息。先生成无文字的海报底图，再用[Canva 可画](<https://www.canva.cn/create/posters/>)等排版工具排入文字，避免错字影响发布。

@@ -43,6 +43,10 @@ outline: [2, 3]
 
 推荐路线：一个国内能用的通用AI（[豆包](<https://www.doubao.com/>) / [Kimi](<https://kimi.moonshot.cn/>) / [腾讯元宝](<https://yuanbao.tencent.com/>) / [DeepSeek](<https://chat.deepseek.com/>)）+ [问卷星](<https://www.wjx.cn/>) + 豆包录音纪要。
 
+> **AICodeWith 模型配置：**访谈记录（已授权、脱敏）及公开评论的归纳可以用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)；访谈录音转写、问卷发放等仍采用本课对应工具，不把真实受访者身份或隐私材料发给模型。
+
+**模型推荐：**GPT-6.1 Terra（访谈提纲和分类）；GPT-6.3 Astra（多组反馈的聚类分析、需求比较）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## **二、动手实操：用 AI 走完一次用户访谈调研的小闭环**
 
 **案例背景：**一个「在线自习室 App」想搞清楚自己为什么留不住用户，回访了 6 位大学生（4 位已经卸载，2 位还在用）。

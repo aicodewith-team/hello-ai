@@ -43,6 +43,10 @@ outline: [2, 3]
 
 （也可以选择使用 [WPS](<https://www.wps.cn/>) + [Codex](<https://openai.com/codex/>) / [千问](<https://www.qianwen.com/>) / [Trae](<https://www.trae.ai/>)等）
 
+> **AICodeWith 模型配置：**本课已选 WorkBuddy 管理课程笔记，按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)完成模型配置即可；选择 Codex 或 Trae 的同学可分别查看[Codex](https://docs.aicodewith.ai/zh/docs/codex-app)、[Trae](https://docs.aicodewith.ai/zh/docs/trae)接入教程。WPS、NotebookLM、Zotero 等原有资料工具继续使用。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
+
+**模型推荐：**GPT-6.1 Sol（多份课程资料整合）；GPT-6.1 Terra（日常笔记总结和问答）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 **素材下载：**
 
 [课堂演示材料\_AI个人知识管理入门.pdf](../../public/course-assets/17/source-01.pdf)

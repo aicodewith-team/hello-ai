@@ -32,6 +32,10 @@ outline: [2, 3]
 
 而且，我们可以接着教案去生成课件——这也正是上一集和大家介绍如何去建工作空间的一个关键点：**把前一步的产物，直接用到后一步**。
 
+> **AICodeWith 模型配置：**继续使用 WorkBuddy 制作课件时，已有模型配置可复用；未配置的老师参考[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)。模板、文件权限和生成 PPT 的 Skill 仍需按原教程确认。
+
+**模型推荐：**GPT-6.1 Sol（课件大纲、知识结构）；Claude Sonnet 5.6（逐页内容编排）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 三、接着上次的备课空间开工
 
 ### 1. 还是选那个工作空间

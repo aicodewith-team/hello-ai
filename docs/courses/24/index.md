@@ -41,6 +41,10 @@ outline: [2, 3]
 
 推荐路线：AI 对话工具设计问卷 → 问卷星 / 腾讯问卷发放回收。
 
+> **AICodeWith 模型配置：**问卷结构、题目与选项的草拟可以直接在[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)中完成。问卷星、飞书问卷等仍负责发放与回收；不要把受访者信息或已经回收的敏感问卷数据交给未授权的模型。 已有官方配置先备份，避免直接覆盖原配置。
+
+**模型推荐：**GPT-6.1 Terra（问卷题目与选项）；GPT-6.3 Astra（跳题逻辑和诱导性问题检查）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## **二、基础案例：从一句想法到一份能发放的问卷**
 
 以《大学生 AI 工具使用情况调查》为例。

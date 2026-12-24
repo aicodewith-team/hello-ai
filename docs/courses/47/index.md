@@ -23,6 +23,10 @@ Skill 可以理解为**给 AI 准备的一份工具说明书**：它告诉 AI �
 
 以后如果遇到相同类型的任务，就不需要从头解释了。
 
+> **AICodeWith 模型配置：**使用 Skill 前，可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置语言模型；模型 Key 与 Skill 自己可能需要的其他授权不同。完成配置后再查找、安装或创建技能。
+
+**模型推荐：**Claude Sonnet 5.6（整理流程、创建 Skill 和调试）；GPT-6.2 Sol（多步骤技能测试和问题定位）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 三、去技能市场找
 
 从哪里获得 Skill？点击「专家·技能·连接器」，再点「技能」。可以看到这里面已经有很多人上传了他们实测过、可以稳定使用的 Skill。在「教育学习」这个板块，能找到适合自己的，比如班级活动方案、家长会发言稿、课题申报书等等。

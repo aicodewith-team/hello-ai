@@ -50,6 +50,10 @@ outline: [2, 3]
 
 不要为了“全平台运营”同时开很多账号。先连续更新一个平台，再决定是否扩展。
 
+> **AICodeWith 模型配置：**如果想让 AI 代写个人简介、README 或静态主页，可先按[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)配置，或用[Claude Code 终端](https://docs.aicodewith.ai/zh/docs/claude-code-cli)在专用项目目录中生成文件。GitHub Pages 发布仍使用自己的 GitHub 账号，不需要把 API Key 写进网页或仓库。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
+
+**模型推荐：**GPT-6.1 Sol（个人介绍和静态数字名片）；GPT-6.3 Astra（更复杂的主页互动和样式优化）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ### 5. 基础案例：发布第一张个人数字名片
 
 下面使用**模拟人物“林晓”**演示。项目链接、文章链接和邮箱均标为“待补充”，请替换为你核验过的真实信息。最终产物包括一段 GitHub 简介、一份个人主页 README 和一个 GitHub Pages 页面。

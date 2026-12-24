@@ -39,6 +39,10 @@ outline: [2, 3]
 
 → 需要把结果变成正式文档：配合 [WPS](<https://www.wps.cn/>) / [腾讯文档](<https://docs.qq.com/>)
 
+> **AICodeWith 模型配置：**纯文本提示词也可以在[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)配置成功后直接练习。AICodeWith API 按量计费，与原有免费网页对话入口不同；不必修改后面的 RTFC 公式或案例。 已有官方配置先备份，避免直接覆盖原配置。
+
+**模型推荐：**GPT-6.1 Terra（日常提示词起草和调试）；Gemini 4 Neon（精细优化表达和复杂要求）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## **二、动手实操：撰写/润色制作周报的提示词**
 
 **场景：**周五下班前要交周报。你手头只有一堆零散记录——记事本里随手记的、跟同事聊的、几封邮件。
