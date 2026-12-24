@@ -74,13 +74,12 @@ import { withBase } from 'vitepress'
   color: var(--vp-c-text-1);
 }
 .acw-practice-heading {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  display: flex;
+  justify-content: center;
   align-items: center;
-  gap: 20px;
+  gap: 16px;
 }
 .acw-practice-heading h2 {
-  grid-column: 2;
   margin: 0;
   padding: 0;
   border: 0;
@@ -90,8 +89,7 @@ import { withBase } from 'vitepress'
   line-height: 1.25;
 }
 .acw-learn-button {
-  grid-column: 3;
-  justify-self: end;
+  flex-shrink: 0;
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -222,8 +220,8 @@ import { withBase } from 'vitepress'
 }
 @media (max-width: 700px) {
   .acw-practice { padding-top: 32px; }
-  .acw-practice-heading { display: flex; justify-content: space-between; gap: 12px; }
-  .acw-practice-heading h2 { font-size: 25px; text-align: left; }
+  .acw-practice-heading { gap: 12px; }
+  .acw-practice-heading h2 { font-size: clamp(20px, 5.5vw, 25px); text-align: left; }
   .acw-learn-button { font-size: 15px; padding: 10px 15px; border-radius: 9px; }
   .acw-practice-grid { grid-template-columns: 1fr; gap: 12px; margin: 22px 0; }
   .acw-practice-actions { gap: 10px; }
