@@ -41,15 +41,23 @@ export default defineConfig({
   title: "AI新手村",
   description: "48 门 AI 入门课，从真实场景开始动手实践",
   base: baseConfig,
+  head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: `${baseConfig}favicon.svg` }]
+  ],
   markdown: {
     math: true,
     config: courseAssets
   },
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
-    logo: '/datawhale-logo.png',
+    logo: {
+      light: '/aicodewith-logo-light.png',
+      dark: '/aicodewith-logo-dark.png',
+      alt: 'AICodeWith'
+    },
     nav: [
       { text: '课程目录', link: '/courses/' },
+      // TODO: 确认是否保留 Datawhale 官网学习链接
       { text: '官网学习', link: 'https://www.datawhale.cn/learn/summary/382' },
     ],
     search: {
@@ -309,16 +317,16 @@ export default defineConfig({
 ],
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/datawhalechina/hello-ai' }
+      { icon: 'github', link: 'https://github.com/aicodewith-team/hello-ai' }
     ],
 
     editLink: {
-      pattern: 'https://github.com/datawhalechina/hello-ai/blob/main/docs/:path'
+      pattern: 'https://github.com/aicodewith-team/hello-ai/blob/main/docs/:path'
     },
 
     footer: {
-      message: '<a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2026002630号-1</a> | <a href="https://beian.mps.gov.cn/#/query/webSearch?code=11010602202215" rel="noreferrer" target="_blank">京公网安备11010602202215号</a>',
-      copyright: '本作品采用 <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）</a> 进行许可'
+      message: '内容基于 GitHub 开源项目 <a href="https://github.com/datawhalechina/hello-ai" target="_blank" rel="noopener noreferrer">Datawhale/hello-ai</a>，遵循 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a> 许可协议',
+      copyright: 'AICodeWith'
     }
   }
 })
