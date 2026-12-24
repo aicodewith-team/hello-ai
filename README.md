@@ -1,5 +1,5 @@
 <div align='center'>
-  <h1>AI新手村</h1>
+  <h1>AICodeWith新手村</h1>
   <h3>🌱 48 门 AI 入门课：从零开始，做出你的第一个 AI 作品</h3>
   <p><em>Datawhale 面向高校新生的 AI 入门项目 · 围绕真实场景边学边做</em></p>
   <img src="https://img.shields.io/github/stars/datawhalechina/hello-ai?style=flat&logo=github" alt="GitHub stars"/>
