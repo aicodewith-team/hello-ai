@@ -57,8 +57,6 @@ export default defineConfig({
     },
     nav: [
       { text: '课程目录', link: '/courses/' },
-      // TODO: 确认是否保留 Datawhale 官网学习链接
-      { text: '官网学习', link: 'https://www.datawhale.cn/learn/summary/382' },
     ],
     search: {
       provider: 'local',
@@ -315,10 +313,6 @@ export default defineConfig({
     ]
   }
 ],
-
-    socialLinks: [
-      { icon: 'github', link: 'https://github.com/aicodewith-team/hello-ai' }
-    ],
 
     editLink: {
       pattern: 'https://github.com/aicodewith-team/hello-ai/blob/main/docs/:path'
