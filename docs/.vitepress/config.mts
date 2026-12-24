@@ -51,8 +51,8 @@ export default defineConfig({
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     logo: {
-      light: '/aicodewith-logo-light.png',
-      dark: '/aicodewith-logo-dark.png',
+      light: '/aicodewith-logo-wordmark.png',
+      dark: '/aicodewith-logo-wordmark.png',
       alt: 'AICodeWith'
     },
     nav: [
