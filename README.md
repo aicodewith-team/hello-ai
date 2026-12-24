@@ -2,8 +2,8 @@
   <h1>AICodeWith新手村</h1>
   <h3>🌱 48 门 AI 入门课：从零开始，做出你的第一个 AI 作品</h3>
   <p><em>Datawhale 面向高校新生的 AI 入门项目 · 围绕真实场景边学边做</em></p>
-  <img src="https://img.shields.io/github/stars/datawhalechina/hello-ai?style=flat&logo=github" alt="GitHub stars"/>
-  <img src="https://img.shields.io/github/forks/datawhalechina/hello-ai?style=flat&logo=github" alt="GitHub forks"/>
+  <img src="https://img.shields.io/github/stars/aicodewith-team/hello-ai?style=flat&logo=github" alt="GitHub stars"/>
+  <img src="https://img.shields.io/github/forks/aicodewith-team/hello-ai?style=flat&logo=github" alt="GitHub forks"/>
   <img src="https://img.shields.io/badge/language-Chinese-brightgreen?style=flat" alt="Language"/>
   <a href="https://hello.aicodewith.ai/"><img src="https://img.shields.io/badge/在线学习-AICodeWith-blue?style=flat" alt="在线学习"></a>
 </div>
