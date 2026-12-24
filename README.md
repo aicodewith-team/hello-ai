@@ -29,7 +29,7 @@
 
 ### ✨ 你将收获什么？
 
-- 📖 <strong>Datawhale 开源免费</strong> 全部课程免费学习，与社区共同成长
+- 📖 <strong>AICodeWith 开源免费</strong> 全部课程免费学习，与社区共同成长
 - 💬 <strong>学会和 AI 说清楚需求</strong> 从「如何写好AI提示词」开始，掌握高效对话的方法
 - 🧰 <strong>把 AI 用进日常</strong> 文档写作、PPT、表格分析、会议纪要、文件整理、日程管理
 - 🎬 <strong>做出能发布的内容</strong> AI 绘图、短视频、文案改写、个人品牌
