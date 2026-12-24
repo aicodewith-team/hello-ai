@@ -43,7 +43,7 @@ outline: [2, 3]
 
 推荐路线：一个国内能用的通用AI（[豆包](<https://www.doubao.com/>) / [Kimi](<https://kimi.moonshot.cn/>) / [腾讯元宝](<https://yuanbao.tencent.com/>) / [DeepSeek](<https://chat.deepseek.com/>)）+ [问卷星](<https://www.wjx.cn/>) + 豆包录音纪要。
 
-> **AICodeWith 模型配置（可选）：**访谈记录（已授权、脱敏）及公开评论的归纳可以用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)；访谈录音转写、问卷发放等仍采用本课对应工具，不把真实受访者身份或隐私材料发给模型。
+> **AICodeWith 模型配置：**访谈记录（已授权、脱敏）及公开评论的归纳可以用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)；访谈录音转写、问卷发放等仍采用本课对应工具，不把真实受访者身份或隐私材料发给模型。
 
 ## **二、动手实操：用 AI 走完一次用户访谈调研的小闭环**
 

@@ -47,7 +47,7 @@ outline: [2, 3]
 
 ![这张图片展示了WorkBuddy应用的操作界面，左侧导航栏的“新建任务”选项被红框标注，并用红色箭头指向界面中部的操作区域。该区域有“选择工作空间”选项，其旁有对勾标识，界面底部的红色文字提示需在这里选择工作空间，也就是新建的文件夹，这一操作和小红书账号数据分析流程中“打开WorkBuddy，新建任务”并选择对应工作空间的步骤相关，用于完成新建任务时的空间指定操作。](../../public/course-assets/32/img-04.png)
 
-> **AICodeWith 模型配置（可选）：**先按照[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)接入 WorkBuddy 的语言模型。Skill 的多模态分析还需单独配置接口，见本课第二步；WorkBuddy 能回复不表示 Skill 已接通。
+> **AICodeWith 模型配置：**先按照[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)接入 WorkBuddy 的语言模型。Skill 的多模态分析还需单独配置接口，见本课第二步；WorkBuddy 能回复不表示 Skill 已接通。
 
 ### 等待执行，按提示完成本机操作
 

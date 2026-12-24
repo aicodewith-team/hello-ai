@@ -46,7 +46,7 @@ outline: [2, 3]
 | **推荐路线：**Kimi/DeepSeek等主流AI（找角度 + 写文案 + 出图）→ Canva 可画（排成海报）→ 剪映图文成片（改成视频）。 |
 | --- |
 
-> **AICodeWith 模型配置（可选）：**想由 AI 读取 Excel 并输出图表文件，可使用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)，选择支持任务所需能力的模型。Flourish、PPT 或其他排版工具继续负责最终展示，图表数字必须回到原始数据核对。
+> **AICodeWith 模型配置：**想由 AI 读取 Excel 并输出图表文件，可使用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)，选择支持任务所需能力的模型。Flourish、PPT 或其他排版工具继续负责最终展示，图表数字必须回到原始数据核对。
 
 ## **二、动手实操：从原始表格数据到一张数据故事海报**
 

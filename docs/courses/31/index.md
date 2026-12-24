@@ -47,7 +47,7 @@ outline: [2, 3]
 
 你可以在右侧点击播放按钮，看剪辑内容的效果，有不满意的部分继续在对话里提出修改，也可以自己动手微调。
 
-> **AICodeWith 模型配置（可选）：**本课使用 Codex 指挥 ChatCut 时，可先按[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)设置模型；已有官方配置者先备份，参考[CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch)切换。ChatCut 仍需按下方官方流程独立授权并验证项目访问，模型服务并不替代剪辑工具。
+> **AICodeWith 模型配置：**本课使用 Codex 指挥 ChatCut 时，可先按[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)设置模型；已有官方配置者先备份，参考[CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch)切换。ChatCut 仍需按下方官方流程独立授权并验证项目访问，模型服务并不替代剪辑工具。
 
 ## 把 ChatCut 接到 Codex
 

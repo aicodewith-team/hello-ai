@@ -58,7 +58,7 @@ AI 可以帮助清洗、计算和制图，但指标口径与业务原因必须�
 
 > 涉及身份证号、手机号、客户信息、薪资或未公开经营数据时，应先确认组织的数据安全要求；能脱敏的先脱敏，只授权任务需要的文件和字段。
 
-> **AICodeWith 模型配置（可选）：**通过[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)完成模型设置后，再上传练习 Excel/CSV。模型接入不替代在线表格连接器授权，真实业务数据只在获得授权并脱敏后使用。
+> **AICodeWith 模型配置：**通过[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)完成模型设置后，再上传练习 Excel/CSV。模型接入不替代在线表格连接器授权，真实业务数据只在获得授权并脱敏后使用。
 
 ## 4. 基础案例：分析一份销售明细表
 

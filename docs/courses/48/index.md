@@ -25,7 +25,7 @@ outline: [2, 3]
 
 简单来说：**项目负责把人和任务组织起来，技能负责把优秀的方法保存下来。**
 
-> **AICodeWith 模型配置（可选）：**成员需要在各自的客户端按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置自己的模型服务和凭据。共享 Skill 时只导出规则和必要的非敏感资源，不要打包 API Key、登录状态或个人配置。
+> **AICodeWith 模型配置：**成员需要在各自的客户端按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置自己的模型服务和凭据。共享 Skill 时只导出规则和必要的非敏感资源，不要打包 API Key、登录状态或个人配置。
 
 ## 三、共享有两条路
 

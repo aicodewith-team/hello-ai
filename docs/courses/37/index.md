@@ -18,7 +18,7 @@ outline: [2, 3]
 
 在我的基础上直接修改：[个人工作台.zip](../../public/course-assets/37/个人工作台.zip)
 
-> **AICodeWith 模型配置（可选）：**本地迭代也可以使用[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)或[Claude Code 终端](https://docs.aicodewith.ai/zh/docs/claude-code-cli)，在独立项目目录中运行下面的提示词。已有配置建议备份后用[CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch)管理。AICodeWith 是联网模型服务，相关提示词和授权读取的内容可能发送给模型；不要将真实密钥写入最终静态 HTML。应用本身仍可本地运行，线上部署按原流程。
+> **AICodeWith 模型配置：**本地迭代也可以使用[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)或[Claude Code 终端](https://docs.aicodewith.ai/zh/docs/claude-code-cli)，在独立项目目录中运行下面的提示词。已有配置建议备份后用[CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch)管理。AICodeWith 是联网模型服务，相关提示词和授权读取的内容可能发送给模型；不要将真实密钥写入最终静态 HTML。应用本身仍可本地运行，线上部署按原流程。
 
 **具体的工作台实现步骤：**
 

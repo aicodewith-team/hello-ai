@@ -72,7 +72,7 @@ outline: [2, 3]
 
 **想换开发工具：**[**Trae**](<https://www.trae.cn/>)（字节，个人免费）、[**Qoder**](<https://qoder.com/>)（阿里，可切多个国产模型）。与 ZCode 同类，选一个顺手的就行，不用都装。
 
-> **AICodeWith 模型配置（可选）：**想通过自定义 API 模型完成本地 HTML 原型，可以选用[Trae 接入教程](https://docs.aicodewith.ai/zh/docs/trae)或[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)，准备独立练习文件夹，再使用同一份速记卡片需求。原 ZCode、秒悟、扣子的云端发布或远程功能仍按各自平台配置。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
+> **AICodeWith 模型配置：**想通过自定义 API 模型完成本地 HTML 原型，可以选用[Trae 接入教程](https://docs.aicodewith.ai/zh/docs/trae)或[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)，准备独立练习文件夹，再使用同一份速记卡片需求。原 ZCode、秒悟、扣子的云端发布或远程功能仍按各自平台配置。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
 
 ## 5. 最基础案例：做一页期末速记卡片
 

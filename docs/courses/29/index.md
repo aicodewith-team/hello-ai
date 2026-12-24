@@ -45,7 +45,7 @@ AI 可能看错图片、周次或日期；导入前要核对原课表。
 - **手机日历：**负责预览和保存课程。导入方式因手机和日历 App 而异，按设备当前提供的入口操作。
 - **导入备用方案：**Google 日历官方帮助说明，ICS 文件导入需在电脑上操作；导入后再通过账号同步到手机。iPhone 可按 Apple 支持文档，从邮件导入 ` .ics ` 文件。
 
-> **AICodeWith 模型配置（可选）：**用 WorkBuddy 生成 ICS 文件前，可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)完成模型接入。仍按本课检查日期、时区及课程重复规则，然后手动导入手机日历，不用将日历账号密码提供给模型。
+> **AICodeWith 模型配置：**用 WorkBuddy 生成 ICS 文件前，可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)完成模型接入。仍按本课检查日期、时区及课程重复规则，然后手动导入手机日历，不用将日历账号密码提供给模型。
 
 ### 5. 基础案例：把一学期课程表导入手机日历
 

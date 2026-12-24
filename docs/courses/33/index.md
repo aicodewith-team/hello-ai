@@ -15,7 +15,7 @@ outline: [2, 3]
 | 查找选题 | 看热点、查原文与讨论、选内容角度 |
 | 使用结果 | 保存选题和资料 |
 
-> **AICodeWith 模型配置（可选）：**原演示用千问办公安装工具。若要让模型请求走 AICodeWith，可选择已配置自定义模型的 WorkBuddy（[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)）或[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)；依旧按 Agent Reach 和 TrendRadar 的官方说明安装，并分别验证 Skill/MCP 工具能否调用，再继续练习。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
+> **AICodeWith 模型配置：**原演示用千问办公安装工具。若要让模型请求走 AICodeWith，可选择已配置自定义模型的 WorkBuddy（[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)）或[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)；依旧按 Agent Reach 和 TrendRadar 的官方说明安装，并分别验证 Skill/MCP 工具能否调用，再继续练习。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
 
 ## 第一步｜安装 Agent Reach
 

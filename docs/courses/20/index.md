@@ -33,7 +33,7 @@ outline: [2, 3]
 
 → **如果要写作、改写、润色、检查逻辑**，继续用 [**ChatGPT**](<https://chatgpt.com/>)** / **[**DeepSeek**](<https://chat.deepseek.com/>)** / **[**Kimi**](<https://www.kimi.com/>)
 
-> **AICodeWith 模型配置（可选）：**在学术改写、结构分析和实际文档处理阶段，可使用[Chatbox 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/chatbox)或[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)。保留知网、Google Scholar、Zotero 等原工具；先取得真实文献，再交给模型分析，引用需逐条核验。
+> **AICodeWith 模型配置：**在学术改写、结构分析和实际文档处理阶段，可使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)或[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)。保留知网、Google Scholar、Zotero 等原工具；先取得真实文献，再交给模型分析，引用需逐条核验。 已有官方配置先备份，避免直接覆盖原配置。
 
 ## 第二部分 动手实操：从找到一篇合适的参考范文，到搭建自己的论文框架
 

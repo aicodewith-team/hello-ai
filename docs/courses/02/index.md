@@ -36,7 +36,7 @@ outline: [2, 3]
 
 → 如果追求设计感且不赶时间，用 [WorkBuddy](<https://www.workbuddy.cn>) 或 [Gamma](<https://gamma.app>)
 
-> **AICodeWith 模型配置（可选）：**使用 WorkBuddy 生成汇报初稿、PPT 或图表时，可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置模型，再沿用下方提示词。WPS、即触等工具的模板和排版功能仍按原方式使用。
+> **AICodeWith 模型配置：**使用 WorkBuddy 生成汇报初稿、PPT 或图表时，可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置模型，再沿用下方提示词。WPS、即触等工具的模板和排版功能仍按原方式使用。
 
 ### 最基础案例：做汇报PPT
 

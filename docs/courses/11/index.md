@@ -39,7 +39,7 @@ outline: [2, 3]
 
 → 需要把结果变成正式文档：配合 [WPS](<https://www.wps.cn/>) / [腾讯文档](<https://docs.qq.com/>)
 
-> **AICodeWith 模型配置（可选）：**纯文本提示词也可以在[Chatbox 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/chatbox)配置成功后直接练习。AICodeWith API 按量计费，与原有免费网页对话入口不同；不必修改后面的 RTFC 公式或案例。
+> **AICodeWith 模型配置：**纯文本提示词也可以在[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)配置成功后直接练习。AICodeWith API 按量计费，与原有免费网页对话入口不同；不必修改后面的 RTFC 公式或案例。 已有官方配置先备份，避免直接覆盖原配置。
 
 ## **二、动手实操：撰写/润色制作周报的提示词**
 

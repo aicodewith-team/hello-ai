@@ -15,7 +15,7 @@ outline: [2, 3]
 
 正式开始之前，先认识一下这节课会用到的几个功能位置。后面每一步的操作，都发生在这些地方。
 
-> **AICodeWith 模型配置（可选）：**正式分析前，可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置模型，并确认对话区选用了该模型。成绩属于个人信息，练习用匿名成绩表，不上传姓名、学号等无关身份数据。
+> **AICodeWith 模型配置：**正式分析前，可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置模型，并确认对话区选用了该模型。成绩属于个人信息，练习用匿名成绩表，不上传姓名、学号等无关身份数据。
 
 ### 1. 左侧：新建任务与资料库
 

@@ -41,7 +41,7 @@ outline: [2, 3]
 
 推荐路线：AI 对话工具设计问卷 → 问卷星 / 腾讯问卷发放回收。
 
-> **AICodeWith 模型配置（可选）：**问卷结构、题目与选项的草拟可以直接在[Chatbox 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/chatbox)中完成。问卷星、飞书问卷等仍负责发放与回收；不要把受访者信息或已经回收的敏感问卷数据交给未授权的模型。
+> **AICodeWith 模型配置：**问卷结构、题目与选项的草拟可以直接在[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)中完成。问卷星、飞书问卷等仍负责发放与回收；不要把受访者信息或已经回收的敏感问卷数据交给未授权的模型。 已有官方配置先备份，避免直接覆盖原配置。
 
 ## **二、基础案例：从一句想法到一份能发放的问卷**
 

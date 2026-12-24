@@ -70,7 +70,7 @@ LangGraph 的持久化和中断机制、Dify 的人工审核与运行追踪，�
 
 如果你没有明确的办公生态，直接跟随本教程使用 WorkBuddy。先走通这一条路线，不需要同时学习工作流平台或私有部署框架。
 
-> **AICodeWith 模型配置（可选）：**在 WorkBuddy 中创建专家前，可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)选择模型；Skill、知识库、连接器及自动化权限继续按本课单独配置。先跑一次手动任务，在后台核对模型调用，再设置定时任务。
+> **AICodeWith 模型配置：**在 WorkBuddy 中创建专家前，可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)选择模型；Skill、知识库、连接器及自动化权限继续按本课单独配置。先跑一次手动任务，在后台核对模型调用，再设置定时任务。
 
 ## 5. 最基础案例：搭建“每日 AI 行业情报助理”
 

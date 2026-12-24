@@ -23,7 +23,7 @@ Skill 可以理解为**给 AI 准备的一份工具说明书**：它告诉 AI �
 
 以后如果遇到相同类型的任务，就不需要从头解释了。
 
-> **AICodeWith 模型配置（可选）：**使用 Skill 前，可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置语言模型；模型 Key 与 Skill 自己可能需要的其他授权不同。完成配置后再查找、安装或创建技能。
+> **AICodeWith 模型配置：**使用 Skill 前，可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置语言模型；模型 Key 与 Skill 自己可能需要的其他授权不同。完成配置后再查找、安装或创建技能。
 
 ## 三、去技能市场找
 

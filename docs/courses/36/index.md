@@ -51,7 +51,7 @@ outline: [2, 3]
 
 初次练习只分析一个月。只授权访问账单所在文件夹，不提供无关文件；生成的报告仍需自己核对。
 
-> **AICodeWith 模型配置（可选）：**用 WorkBuddy 整理账单前，可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置语言模型。优先使用练习数据或脱敏副本，隐藏账号、完整卡号和交易对手身份；不要给 AI 支付权限，WPS 核对步骤不变。
+> **AICodeWith 模型配置：**用 WorkBuddy 整理账单前，可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置语言模型。优先使用练习数据或脱敏副本，隐藏账号、完整卡号和交易对手身份；不要给 AI 支付权限，WPS 核对步骤不变。
 
 ## 5. 基础案例：生成一份月度收支报告
 

@@ -46,7 +46,7 @@ outline: [2, 3]
 
 > [**Overleaf**](<https://www.overleaf.com/>)** 找模板 → AI 分析 JD 和优化内容 → AI 根据模板生成 LaTeX 代码 → **[**Overleaf**](<https://www.overleaf.com/>)** 编译并导出 PDF**
 
-> **AICodeWith 模型配置（可选）：**长文本改写和 LaTeX 简历代码生成可使用[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)，或通过[Chatbox 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/chatbox)生成可复制的文案。保留 Overleaf 的编译和预览步骤；练习时使用去掉身份证件、地址、电话等敏感信息的简历副本。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
+> **AICodeWith 模型配置：**长文本改写和 LaTeX 简历代码生成可使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)，同时生成可复制的文案。保留 Overleaf 的编译和预览步骤；练习时使用去掉身份证件、地址、电话等敏感信息的简历副本。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
 
 ## 二、动手操作基础案例：用 AI + Overleaf 制作一份针对岗位的简历
 

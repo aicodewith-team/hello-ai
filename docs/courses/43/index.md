@@ -27,7 +27,7 @@ outline: [2, 3]
 
 写教案可以让它自由发挥，填申报表、整理材料，就让它戴着镣铐跳舞。核心心法就一条：**先把规则喂进去，再让它写。规则给得越全，返工就越少。**
 
-> **AICodeWith 模型配置（可选）：**如需通过 WorkBuddy 自动填写材料，可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)接入模型。仅对获准处理的模板和脱敏练习材料操作，提交前由老师核对填写规则。
+> **AICodeWith 模型配置：**如需通过 WorkBuddy 自动填写材料，可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)接入模型。仅对获准处理的模板和脱敏练习材料操作，提交前由老师核对填写规则。
 
 ## 三、第一步：把要求给它
 

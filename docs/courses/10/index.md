@@ -57,7 +57,7 @@ outline: [2, 3]
 
 判断标准很简单：现有工具能够稳定读取输入、保存结果并留下运行记录，就不要为了“功能更多”更换平台。
 
-> **AICodeWith 模型配置（可选）：**按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)设置 WorkBuddy 的语言模型，再手动跑通热点新闻流程。后续定时执行前确认所选模型与预算；飞书多维表格、通知渠道仍使用自己的授权。
+> **AICodeWith 模型配置：**按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)设置 WorkBuddy 的语言模型，再手动跑通热点新闻流程。后续定时执行前确认所选模型与预算；飞书多维表格、通知渠道仍使用自己的授权。
 
 ## 5. 基础案例：自动收集关注领域的热点新闻
 

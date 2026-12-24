@@ -33,7 +33,7 @@ outline: [2, 3]
 
 即梦 AI 与可灵 AI 二选一即可。
 
-> **AICodeWith 模型配置（可选）：**分镜提示与剪辑清单可在[Chatbox 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/chatbox)中完成；角色图和参考图创作可进入[AICodeWith AI 生图](https://aicodewith.ai/zh/ai-image)，图生视频可进入[AICodeWith AI 视频](https://aicodewith.ai/zh/ai-video)。首尾帧、参考图和时长需以所选模型实际支持的参数为准，配音和剪辑仍沿用原有工具。下文截图展示原演示工具，操作界面可能不同。
+> **AICodeWith 模型配置：**分镜提示与剪辑清单可在[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)中完成；角色图和参考图创作可进入[AICodeWith AI 生图](https://aicodewith.ai/zh/ai-image)，图生视频可进入[AICodeWith AI 视频](https://aicodewith.ai/zh/ai-video)。首尾帧、参考图和时长需以所选模型实际支持的参数为准，配音和剪辑仍沿用原有工具。下文截图展示原演示工具，操作界面可能不同。 已有官方配置先备份，避免直接覆盖原配置。
 
 ## 第二部分：微场景：生成同一角色的首帧和尾帧
 

@@ -45,7 +45,7 @@ outline: [2, 3]
 
 **推荐路线：flomo 记灵感 + ima 存资料、答问题。**
 
-> **AICodeWith 模型配置（可选）：**如需让 AI 整理已授权导出的笔记或本地 Markdown 文件，可使用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)，或者[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)选择专用笔记目录。flomo、ima、Obsidian 的原生功能不变；若 Obsidian 插件实际支持 OpenAI 兼容接口，参考[API 配置](https://docs.aicodewith.ai/zh/docs/developer-chat-completions)并按插件要求填写地址、模型和密钥。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
+> **AICodeWith 模型配置：**如需让 AI 整理已授权导出的笔记或本地 Markdown 文件，可使用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)，或者[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)选择专用笔记目录。flomo、ima、Obsidian 的原生功能不变；若 Obsidian 插件实际支持 OpenAI 兼容接口，参考[API 配置](https://docs.aicodewith.ai/zh/docs/developer-chat-completions)并按插件要求填写地址、模型和密钥。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
 
 ## 二、动手实操：三步搭一个随问随答的个人知识库
 

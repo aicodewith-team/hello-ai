@@ -51,7 +51,7 @@ AI 适合快速探索视觉方向；重要文字、事实信息、人物肖像�
 
 不要把个人敏感照片或未公开的商业资料上传到不熟悉的平台。商业项目需单独核对平台授权范围和素材来源。
 
-> **AICodeWith 模型配置（可选）：**可直接在[AICodeWith AI 生图](https://aicodewith.ai/zh/ai-image)选择合适模型、填写提示词并上传有权使用的参考图；需要生成视频时使用[AICodeWith AI 视频](https://aicodewith.ai/zh/ai-video)。准备海报文字或绘图提示词可使用[Chatbox 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/chatbox)。原示例截图来自即梦等工具，具体参数、画幅与费用以所选模型页面为准，后续文字排版不变。
+> **AICodeWith 模型配置：**可直接在[AICodeWith AI 生图](https://aicodewith.ai/zh/ai-image)选择合适模型、填写提示词并上传有权使用的参考图；需要生成视频时使用[AICodeWith AI 视频](https://aicodewith.ai/zh/ai-video)。准备海报文字或绘图提示词可使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)。原示例截图来自即梦等工具，具体参数、画幅与费用以所选模型页面为准，后续文字排版不变。 已有官方配置先备份，避免直接覆盖原配置。
 
 ## 5. 基础案例：做一张咖啡店秋日活动海报底图
 

@@ -48,7 +48,7 @@ outline: [2, 3]
 
 **海外或有条件使用：**ChatGPT + Word / WPS
 
-> **AICodeWith 模型配置（可选）：**课堂汇报稿可以使用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)处理文件与导出，也可以使用[Chatbox 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/chatbox)完成文本改写。先选一个客户端配置好，再用下文同一套提示词。
+> **AICodeWith 模型配置：**课堂汇报稿可以使用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)处理文件与导出，也可以使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)完成文本改写。先选一个客户端配置好，再用下文同一套提示词。 已有官方配置先备份，避免直接覆盖原配置。
 
 ## 第二部分 动手实操：用 AI 完成一份课堂汇报稿
 

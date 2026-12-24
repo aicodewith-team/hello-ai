@@ -17,7 +17,7 @@ outline: [2, 3]
 | **知乎** | 先回答“怎样保留个人表达？” | 1 个标题＋回答 |
 | **小红书** | 先给结论，再列出三步做法 | 1 个标题＋正文＋封面字＋3 页图卡字 |
 
-> **AICodeWith 模型配置（可选）：**三个平台的文案改写都是文本任务，用[Chatbox 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/chatbox)配置一个合适模型即可开始；无需分别安装三个平台的 AI 工具，最终发布与审核在各自平台完成。
+> **AICodeWith 模型配置：**三个平台的文案改写都是文本任务，用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)配置一个合适模型即可开始；无需分别安装三个平台的 AI 工具，最终发布与审核在各自平台完成。 已有官方配置先备份，避免直接覆盖原配置。
 
 ## 第一步｜准备母稿
 

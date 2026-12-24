@@ -19,7 +19,7 @@ outline: [2, 3]
 
 WorkBuddy 的自动化功能就是帮我们解决这个问题。我们只需要设置一次，告诉它**「做什么」和「什么时候做」**，之后它就会像一个准时打卡的员工，到点自动开工，做完把成果放到指定的文件夹里，等待我们查看。
 
-> **AICodeWith 模型配置（可选）：**试跑教学周报前先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置模型。确认实际自动化任务选择该模型，并核对一次调用记录；定时任务仍按照本课配置触发规则，注意费用和本机运行条件。
+> **AICodeWith 模型配置：**试跑教学周报前先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置模型。确认实际自动化任务选择该模型，并核对一次调用记录；定时任务仍按照本课配置触发规则，注意费用和本机运行条件。
 
 ## 二、先认识自动化页面
 
