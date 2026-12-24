@@ -27,6 +27,8 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**成员需要在各自的客户端按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置自己的模型服务和凭据。共享 Skill 时只导出规则和必要的非敏感资源，不要打包 API Key、登录状态或个人配置。
 
+**模型推荐：**Claude Sonnet 5.6（整理共享技能的规则与流程）；GPT-6.2 Sol（验证团队复用结果和修改技能文档）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 三、共享有两条路
 
 如果你使用的是支持团队协作的版本，可以把技能配置为**项目级技能**，让项目成员共同使用。如果暂时没有团队项目，也可以通过**导出和导入技能包**完成共享。

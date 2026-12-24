@@ -47,6 +47,8 @@ AI 可能看错图片、周次或日期；导入前要核对原课表。
 
 > **AICodeWith 模型配置：**用 WorkBuddy 生成 ICS 文件前，可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)完成模型接入。仍按本课检查日期、时区及课程重复规则，然后手动导入手机日历，不用将日历账号密码提供给模型。
 
+**模型推荐：**GPT-6.1 Terra（解析课表和日期）；GPT-6.1 Sol（生成、检查 ICS 文件与重复规则）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ### 5. 基础案例：把一学期课程表导入手机日历
 
 准备课表文件、学期第一周周一日期、节次起止时间，以及学校公布的调休或停课安排。不要把包含学号等不必要个人信息的文件上传给不信任的工具。

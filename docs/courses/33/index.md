@@ -17,6 +17,8 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**原演示用千问办公安装工具。若要让模型请求走 AICodeWith，可选择已配置自定义模型的 WorkBuddy（[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)）或[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)；依旧按 Agent Reach 和 TrendRadar 的官方说明安装，并分别验证 Skill/MCP 工具能否调用，再继续练习。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
 
+**模型推荐：**DeepSeek V4.1 Flash（`deepseek-flash`，TrendRadar 独立 API 的高频摘要与筛选）；GPT-6.1 Sol（深入选题对比与信息组织）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 第一步｜安装 Agent Reach
 
 ## 1. 打开 千问办公，新建任务

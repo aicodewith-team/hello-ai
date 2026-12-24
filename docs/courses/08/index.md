@@ -74,6 +74,8 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**想通过自定义 API 模型完成本地 HTML 原型，可以选用[Trae 接入教程](https://docs.aicodewith.ai/zh/docs/trae)或[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)，准备独立练习文件夹，再使用同一份速记卡片需求。原 ZCode、秒悟、扣子的云端发布或远程功能仍按各自平台配置。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
 
+**模型推荐：**GPT-6.2 Sol（功能原型、持续迭代）；Claude Sonnet 5.6（设计实现和代码调整）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 5. 最基础案例：做一页期末速记卡片
 
 这次只做一个动作：**打开页面看到一张卡片，点一下翻到背面看答案。**

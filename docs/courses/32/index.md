@@ -49,6 +49,8 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**先按照[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)接入 WorkBuddy 的语言模型。Skill 的多模态分析还需单独配置接口，见本课第二步；WorkBuddy 能回复不表示 Skill 已接通。
 
+**模型推荐：**GPT-6.1 Terra（WorkBuddy 中的账号数据归纳）；GPT-6.3 Astra（公开封面看图分析，Skill 端须验证图像输入兼容性）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ### 等待执行，按提示完成本机操作
 
 复制下面的安装请求：

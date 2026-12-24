@@ -29,6 +29,8 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**如需通过 WorkBuddy 自动填写材料，可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)接入模型。仅对获准处理的模板和脱敏练习材料操作，提交前由老师核对填写规则。
 
+**模型推荐：**GPT-6.1 Terra（常规行政文案与字段填写）；GPT-6.1 Sol（复杂模板、规则及批量文档处理）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 三、第一步：把要求给它
 
 我把那份模板和填写说明上传给 WorkBuddy——点输入框的「添加文件」，选本地文件就行。

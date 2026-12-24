@@ -35,6 +35,8 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**分镜提示与剪辑清单可在[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)中完成；角色图和参考图创作可进入[AICodeWith AI 生图](https://aicodewith.ai/zh/ai-image)，图生视频可进入[AICodeWith AI 视频](https://aicodewith.ai/zh/ai-video)。首尾帧、参考图和时长需以所选模型实际支持的参数为准，配音和剪辑仍沿用原有工具。下文截图展示原演示工具，操作界面可能不同。 已有官方配置先备份，避免直接覆盖原配置。
 
+**模型推荐：**GPT-6.1 Terra（分镜脚本）；Nano Banana 2（角色、参考图与关键画面）；Seedance 2（生成短镜头，须确认所需参考帧参数）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 第二部分：微场景：生成同一角色的首帧和尾帧
 
 **做出的东西：**两张 9:16 图片，分别作为视频首帧和尾帧，同时这两张作品生成一个视频

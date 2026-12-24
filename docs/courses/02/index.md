@@ -38,6 +38,8 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**使用 WorkBuddy 生成汇报初稿、PPT 或图表时，可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置模型，再沿用下方提示词。WPS、即触等工具的模板和排版功能仍按原方式使用。
 
+**模型推荐：**GPT-6.1 Sol（汇报大纲与图表内容）；Claude Sonnet 5.6（逐页文案和演示结构）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ### 最基础案例：做汇报PPT
 
 #### 第一步 汇总原始素材发给AI

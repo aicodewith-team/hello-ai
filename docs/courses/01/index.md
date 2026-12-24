@@ -41,6 +41,8 @@ outline: [2, 3]
 
 首次使用时，先[创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)，按所选客户端的教程设置模型。发送测试消息并到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对调用后，再继续下方的文档实操。API 按实际使用计费；不要在聊天、截图或共享文件中暴露完整密钥。已有配置的用户可跳过；腾讯文档、金山文档等连接器的授权仍需单独完成。已有官方登录或自定义配置时先备份，优先使用[CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch)切换，避免直接覆盖原配置。
 
+**模型推荐：**Claude Sonnet 5.6（日常报告、结构梳理）；GPT-6.1 Sol（较长的文档和多轮修改）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 1. 安装文档相关skill（可跳过）
 
 [SkillHub](<https://www.skillhub.cn/>)上有很多办公效率、文档处理、表格处理、PPT 生成和会议纪要相关技能。

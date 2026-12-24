@@ -72,6 +72,8 @@ LangGraph 的持久化和中断机制、Dify 的人工审核与运行追踪，�
 
 > **AICodeWith 模型配置：**在 WorkBuddy 中创建专家前，可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)选择模型；Skill、知识库、连接器及自动化权限继续按本课单独配置。先跑一次手动任务，在后台核对模型调用，再设置定时任务。
 
+**模型推荐：**Claude Sonnet 5.6（智能体任务拆解、工具协作）；GPT-6.2 Sol（多步骤自动化运行与调试）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 5. 最基础案例：搭建“每日 AI 行业情报助理”
 
 ~~本案例~~先创建一个职责明确的专家，再把验证通过的任务设置成自动化。最终每天生成一份带来源的 Markdown 简报，但不自动对外发布。

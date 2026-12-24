@@ -56,6 +56,8 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**会议平台完成转写后，如需用 WorkBuddy 做纪要归纳、待办提取或可编辑文件，可参考[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)。录音转写、会议平台授权和模型调用是独立的能力。
 
+**模型推荐：**GPT-6.1 Terra（常规转写文本归纳）；Gemini 4 Neon（长会议材料梳理与行动项总结）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 5. 基础案例：自动整理一次项目周会
 
 **案例目标：**把一份项目周会逐字稿整理成结构化纪要、行动项、待确认事项和运行日志。

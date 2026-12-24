@@ -52,6 +52,8 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**用 WorkBuddy 整理前，先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)验证模型接通；只选练习文件夹和默认权限。Windows 文件备份、PowerRename 等辅助工具无需更改。
 
+**模型推荐：**Claude Sonnet 5.6（文件分类规则和安全执行）；GPT-6.1 Sol（批量整理与文件索引）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 5. 基础案例：整理一个杂乱的下载文件夹
 
 本案例只整理一个包含 10～20 个非敏感文件的练习文件夹。你只需选定工作空间并发送一次指令，WorkBuddy 就会按文件类型创建分类目录、移动能明确识别的文件，并把不确定项留在“待确认”目录。

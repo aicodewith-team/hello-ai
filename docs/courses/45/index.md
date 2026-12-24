@@ -21,6 +21,8 @@ WorkBuddy 的自动化功能就是帮我们解决这个问题。我们只需要�
 
 > **AICodeWith 模型配置：**试跑教学周报前先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置模型。确认实际自动化任务选择该模型，并核对一次调用记录；定时任务仍按照本课配置触发规则，注意费用和本机运行条件。
 
+**模型推荐：**GPT-6.1 Terra（固定模板周报、重复文本任务）；Claude Sonnet 5.6（需要多文件协作的自动化任务）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 二、先认识自动化页面
 
 打开自动化页面，点击「定时任务」，可以看到已经安排的自动化任务；点击「运行记录」，可以看到已完成的历史任务。

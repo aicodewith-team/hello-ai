@@ -17,6 +17,8 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**正式分析前，可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置模型，并确认对话区选用了该模型。成绩属于个人信息，练习用匿名成绩表，不上传姓名、学号等无关身份数据。
 
+**模型推荐：**GPT-6.2 Sol（成绩统计、分组和图表）；GPT-6.3 Astra（复杂学情分析和口径检查）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ### 1. 左侧：新建任务与资料库
 
 **新建任务**开启一轮新的分析；**资料库**用来管理上传的素材文档（成绩表、口径卡等）；**空间**用于切换不同项目的数据与会话。红框与箭头标出了具体位置。

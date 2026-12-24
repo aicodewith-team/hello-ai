@@ -42,6 +42,8 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**对照复习材料生成小测和 HTML 交互卡片时，可以使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)进行出题、核验，并在独立文件夹生成和保存页面。题库仍是检查覆盖面、答案准确性的外部依据。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
 
+**模型推荐：**GPT-6.1 Terra（依据材料出题、解释答案）；GPT-6.1 Sol（制作可交互的 HTML 测验卡片）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ### 1.4 基础案例（5分钟）
 
 **场景**：python小测

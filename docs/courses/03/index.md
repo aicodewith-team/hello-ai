@@ -60,6 +60,8 @@ AI 可以帮助清洗、计算和制图，但指标口径与业务原因必须�
 
 > **AICodeWith 模型配置：**通过[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)完成模型设置后，再上传练习 Excel/CSV。模型接入不替代在线表格连接器授权，真实业务数据只在获得授权并脱敏后使用。
 
+**模型推荐：**GPT-6.2 Sol（表格清洗、统计与图表）；GPT-6.3 Astra（较复杂的跨表分析和指标核验）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 4. 基础案例：分析一份销售明细表
 
 本教程使用配套数据包“星河办公科技\_销售分析练习数据.xlsx”，模拟一家国内 AI 办公软件公司的半年销售数据。目标是回答：销售表现如何，问题集中在哪里，下一阶段优先采取什么行动？

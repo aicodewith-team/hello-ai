@@ -21,6 +21,8 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**WorkBuddy 可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置语言模型，用于问答和资料整理。其中 ima、企业微信等知识库连接器各有独立授权，模型 Key 不能代替连接器凭据。
 
+**模型推荐：**Claude Sonnet 5.6（教学资料整理与知识库协作）；GPT-6.1 Sol（多份文档之间的关联与问答）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 打开 WorkBuddy，建立知识库我推荐两种形式。第一种就是它自带的「资料库」功能：我们在任务中生成的一些资料、材料，全都汇总到这个位置，方便我们查找。
 
 点击搜索，可以筛选我们之前已经生成过的文件；这里也会按照文件类型来分类。

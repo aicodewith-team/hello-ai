@@ -49,6 +49,8 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**本课使用 Codex 指挥 ChatCut 时，可先按[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)设置模型；已有官方配置者先备份，参考[CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch)切换。ChatCut 仍需按下方官方流程独立授权并验证项目访问，模型服务并不替代剪辑工具。
 
+**模型推荐：**GPT-6.1 Sol（整理剪辑要求与素材清单）；GPT-6.3 Astra（复杂剪辑计划与多步骤指令）。现有素材的实际剪辑仍由 ChatCut 完成。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+
 ## 把 ChatCut 接到 Codex
 
 1. 登录 [ChatCut 网页](<http://chatcut.io/zh>)，打开右上角头像菜单中的 **Agent Plugin**。

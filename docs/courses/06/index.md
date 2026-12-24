@@ -47,7 +47,9 @@ outline: [2, 3]
 
 **推荐路线：**任一通用AI写邮件 + 163 / edu 邮箱发送 → 需要了解导师近况时配合秘塔 AI 搜索 → 简历附件需要润色时再回到 AI
 
-> **AICodeWith 模型配置：**邮件起草、润色推荐使用 [Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)。若当前 Codex 接入环境支持该模型，优先选择 [Gemini 4 Neon](https://aicodewith.ai/zh/gemini-4-neon)（`gemini-4-neon`），用于优化邮件表达、调整语气和润色文字。已有官方配置先备份；配置后先测试并核对 [使用记录](https://aicodewith.ai/zh/dashboard/usage-records)，再复制下文提示词。导师资料仍到院校官网核实，邮箱登录和发信仍由本人完成，避免输入不必要的个人信息。
+> **AICodeWith 模型配置：**邮件起草、润色推荐使用 [Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)。已有官方配置先备份；配置后先测试并核对 [使用记录](https://aicodewith.ai/zh/dashboard/usage-records)，再复制下文提示词。导师资料仍到院校官网核实，邮箱登录和发信仍由本人完成，避免输入不必要的个人信息。
+
+**模型推荐：**优先 Gemini 4 Neon（`gemini-4-neon`，适合邮件措辞、语气调整和文字润色）；GPT-6.1 Terra（日常自荐邮件初稿）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## **二、动手实操：完成一封得体的自荐邮件**
 
