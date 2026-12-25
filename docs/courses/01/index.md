@@ -39,7 +39,7 @@ outline: [2, 3]
 
 1. 安装文档相关skill（可跳过）
 
-WorkBuddy 内置办公文档处理能力，先尝试使用；有需要时可通过 [SkillHub](<https://www.skillhub.cn/>) 补充文档、表格、PPT 及会议纪要相关技能。
+WorkBuddy 内置办公文档处理能力，先尝试使用；有需要时可通过 [SkillHub 技能商店](https://skillhub.cn/) 补充文档、表格、PPT 及会议纪要相关技能。如果网页暂时无法访问，也可在 WorkBuddy 左侧「专家·技能·连接器」的技能市场中搜索和安装，参见 [WorkBuddy 官方技能指南](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)。
 
 | Skill 名称 | 适合处理 | 本章怎么用 | 注意点 |
 | --- | --- | --- | --- |
@@ -54,8 +54,8 @@ WorkBuddy 内置办公文档处理能力，先尝试使用；有需要时可通�
 ### 给 WorkBuddy 的安装指令
 
 ```text
-请先阅读并按 https://skillhub.cn/install/skillhub.md 的说明安装 SkillHub 商店。
-然后在 SkillHub 中依次搜索并安装：
+请先在 WorkBuddy 的技能市场中查找以下技能；如果确实需要单独安装 SkillHub，请参考 https://skillhub.cn/install/skillhub.md 的官方安装说明。
+然后搜索并安装：
 Word / DOCX、Office Document Specialist Suite、腾讯文档 TENCENT DOCS、Markdown Converter、腾讯会议；
 如果我的日常文件也在 WPS / 金山文档中，再安装 wps 和 kdocs skill。
 安装后请逐项验证能否调用，并用表格返回 Skill 名称、安装状态、适用任务和缺失的授权；
@@ -278,4 +278,4 @@ Word / DOCX、Office Document Specialist Suite、腾讯文档 TENCENT DOCS、Mar
 
 1. [WorkBuddy 蓝皮书：办公三件套——Word、Excel、PPT](<https://workbuddy.homes/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 11 章 办公三件套：Word、Excel、PPT/>)
 2. [WorkBuddy 官方文档：办公文档四件套](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Office-Document-Suite)
-3. [SkillHub 技能商店](<https://www.skillhub.cn/>)及[安装说明](<https://skillhub.cn/install/skillhub.md>)
+3. [SkillHub 技能商店](<https://skillhub.cn/>)及[安装说明](<https://skillhub.cn/install/skillhub.md>)
