@@ -21,7 +21,7 @@ outline: [2, 3]
 
 1. 安装办公类 AI Agent
 
-本章优先推荐 [WorkBuddy](https://www.workbuddy.cn/)，适合日常文档、表格、PPT 及会议纪要等办公任务。也可以使用 Codex 或 Claude Code 处理本地文档和材料，三款工具均提供 AICodeWith 接入教程，选择其中一款即可。
+本章优先推荐 [WorkBuddy](https://www.workbuddy.cn/)，适合日常文档、表格、PPT 及会议纪要等办公任务。也可以使用 Codex 或 Claude 桌面版 处理本地文档和材料，三款工具均提供 AICodeWith 接入教程，选择其中一款即可。
 
 ### AICodeWith 模型配置
 
@@ -29,9 +29,9 @@ outline: [2, 3]
 | --- | --- | --- |
 | **首选** | WorkBuddy | [接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) |
 | 第二选择 | Codex 桌面版 | [接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app) |
-| 备选 | Claude Code（终端） | [接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/claude-code-cli) |
+| 备选 | Claude 桌面版 | [接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/claude-app) |
 
-首次使用时，先[创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)。本章以 WorkBuddy 为例：打开「设置 → 模型 → 添加模型」，选择合适的供应商，按[配置教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)填写接口地址、API Key 及模型名称，再切换到该模型。Codex 和 Claude Code 请分别按上表教程配置；已有官方登录或自定义配置时先备份，也可使用[CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch)切换。
+首次使用时，先[创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)。本章以 WorkBuddy 为例：打开「设置 → 模型 → 添加模型」，选择合适的供应商，按[配置教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)填写接口地址、API Key 及模型名称，再切换到该模型。Codex 和 Claude 桌面版请分别按上表教程配置。Claude 桌面版通过应用内的第三方推理配置填写 Gateway 地址、API Key 和模型 ID。Codex 已有官方登录或自定义配置时先备份，也可使用[CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch)切换。
 
 配置后发送测试消息，并到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对调用。API 按实际使用计费；不要在聊天、截图或共享文件中暴露完整密钥。腾讯文档、腾讯会议、金山文档等连接器的授权仍需单独完成。飞书、钉钉等办公平台中的材料也可以在获得授权后导出到本地练习目录。
 
@@ -62,7 +62,7 @@ Word / DOCX、Office Document Specialist Suite、腾讯文档 TENCENT DOCS、Mar
 没有找到的 Skill 不要用相似名称代替，标为“未找到”。
 ```
 
-若选择 Codex 或 Claude Code，请使用各自支持的文档技能或本地文件处理能力，不必照搬 WorkBuddy 的技能安装流程。处理在线办公文档时，需根据所选工具实际支持的连接器及授权操作。
+若选择 Codex 或 Claude 桌面版，请使用各自支持的文档技能或本地文件处理能力，不必照搬 WorkBuddy 的技能安装流程。处理在线办公文档时，需根据所选工具实际支持的连接器及授权操作。
 
 1. 确认办公任务的需求
 
