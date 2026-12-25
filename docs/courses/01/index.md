@@ -21,15 +21,15 @@ outline: [2, 3]
 
 1. 安装办公类 AI Agent
 
-本章优先推荐 [WorkBuddy](https://www.workbuddy.cn/)，适合日常文档、表格、PPT 及会议纪要等办公任务。也可以使用 Codex 或 Claude 桌面版 处理本地文档和材料，三款工具均提供 AICodeWith 接入教程，选择其中一款即可。
+本章以 [WorkBuddy](https://www.workbuddy.cn/) 为例，介绍日常文档、表格、PPT 及会议纪要的处理方法。也可使用 Codex 或 Claude 桌面版，选择其中一款即可。
 
 ### AICodeWith 模型配置
 
-| 推荐顺序 | AI 工具 | 安装与配置 |
-| --- | --- | --- |
-| **首选** | WorkBuddy | [接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) |
-| 第二选择 | Codex 桌面版 | [接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app) |
-| 备选 | Claude 桌面版 | [接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/claude-app) |
+| 工具 | 安装与配置教程 |
+| --- | --- |
+| WorkBuddy | [查看配置教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) |
+| Codex 桌面版 | [查看配置教程](https://docs.aicodewith.ai/zh/docs/codex-app) |
+| Claude 桌面版 | [查看配置教程](https://docs.aicodewith.ai/zh/docs/claude-app) |
 
 首次使用时，先[创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)。本章以 WorkBuddy 为例：打开「设置 → 模型 → 添加模型」，选择合适的供应商，按[配置教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)填写接口地址、API Key 及模型名称，再切换到该模型。Codex 和 Claude 桌面版请分别按上表教程配置。Claude 桌面版通过应用内的第三方推理配置填写 Gateway 地址、API Key 和模型 ID。Codex 已有官方登录或自定义配置时先备份，也可使用[CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch)切换。
 
