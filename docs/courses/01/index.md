@@ -19,33 +19,27 @@ outline: [2, 3]
 
 ## 第一部分
 
-1. 安装办公类AI Agent
+1. 安装办公类 AI Agent
 
-常用企微、腾讯文档、腾讯会议选[WorkBuddy](https://www.workbuddy.cn/)
-常用钉钉文档选[千问办公](<https://qwenwork.cn/>)
-
-常用飞书文档选[豆包工作](<https://www.doubao.com/work>) 
-想按 API Key 使用 CLI（如与 Obsidian 等开源工具联动），可选 [Claude Code + AICodeWith](https://docs.aicodewith.ai/zh/docs/claude-code-cli)。
-
-没有内存了[千问办公](<https://qwenwork.cn/>) 支持网页版，提供个人网盘功能区，也能打通飞书文档
+本章优先推荐 [WorkBuddy](https://www.workbuddy.cn/)，适合日常文档、表格、PPT 及会议纪要等办公任务。也可以使用 Codex 或 Claude Code 处理本地文档和材料，三款工具均提供 AICodeWith 接入教程，选择其中一款即可。
 
 ### AICodeWith 模型配置
 
-如果希望在办公过程中使用 Claude、GPT 等模型，可以通过 AICodeWith 接入自定义模型服务，无需更换已支持自定义模型的办公客户端。
+| 推荐顺序 | AI 工具 | 安装与配置 |
+| --- | --- | --- |
+| **首选** | WorkBuddy | [接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) |
+| 第二选择 | Codex 桌面版 | [接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app) |
+| 备选 | Claude Code（终端） | [接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/claude-code-cli) |
 
-| 工具 | 安装与配置教程 |
-| --- | --- |
-| WorkBuddy | [查看配置教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) |
-| Claude Code | [查看配置教程](https://docs.aicodewith.ai/zh/docs/claude-code-cli) |
-| Codex 桌面版（备选） | [查看配置教程](https://docs.aicodewith.ai/zh/docs/codex-app) |
+首次使用时，先[创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)。本章以 WorkBuddy 为例：打开「设置 → 模型 → 添加模型」，选择合适的供应商，按[配置教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)填写接口地址、API Key 及模型名称，再切换到该模型。Codex 和 Claude Code 请分别按上表教程配置；已有官方登录或自定义配置时先备份，也可使用[CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch)切换。
 
-首次使用时，先[创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)，按所选客户端的教程设置模型。发送测试消息并到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对调用后，再继续下方的文档实操。API 按实际使用计费；不要在聊天、截图或共享文件中暴露完整密钥。已有配置的用户可跳过；腾讯文档、金山文档等连接器的授权仍需单独完成。已有官方登录或自定义配置时先备份，优先使用[CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch)切换，避免直接覆盖原配置。
+配置后发送测试消息，并到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对调用。API 按实际使用计费；不要在聊天、截图或共享文件中暴露完整密钥。腾讯文档、腾讯会议、金山文档等连接器的授权仍需单独完成。飞书、钉钉等办公平台中的材料也可以在获得授权后导出到本地练习目录。
 
-**模型推荐：**Claude Sonnet 5.6（日常报告、结构梳理）；GPT-6.1 Sol（较长的文档和多轮修改）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+**模型推荐：**Claude Sonnet 5.6（日常报告、结构梳理）；GPT-6.1 Sol（较长的文档和多轮修改）。以上仅供参考，请根据所选客户端的模型协议、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 1. 安装文档相关skill（可跳过）
 
-[SkillHub](<https://www.skillhub.cn/>)上有很多办公效率、文档处理、表格处理、PPT 生成和会议纪要相关技能。
+WorkBuddy 内置办公文档处理能力，先尝试使用；有需要时可通过 [SkillHub](<https://www.skillhub.cn/>) 补充文档、表格、PPT 及会议纪要相关技能。
 
 | Skill 名称 | 适合处理 | 本章怎么用 | 注意点 |
 | --- | --- | --- | --- |
@@ -68,28 +62,11 @@ Word / DOCX、Office Document Specialist Suite、腾讯文档 TENCENT DOCS、Mar
 没有找到的 Skill 不要用相似名称代替，标为“未找到”。
 ```
 
-### 给千问办公的安装指令
-
-```text
-请先阅读并按 https://skillhub.cn/install/skillhub.md 的说明安装 SkillHub 商店。
-我的主要办公环境是钉钉与本地 Office，
-请优先安装 Word / DOCX、Office Document Specialist Suite、wps、kdocs skill 和 Markdown Converter；
-如果需要处理腾讯文档或腾讯会议材料，再安装腾讯文档 TENCENT DOCS 与腾讯会议。
-安装完成后，请分别测试“读取一份 DOCX”“把一份材料转为 Markdown”“创建一份可编辑文档”三个最小任务，并返回测试结果、所需授权和失败原因。
-```
-
-### 给豆包工作的安装指令
-
-```text
-请先阅读并按 https://skillhub.cn/install/skillhub.md 的说明安装 SkillHub 商店。
-在保留飞书文档原生能力的基础上，
-优先安装 Word / DOCX、Office Document Specialist Suite 和 Markdown Converter，
-用于本地 Office 文件与材料解析；
-需要跨平台协作时，再安装腾讯文档 TENCENT DOCS、kdocs skill、wps 和腾讯会议。
-安装后请列出“飞书原生能力直接完成”“需要 Skill 完成”“仍需人工授权”三类任务，并各跑一个最小示例验证。
-```
+若选择 Codex 或 Claude Code，请使用各自支持的文档技能或本地文件处理能力，不必照搬 WorkBuddy 的技能安装流程。处理在线办公文档时，需根据所选工具实际支持的连接器及授权操作。
 
 1. 确认办公任务的需求
+
+在已配置 AICodeWith 模型的 WorkBuddy 中新建任务，选择练习目录，再发送下方提示词。选用 Codex 或 Claude Code 时，也可在其工作目录中使用同样的本地文档任务提示词。
 
 | 问题 | 要说清什么 | 示例 |
 | --- | --- | --- |
@@ -176,7 +153,7 @@ Word / DOCX、Office Document Specialist Suite、腾讯文档 TENCENT DOCS、Mar
 
 ## 第二部分
 
-可收藏：你已经完成了例题，下次开始前可参照以下步骤与AI协作，**别再把模糊的工作扔给它。**
+可收藏：你已经完成了例题，下次开始前可参照以下步骤与 AI 协作，**别再把模糊的工作扔给它。**后续案例继续在已配置 AICodeWith 的 WorkBuddy 中练习；使用 Codex 或 Claude Code 时，先确保已安装所需文档处理技能并授权访问练习目录。
 
 | 步骤 | AI 做什么 | 人要确认什么 |
 | --- | --- | --- |
@@ -260,24 +237,29 @@ Word / DOCX、Office Document Specialist Suite、腾讯文档 TENCENT DOCS、Mar
 
 ### 进阶实战4：用AI排版Word文档
 
-如果你不知道 html 是干嘛的，那就不用管，只要知道，它可以用来排版就行。DeepSeek 会输出下图的结果，点击一下红框里的“运行”。
+如果你不知道 HTML 是干嘛的，那就不用管，只要知道它可以用来辅助排版就行。在已接入 AICodeWith 的 WorkBuddy 中打开文档任务，把要排版的文字和下面的提示词发给它。
 
 ```text
-将上述内容，转化为html的格式，格式要求如下：
+将上述内容转化为 HTML 格式，格式要求如下：
 标题：使用三号微软雅黑字体，加粗，蓝色。
 正文：使用四号微软雅黑字体，不加粗，黑色。
 重点概念：使用红色标出。纯字体内容排版，排版中不要出现其它元素。
+保持原文内容不变，请将完整 HTML 保存为工作目录中的 排版预览.html 文件，不要只输出代码。
 ```
+
+生成后，在工作目录中找到 `排版预览.html`，用浏览器打开，检查标题、关键词、字体等排版效果。如果只返回了代码，继续要求 AI 把代码保存为 HTML 文件。
+
+在浏览器中选中排版后的文字并复制到 Word，粘贴时选择「保留源格式」；如果更希望直接得到可编辑的 Word 文档，也可以让 WorkBuddy 根据同样的格式要求另存为 DOCX。Codex 或 Claude Code 同样可生成本地 HTML 文件，按此方法预览和复制。
+
+::: details 原课程历史截图（仅供排版效果参考）
+以下三张截图来自原课程中的 DeepSeek 网页示例，不是 WorkBuddy 的操作界面。请按照上面的新步骤操作，不需要寻找截图中的「运行」按钮。WorkBuddy 实操截图待补充。
 
 ![图片展示了DeepSeek将内容转化为HTML格式的界面。上方红框内有排版要求，如标题用三号微软雅黑黑体、加粗、蓝色，正文用四号微软雅黑体、不加粗、黑色，重点概念用红色标注等。下方是生成的纯字体内容排版的HTML文档，仅使用微软雅黑字体，无任何额外装饰元素。图片中“运行”按钮被红框突出显示，表明点击该按钮可将排版好的内容复制到Word文档中，与上下文介绍的将排版后内容复制粘贴到Word的操作相呼应。](../../public/course-assets/01/img-08.png)
 
-接着文字就排版好了。你看，就像下图这种样子。重点标题突出，关键词会用红色标注，比最初的排版好看多了。
-
 ![这张图片是DeepSeek工具输出的文档排版示例，展示了“AI绘图发展简史：从规则驱动到生成式艺术的革命”的相关内容。内容里有突出的重点标题，文中的关键词“ARON系统”和“The Painting Fool”以红色标注，符合上下文提到的DeepSeek输出的结果样式，且和文档中“重点标题突出，关键词会用红色标注”的说明相契合，用于说明AI排版后的效果。](../../public/course-assets/01/img-09.png)
 
-之后，你把排版后的内容复制下来，粘贴到 Word 文档里，就可以了。像下图这种操作。
-
 ![这张图片是DeepSeek工具的AI辅助文档写作界面，展示了AI排版的操作场景。界面左侧是AI生成的关于AI绘图发展简史的文本内容，涵盖了早期探索的规则驱动机械创作、深度学习时代开端等阶段的相关内容，右侧弹出的小窗口显示了复制操作的状态，红色箭头标注出了“复制”功能对应的位置，直观呈现了将AI生成内容复制到Word文档前的操作界面，呼应了文档中关于将AI排版后的内容复制到Word的相关说明。](../../public/course-assets/01/img-10.png)
+:::
 
 复制到 Word 里，最终的效果是下面这样。
 
@@ -295,12 +277,16 @@ Word / DOCX、Office Document Specialist Suite、腾讯文档 TENCENT DOCS、Mar
 
 ![图片展示了Word文档中右键菜单的“带格式粘贴”选项。在介绍AI排版Word文档时，提到复制排版后的内容到Word时，需注意是带格式粘贴，这样粘贴过去才是排版后的内容。图片中右键菜单展开，突出显示了“带格式粘贴”选项，其图标为一个带格式的剪贴板，旁边有红色框线强调。该图片直观呈现了操作要点，与上下文关于排版后内容粘贴方式的说明相契合。](../../public/course-assets/01/img-13.png)
 
-**第四，除了字体、标题、颜色，AI 还可以排版行间距、段间距等内容。**AI 的能力很强大，你有不同的排版需要，都可以尝试一下。**第五，如果你的文字内容比较少，也可以排版之后直接截图，这样会更好看。**我这里输入的提示词是：“把杜甫的诗《望岳》排版成html格式的海报形式。”输出是下图这种形式，直接把中间截个图，会更好看。
+**第四，除了字体、标题、颜色，AI 还可以排版行间距、段间距等内容。**AI 的能力很强大，你有不同的排版需要，都可以尝试一下。**第五，如果你的文字内容比较少，也可以排版之后直接截图，这样会更好看。**例如，在 WorkBuddy 中输入：“把杜甫的诗《望岳》排版成 HTML 格式的海报形式，并保存为 HTML 文件。”用浏览器打开生成的文件，就可以截图分享。
+
+::: details 原课程历史截图（仅供海报效果参考）
+下图为原课程的排版结果，并非 WorkBuddy 实操截图。
 
 ![这张图片展示了DeepSeek工具生成的杜甫《望岳》的排版成果，将古诗排版成了类似海报的样式。海报整体为米色底搭配浅棕色边框，上方以红色字体标注诗名“望岳”，下方标注“唐·杜甫”，中间依次呈现《望岳》的诗句内容，底部还标注了“唐诗三百首·五言古诗”，并配有红色的“杜甫之印”印章样式图案，符合上下文提及的AI将指定内容排版成海报形式的要求，整体排版美观规整，具备海报的设计感。](../../public/course-assets/01/img-14.png)
+:::
 
 ## 参考来源
 
 1. [WorkBuddy 蓝皮书：办公三件套——Word、Excel、PPT](<https://workbuddy.homes/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 11 章 办公三件套：Word、Excel、PPT/>)
-2. [豆包完整教程](<https://www.jxxy.net/ai/articles/doubao-full-tutorial/>)
+2. [WorkBuddy 官方文档：办公文档四件套](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Office-Document-Suite)
 3. [SkillHub 技能商店](<https://www.skillhub.cn/>)及[安装说明](<https://skillhub.cn/install/skillhub.md>)
