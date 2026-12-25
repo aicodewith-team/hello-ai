@@ -40,7 +40,7 @@ outline: [2, 3]
 
 **模型推荐：**GPT-6.1 Sol（汇报大纲与图表内容）；Claude Sonnet 5.6（逐页文案和演示结构）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
-### 最基础案例：做汇报PPT
+### 最基础案例：做汇报PPT（把对应提示词给 WorkBuddy） {#最基础案例-做汇报ppt}
 
 #### 第一步 汇总原始素材发给AI
 
