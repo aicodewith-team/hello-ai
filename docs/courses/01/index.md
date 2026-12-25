@@ -278,4 +278,4 @@ Word / DOCX、Office Document Specialist Suite、腾讯文档 TENCENT DOCS、Mar
 
 1. [WorkBuddy 蓝皮书：办公三件套——Word、Excel、PPT](<https://workbuddy.homes/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 11 章 办公三件套：Word、Excel、PPT/>)
 2. [WorkBuddy 官方文档：办公文档四件套](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Office-Document-Suite)
-3. [SkillHub 技能商店](<https://skillhub.cn/>)及[安装说明](<https://skillhub.cn/install/skillhub.md>)
+3. [SkillHub 技能商店](https://skillhub.cn/)及[WorkBuddy 技能安装说明](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
