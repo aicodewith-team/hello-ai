@@ -28,15 +28,15 @@ outline: [2, 3]
 
 ### 产品组合推荐
 
-先试 [WPS AI](<https://ai.wps.cn/>)（如果没装 WPS，就试[即触](<https://jcppt.com>)或[豆包](<https://www.doubao.com/>)）
+本章推荐使用 [WorkBuddy](https://www.workbuddy.cn/)，帮助整理原始材料、梳理汇报大纲、生成图表并制作可编辑的 PPT 初稿。
 
-→ 如果生成后数据被改了不能接受，换 [即触](<https://jcppt.com>)
+### AICodeWith 模型配置
 
-→ 如果需要云端协作，用 千问
+| 工具 | 安装与配置教程 |
+| --- | --- |
+| WorkBuddy | [查看配置教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) |
 
-→ 如果追求设计感且不赶时间，用 [WorkBuddy](<https://www.workbuddy.cn>) 或 [Gamma](<https://gamma.app>)
-
-> **AICodeWith 模型配置：**使用 WorkBuddy 生成汇报初稿、PPT 或图表时，可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置模型，再沿用下方提示词。WPS、即触等工具的模板和排版功能仍按原方式使用。
+首次使用时，先[创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)，按上方教程完成 WorkBuddy 的模型配置。发送测试消息并到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对调用后，即可使用下方的提示词制作汇报 PPT。生成后请核对关键数据和版式，再导出或编辑演示文件。
 
 **模型推荐：**GPT-6.1 Sol（汇报大纲与图表内容）；Claude Sonnet 5.6（逐页文案和演示结构）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
