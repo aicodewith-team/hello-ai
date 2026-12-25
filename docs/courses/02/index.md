@@ -233,7 +233,9 @@ CEO/决策统筹：负责每季度整体策略和最终决策
 
 ![图片展示的是ECharts热力图示例代码及效果。左侧代码编辑区有JS和TS代码，分别定义了hours、days、data等变量及option配置项。右侧是生成的热力图，以星期为行，小时为列，数值大小用颜色深浅表示，底部有颜色渐变条。该图与上下文紧密相关，是AI辅助PPT中使用ECharts制作可交互热力图的示例，可作为参考进行代码和数据处理。](../../public/course-assets/02/img-08.png)
 
-1. 示例代码和数据发给 AI，如[WorkBuddy](<https://www.workbuddy.cn/>)，简单说明，使用已接入 AICodeWith 的 WorkBuddy 生成本地 HTML 文件，直接在浏览器打开检查；原截图中的「运行」「下载」是 DeepSeek 网页端工具的界面。
+1. 将示例代码和数据发给 AI，如 [WorkBuddy](https://www.workbuddy.cn/)，简单说明需求，生成 HTML 文件后在浏览器打开检查。  
+   也可使用 [Codex 桌面版](https://docs.aicodewith.ai/zh/docs/codex-app) 生成 HTML。  
+   原截图为 DeepSeek 网页工具操作，仅供参考。
 
 ```bash
 我已给到代码示范，请你按实际数据给到html
