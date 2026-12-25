@@ -39,11 +39,19 @@ Stop（先停一下，不急着转发）；Investigate the Source（了解发布
 
 ### 3. 产品组合推荐
 
-不要同时安装很多检索工具。对初学者，建议沿着“[WorkBuddy](<https://www.workbuddy.cn/>)执行任务 → [秘塔AI搜索](<https://metaso.cn/>)/[Perplexity](<https://www.perplexity.ai/>)补充核验 → [飞书文档](<https://docs.feishu.cn/docs>)交付归档 → [WorkBuddy](<https://www.workbuddy.cn/>)自动化”的路线练习。
+本章推荐使用 [WorkBuddy](https://www.workbuddy.cn/)，通过联网搜索收集资料、核验来源、生成简报，并在流程稳定后设置定时任务。
 
-资料较多时再增加[Zotero](<https://www.zotero.org/>)，用它管理题录、全文、标签和笔记；普通新闻简报不必安装。
+### AICodeWith 模型配置
 
-> **AICodeWith 模型配置：**沿用本课 WorkBuddy 简报路线时，先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置模型。搜索、网页读取和飞书文档归档仍需相应工具及权限；模型回答不能替代多源核验。
+| 工具 | 安装与配置教程 |
+| --- | --- |
+| WorkBuddy | [查看配置教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) |
+
+首次使用时，先[创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)，按上方教程完成 WorkBuddy 的模型配置。发送测试消息并到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对调用后，再继续下方的实操。
+
+检索时可使用 WorkBuddy 的 [Web Search 技能](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Web-Search)（未安装时在技能市场搜索 `web-search`），必要时通过浏览器打开原始网页、官网或论文核验，模型回答不能替代多源核验。简报可在 [飞书文档](https://docs.feishu.cn/docs) 中归档（需相应授权）。
+
+资料较多时再增加 [Zotero](https://www.zotero.org/)，用它管理题录、全文、标签和笔记；普通新闻简报不必安装。
 
 **模型推荐：**GPT-6.1 Terra（日常资讯摘要）；GPT-6.3 Astra（多来源信息对比和综合分析）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 

@@ -28,19 +28,19 @@ outline: [2, 3]
 
 ### 产品组合推荐
 
-先试 [WPS AI](<https://ai.wps.cn/>)（如果没装 WPS，就试[即触](<https://jcppt.com>)或[豆包](<https://www.doubao.com/>)）
+本章推荐使用 [WorkBuddy](https://www.workbuddy.cn/)，帮助整理原始材料、梳理汇报大纲、生成图表并制作可编辑的 PPT 初稿。
 
-→ 如果生成后数据被改了不能接受，换 [即触](<https://jcppt.com>)
+### AICodeWith 模型配置
 
-→ 如果需要云端协作，用 千问
+| 工具 | 安装与配置教程 |
+| --- | --- |
+| WorkBuddy | [查看配置教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) |
 
-→ 如果追求设计感且不赶时间，用 [WorkBuddy](<https://www.workbuddy.cn>) 或 [Gamma](<https://gamma.app>)
-
-> **AICodeWith 模型配置：**使用 WorkBuddy 生成汇报初稿、PPT 或图表时，可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置模型，再沿用下方提示词。WPS、即触等工具的模板和排版功能仍按原方式使用。
+首次使用时，先[创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)，按上方教程完成 WorkBuddy 的模型配置。发送测试消息并到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对调用后，即可使用下方的提示词制作汇报 PPT。生成后请核对关键数据和版式，再导出或编辑演示文件。
 
 **模型推荐：**GPT-6.1 Sol（汇报大纲与图表内容）；Claude Sonnet 5.6（逐页文案和演示结构）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
-### 最基础案例：做汇报PPT
+### 最基础案例：做汇报PPT（把对应提示词给 WorkBuddy） {#最基础案例-做汇报ppt}
 
 #### 第一步 汇总原始素材发给AI
 
@@ -70,7 +70,7 @@ outline: [2, 3]
 
 #### 第三步 套模板
 
-拿这个大纲，去Gamma（免费AI PPT工具）或者WPS灵犀（lingxi.cn）里，选个模板套上去。每页的标题和要点已经有了，只需要调整措辞和配图。
+把这个大纲和选好的 PPT 模板交给 [WorkBuddy](https://www.workbuddy.cn/)，请它按模板生成可编辑的 PPT。每页的标题和要点已经有了，只需要调整措辞和配图。
 
 ```text
 第1页：封面
@@ -233,7 +233,9 @@ CEO/决策统筹：负责每季度整体策略和最终决策
 
 ![图片展示的是ECharts热力图示例代码及效果。左侧代码编辑区有JS和TS代码，分别定义了hours、days、data等变量及option配置项。右侧是生成的热力图，以星期为行，小时为列，数值大小用颜色深浅表示，底部有颜色渐变条。该图与上下文紧密相关，是AI辅助PPT中使用ECharts制作可交互热力图的示例，可作为参考进行代码和数据处理。](../../public/course-assets/02/img-08.png)
 
-1. 示例代码和数据发给AI，如[deeepseek](<https://chat.deepseek.com/>)，简单说明，点击【运行】，检查是自己想要的，再点击【下载】即可（也可将同一段代码和数据交给按[Codex 桌面版配置教程](https://docs.aicodewith.ai/zh/docs/codex-app)接入 AICodeWith 的 Codex（已有官方配置先备份），生成本地 HTML，直接在浏览器打开检查；原截图中的「运行」「下载」是网页端工具的界面。）
+1. 将示例代码和数据发给 AI，如 [WorkBuddy](https://www.workbuddy.cn/)，简单说明需求，生成 HTML 文件后在浏览器打开检查。  
+   也可使用 [Codex 桌面版](https://docs.aicodewith.ai/zh/docs/codex-app) 生成 HTML。  
+   原截图为 DeepSeek 网页工具操作，仅供参考。
 
 ```bash
 我已给到代码示范，请你按实际数据给到html
