@@ -45,6 +45,8 @@ outline: [2, 3]
 
 ## 4. 产品组合推荐
 
+> **AICodeWith 模型配置：**会议平台完成转写后，如需用 WorkBuddy 做纪要归纳、待办提取或可编辑文件，可参考[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)。录音转写、会议平台授权和模型调用是独立的能力。
+
 初学者先根据会议发生的平台和数据所在位置选择一个主工具，避免为了凑组合反复上传文件。只有需要跨文件、多步骤处理或定时执行时，再补充一个自动化工具。
 
 | 使用环境 | 主工具 | 何时增加补充工具 |
@@ -53,8 +55,6 @@ outline: [2, 3]
 | 会议主要在腾讯会议进行 | [腾讯会议](<https://meeting.tencent.com/>) | 平台纪要不能满足自定义字段或归档要求时再补充 |
 | 长录音、课程或访谈较多 | [通义听悟](<https://www.tingwu.cn/>) | 需要进一步生成特定格式的学习材料或访谈清单时再补充 |
 | 会议内容敏感 | 组织批准的本地或受控转写方案 | 仅将允许处理且已脱敏的文本交给后续工具 |
-
-> **AICodeWith 模型配置：**会议平台完成转写后，如需用 WorkBuddy 做纪要归纳、待办提取或可编辑文件，可参考[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)。录音转写、会议平台授权和模型调用是独立的能力。
 
 **模型推荐：**GPT-6.1 Terra（常规转写文本归纳）；Gemini 4 Neon（长会议材料梳理与行动项总结）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
