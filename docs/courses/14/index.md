@@ -33,7 +33,7 @@ outline: [2, 3]
 
 这份教程全程只用三类工具：
 
-→ 找角度、写文案、做图表：[WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) / [DeepSeek Harness](https://docs.aicodewith.ai/zh/docs/deepseekharness)。需要直接读取 Excel 时，优先使用配置好的 WorkBuddy。
+→ 找角度、写文案、做图表：[WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) / [DeepSeek Harness](https://docs.aicodewith.ai/zh/docs/deepseekharness) —— 若所用客户端支持上传 Excel，可直接用表格做练习，中文体验也不错。
 
 → 把文字和图表排成作品：用 PPT 或其他排版工具排成海报。
 
