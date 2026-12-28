@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 文案改写：一份素材，写成三个平台的内容
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7927)
-
 > 把同一份内容，改成公众号、知乎、小红书三个版本。不同平台有各自的风格特征，你只需提供观点和例子，AI 帮忙整理句子和各平台的适配风格，即可审核发布文案
 
 ## 三个平台风格和内容
@@ -19,7 +17,12 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**三个平台的文案改写都是文本任务，用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)配置一个合适模型即可开始；无需分别安装三个平台的 AI 工具，最终发布与审核在各自平台完成。 已有官方配置先备份，避免直接覆盖原配置。
 
-**模型推荐：**GPT-6.1 Terra（多平台文案初稿）；Gemini 4 Neon（调整语气、风格及文字润色）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+### 模型推荐
+
+- **GPT-6.1 Terra**（多平台文案初稿）
+- **Gemini 4 Neon**（调整语气、风格及文字润色）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## 第一步｜准备母稿
 

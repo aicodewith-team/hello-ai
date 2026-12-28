@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 用户研究与需求验证
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7911)
-
 > **让 AI 帮你把访谈材料、问卷开放题、用户评论等里的零散声音，整理成能直接支撑决策的发现与洞察，并用最低成本判断一个需求到底是真需求还是伪需求。**
 
 ## **一、总览**
@@ -45,7 +43,12 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**访谈记录（已授权、脱敏）及公开评论的归纳可以用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)；访谈录音转写、问卷发放等仍采用本课对应工具，不把真实受访者身份或隐私材料发给模型。
 
-**模型推荐：**GPT-6.1 Terra（访谈提纲和分类）；GPT-6.3 Astra（多组反馈的聚类分析、需求比较）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+#### 模型推荐
+
+- **GPT-6.1 Terra**（访谈提纲和分类）
+- **GPT-6.3 Astra**（多组反馈的聚类分析、需求比较）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## **二、动手实操：用 AI 走完一次用户访谈调研的小闭环**
 

@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 工作流自动化设计
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7935)
-
 > **适用人群：**第一次设计自动化流程的学习者；**预计用时：**25～35 分钟；**主要工具：**WorkBuddy；**最终产出：**一个可定时运行的关注热点新闻收集流程及验收标准。
 
 ## 第一部分：完成一个基础自动化案例
@@ -57,9 +55,20 @@ outline: [2, 3]
 
 判断标准很简单：现有工具能够稳定读取输入、保存结果并留下运行记录，就不要为了“功能更多”更换平台。
 
-> **AICodeWith 模型配置：**按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)设置 WorkBuddy 的语言模型，再手动跑通热点新闻流程。后续定时执行前确认所选模型与预算；飞书多维表格、通知渠道仍使用自己的授权。
+### AICodeWith 模型配置
 
-**模型推荐：**GPT-6.1 Sol（自动化步骤和脚本）；GPT-6.3 Astra（复杂条件分支和失败处理）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+1. 按 [WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) 的教程配置 WorkBuddy，选好语言模型。
+2. 先手动跑一次下面的热点新闻案例，确认能正常生成简报。
+3. 设置定时任务前，确认所选模型和用量预算。
+
+**表格与通知授权：**飞书多维表格和飞书、企业微信等通知渠道仍使用各自的授权，接入模型不会自动开通。
+
+### 模型推荐
+
+- **GPT-6.1 Sol**（自动化步骤和脚本）
+- **GPT-6.3 Astra**（复杂条件分支和失败处理）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## 5. 基础案例：自动收集关注领域的热点新闻
 

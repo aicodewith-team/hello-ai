@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # AI辅助写作全流程
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7937)
-
 ## 第一部分 总览
 
 面对一个陌生的写作任务，如何借助 AI，从我不知道写什么、手里只有一堆零散材料，一步步走到目标清楚、素材完整、结构合理，并最终形成一篇可以交付的稿子。
@@ -34,11 +32,11 @@ outline: [2, 3]
 
 **找方向 → 整理素材 → 搭结构 → 写初稿 → 修改检查**
 
-→ **日常写作、整理资料、修改文章**：可用 [WorkBuddy](<https://www.workbuddy.com/>) / [千问](<https://www.qianwen.com/>) 等
+→ **日常写作、整理资料、修改文章**：可用 [WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)
 
-→ **如果已经习惯其他国内 AI：**[Kimi](<https://www.kimi.com/>) / [腾讯元宝](<https://yuanbao.tencent.com/>) / [DeepSeek](<https://www.deepseek.com/>) 等，任选一个即可
+→ **如果已经习惯其他国内 AI：**[DeepSeek（通过 DeepSeek Harness 接入）](https://docs.aicodewith.ai/zh/docs/deepseekharness)
 
-→ **如果在国外，或者有条件：**[ChatGPT](<https://chatgpt.com/>) / [Claude](<https://claude.ai/>) 等
+→ **如果在国外，或者有条件：**[ChatGPT 模型（通过 Codex 桌面版接入）](https://docs.aicodewith.ai/zh/docs/codex-app) / [Claude 桌面版](https://docs.aicodewith.ai/zh/docs/claude-app)
 
 → **最后排版和正式交付：**[Microsoft Word](<https://www.microsoft.com/microsoft-365/word>) / [WPS Office](<https://www.wps.cn/>)
 
@@ -46,11 +44,14 @@ outline: [2, 3]
 
 **国内：**WorkBuddy + Word / WPS
 
-**海外或有条件使用：**ChatGPT + Word / WPS
+**海外：**Codex 桌面版（ChatGPT 模型） + Word / WPS
 
-> **AICodeWith 模型配置：**课堂汇报稿可以使用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)处理文件与导出，也可以使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)完成文本改写。先选一个客户端配置好，再用下文同一套提示词。 已有官方配置先备份，避免直接覆盖原配置。
+### 模型推荐
 
-**模型推荐：**GPT-6.1 Sol（长篇讲稿和上下文一致性）；Gemini 4 Neon（中文表达与语气润色）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+- **GPT-6.1 Sol**（长篇讲稿和上下文一致性）
+- **Gemini 4 Neon**（中文表达与语气润色）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## 第二部分 动手实操：用 AI 完成一份课堂汇报稿
 

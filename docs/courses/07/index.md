@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # AI编程快速入门
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7931)
-
 > 目标：用 Cursor 或 Bolt 制作“每日三件事”网页，支持添加、完成、删除和浏览器本地保存。预计用时 20～40 分钟，两个工具任选其一。
 
 ## 第一部分：AI 编程基础教程
@@ -50,7 +48,12 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**本地编程也可以选择 [Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app) 或[Claude Code 终端配置](https://docs.aicodewith.ai/zh/docs/claude-code-cli)。已在使用官方账号的用户先备份原配置，按[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)配置独立供应商；打开本课的练习项目目录，使用相同提示词生成 HTML、CSS、JS，再在浏览器检查结果。下方 Cursor/Bolt 截图保留供界面参考。
 
-**模型推荐：**GPT-6.1 Sol（生成基础 HTML、CSS、JavaScript）；GPT-6.3 Astra（复杂交互和疑难 Bug 排查）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+### 模型推荐
+
+- **GPT-6.1 Sol**（生成基础 HTML、CSS、JavaScript）
+- **GPT-6.3 Astra**（复杂交互和疑难 Bug 排查）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## 5. 基础案例：制作“每日三件事”
 

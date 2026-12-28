@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 表格数据分析
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7923)
-
 ## 第一部分
 
 > **适用人群：**第一次使用 AI 分析表格的学习者；**预计用时：**30～45 分钟；**主要工具：**WorkBuddy、WPS 表格；**最终产出：**一份可复核的销售分析工作簿和 Markdown 报告。
@@ -50,17 +48,33 @@ AI 可以帮助清洗、计算和制图，但指标口径与业务原因必须�
 
 ## 3. 产品组合推荐
 
-对初学者来说，建议以 WorkBuddy 为主工具，再根据文件位置和协作方式补充国内表格产品。
-
-1. **需要完整分析交付：WorkBuddy。**把 Excel 或 CSV 文件交给 WorkBuddy，并说明指标、维度、时间范围、图表和报告要求，由它完成清洗、汇总、绘图和报告生成。[WorkBuddy 数据分析实践](<https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Practice-Cases/Practice-Three>)
-2. **日常编辑和人工复核：WPS 表格。**适合检查公式、筛选记录、制作数据透视表和微调图表；WPS AI 还能辅助生成公式、透视表和数据解释。[WPS AI 表格说明](<https://www.wps.cn/article/wps-ai-table-features-formula-pivot-analysis.html>)
-3. **多人共同维护数据：飞书电子表格或腾讯文档。**把团队共同维护的数据放在在线表格中，再通过 WorkBuddy 的连接器读取或回写结果，减少文件版本混乱。[WorkBuddy 连接器说明](<https://open.workbuddy.cn/docs/connector>)
+- **做分析：**用 [WorkBuddy](https://www.workbuddy.cn/) 清洗 Excel／CSV、汇总指标、绘图并生成报告。[查看 WorkBuddy 数据分析实践](<https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Practice-Cases/Practice-Three>)
+- **改表或人工复核：**用 WPS 表格。
+- **多人协作：**用飞书电子表格或腾讯文档。需要 WorkBuddy 读取或回写时，按需授权 [WorkBuddy 连接器](<https://open.workbuddy.cn/docs/connector>)，功能以实际支持为准。
 
 > 涉及身份证号、手机号、客户信息、薪资或未公开经营数据时，应先确认组织的数据安全要求；能脱敏的先脱敏，只授权任务需要的文件和字段。
 
-> **AICodeWith 模型配置：**通过[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)完成模型设置后，再上传练习 Excel/CSV。模型接入不替代在线表格连接器授权，真实业务数据只在获得授权并脱敏后使用。
+### AICodeWith 模型配置
 
-**模型推荐：**GPT-6.2 Sol（表格清洗、统计与图表）；GPT-6.3 Astra（较复杂的跨表分析和指标核验）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+| 工具 | 安装与配置教程 |
+| --- | --- |
+| WorkBuddy | [查看配置教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) |
+
+#### 首次配置
+
+1. 在 AICodeWith [创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)，按上方教程完成 WorkBuddy 的模型配置。
+2. 发一条测试消息，到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对调用。确认后，再上传练习用的 Excel 或 CSV。
+
+**授权与脱敏：**配置模型不会自动开通在线表格的访问权限。真实业务数据只在获得授权并脱敏后使用。
+
+#### 模型推荐
+
+- **GPT-6.2 Sol**：清洗表格、做统计和图表。
+- **GPT-6.3 Astra**：做较复杂的跨表分析和指标核验。
+
+以上仅供参考，请按客户端支持情况、任务需求和预算选择。
+
+[查看模型列表](https://aicodewith.ai/zh/models) · [咨询 AICodeWith 客服](https://aicodewith.ai/zh/contact)
 
 ## 4. 基础案例：分析一份销售明细表
 
@@ -245,10 +259,9 @@ AI 可以帮助清洗、计算和制图，但指标口径与业务原因必须�
 
 1. [WorkBuddy：数据分析并可视化](<https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Practice-Cases/Practice-Three>)
 2. [WorkBuddy 实战蓝皮书：Excel——把表格变成能回答问题的分析](<https://workbuddy.homes/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 11 章 办公三件套：Word、Excel、PPT/>)
-3. [WPS：AI 表格功能说明](<https://www.wps.cn/article/wps-ai-table-features-formula-pivot-analysis.html>)
-4. [WorkBuddy：连接器说明](<https://open.workbuddy.cn/docs/connector>)
-5. [Hadley Wickham：Tidy Data](<https://www.jstatsoft.org/v59/i10/>)
-6. [UK Government：The Government Data Quality Framework](<https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework>)
-7. [NIST：Exploratory Data Analysis](<https://www.itl.nist.gov/div898/handbook/eda/eda.htm>)
+3. [WorkBuddy：连接器说明](<https://open.workbuddy.cn/docs/connector>)
+4. [Hadley Wickham：Tidy Data](<https://www.jstatsoft.org/v59/i10/>)
+5. [UK Government：The Government Data Quality Framework](<https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework>)
+6. [NIST：Exploratory Data Analysis](<https://www.itl.nist.gov/div898/handbook/eda/eda.htm>)
 
 > 资料访问日期：2026-09-16。产品功能和可用范围可能调整，正式使用前请以官网最新说明为准。

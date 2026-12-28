@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 素材管理：把散落的自媒体素材整理成素材库
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7932)
-
 找一个你平时存素材的文件夹，借助能读电脑文件的AI工具，整理出一份方案：文件清单、新的文件夹结构、命名规则、每个文件改成什么名字放到哪里，还有需要再确认的文件，以及改错了怎么恢复。
 
 做完以后，随便挑一个文件，你应该能说清楚它原来叫什么、建议改成什么、放在哪里、为什么这么放。
@@ -31,7 +29,12 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**使用 WorkBuddy 读取素材副本前，可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)先接入模型。保留原始文件，模型服务不替代客户端的文件权限或备份恢复能力。
 
-**模型推荐：**Claude Sonnet 5.6（制定素材整理规则与分类）；GPT-6.1 Sol（生成完整索引和归档方案）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+#### 模型推荐
+
+- **Claude Sonnet 5.6**（制定素材整理规则与分类）
+- **GPT-6.1 Sol**（生成完整索引和归档方案）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ### 让AI能读这个文件夹
 

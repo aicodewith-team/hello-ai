@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 使用AI辅助制作简历
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7912)
-
 > 让 AI 帮你先读懂岗位需要什么，再从自己的真实经历中筛选和整理最相关的内容，最后配合 LaTeX 和 Overleaf，快速制作一份结构清晰、排版稳定、可以直接导出 PDF 的简历。
 
 ## 一、总览
@@ -34,7 +32,7 @@ outline: [2, 3]
 
 ## Part 3｜可以使用什么工具
 
-→ AI：优先使用能够处理长文本和代码的 AI，例如[豆包](<https://www.doubao.com/>)、[Kimi](<https://www.kimi.com/>)、[腾讯元宝](<https://yuanbao.tencent.com/>)、[通义](<https://tongyi.aliyun.com/>)，也可以使用 [ChatGPT](<https://chatgpt.com/>)、[Claude](<https://claude.ai/>)、[Gemini](<https://gemini.google.com/>)。
+→ AI：优先使用能够处理长文本和代码的 AI，例如 [DeepSeek Harness](https://docs.aicodewith.ai/zh/docs/deepseekharness)、[WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)，也可以使用 [GPT（Codex 桌面版）](https://docs.aicodewith.ai/zh/docs/codex-app)、[Claude（桌面版）](https://docs.aicodewith.ai/zh/docs/claude-app)、[Gemini（终端）](https://docs.aicodewith.ai/zh/docs/gemini-cli)。
 
 → LaTeX 模板：优先从 [Overleaf](<https://www.overleaf.com/>) 的 CV / Résumé 模板库中选择现成模板。
 
@@ -48,7 +46,12 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**长文本改写和 LaTeX 简历代码生成可使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)，同时生成可复制的文案。保留 Overleaf 的编译和预览步骤；练习时使用去掉身份证件、地址、电话等敏感信息的简历副本。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
 
-**模型推荐：**Gemini 4 Neon（简历文字润色与表达）；GPT-6.1 Sol（LaTeX 排版和模板修改）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+### 模型推荐
+
+- **Gemini 4 Neon**（简历文字润色与表达）
+- **GPT-6.1 Sol**（LaTeX 排版和模板修改）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## 二、动手操作基础案例：用 AI + Overleaf 制作一份针对岗位的简历
 

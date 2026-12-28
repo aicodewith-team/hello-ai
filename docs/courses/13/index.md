@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 短视频策划与AI制作
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7938)
-
 > **解决的问题：**短视频制作时没有分镜、角色前后不一致、运镜不可控、旁白生硬、剪辑顺序不清楚。
 > 
 > 
@@ -23,19 +21,23 @@ outline: [2, 3]
 
 ## 第一部分：开始前安装
 
-只需准备下面 4 个工具：
+本课用到下面的工具：
 
-1. [豆包](<https://www.doubao.com/>)：生成分镜提示和剪辑清单。
-2. [即梦 AI](<https://jimeng.jianying.com/>)：生成角色图片、首尾帧和短视频。
-3. [可灵 AI](<https://klingai.kuaishou.com/>)：即梦不可用时，用于图生视频。
+1. [Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)：生成分镜提示和剪辑清单。
+2. [AICodeWith AI 生图](https://aicodewith.ai/zh/ai-image)：生成角色图片、首尾帧和九宫格分镜图。
+3. [AICodeWith AI 视频](https://aicodewith.ai/zh/ai-video)：用首尾帧或参考图生成短视频。
 4. [剪映专业版](<https://www.capcut.cn/download-guidance>)：拼接片段、加入配音、字幕和导出视频。
-5. [MiniMax](<https://www.minimaxi.com/audio>)：制作文本、语音、视频、图像和音乐。
-
-即梦 AI 与可灵 AI 二选一即可。
+5. MiniMax：在 Codex 中接入 AICodeWith 后，若当前线路支持且模型列表中可选 MiniMax 文本模型，可用它撰写分镜脚本和提示词。
 
 > **AICodeWith 模型配置：**分镜提示与剪辑清单可在[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)中完成；角色图和参考图创作可进入[AICodeWith AI 生图](https://aicodewith.ai/zh/ai-image)，图生视频可进入[AICodeWith AI 视频](https://aicodewith.ai/zh/ai-video)。首尾帧、参考图和时长需以所选模型实际支持的参数为准，配音和剪辑仍沿用原有工具。下文截图展示原演示工具，操作界面可能不同。 已有官方配置先备份，避免直接覆盖原配置。
 
-**模型推荐：**GPT-6.1 Terra（分镜脚本）；Nano Banana 2（角色、参考图与关键画面）；Seedance 2（生成短镜头，须确认所需参考帧参数）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+### 模型推荐
+
+- **GPT-6.1 Terra**（分镜脚本）
+- **Nano Banana 2**（角色、参考图与关键画面）
+- **Seedance 2**（生成短镜头，须确认所需参考帧参数）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## 第二部分：微场景：生成同一角色的首帧和尾帧
 
@@ -47,9 +49,9 @@ outline: [2, 3]
 使用上传图片中的角色作为唯一参考，生成两张 9:16 画面。A 首帧：角色正面全身站立，居中构图，柔和光，纯色背景。B 尾帧：同一角色向右转身，裙摆轻微摆动，镜头拉近到半身。两张图必须保持五官、发型、服装、背景和光线一致；不要新增人物或物体。
 ```
 
-1. 打开[即梦 AI](<https://jimeng.jianying.com/>)，进入“图片生成”。
-2. 上传挑好的参考图，在“智能参考／参考图”里把它指定为“角色参考”，不要选“风格参考”——这是把脸钉住的关键一步。
-3. 画面比例选 9：16，把上面那段提示词粘贴进对话框发送。一次多生成几张，再从中挑。
+1. 打开 [AICodeWith AI 生图](https://aicodewith.ai/zh/ai-image)，选择支持参考图的模型。
+2. 上传挑好的参考图，在提示词中明确它是唯一的角色参考，而非只参考画风。
+3. 画面比例选 9：16，把上面那段提示词粘贴到输入框后生成。可以多生成几张，再从中挑。
 4. 从结果里挑最像参考图的两张，分别定为首帧和尾帧。
 5. 逐张核对五官、发型、服装、背景四项，任一不对就重抽。
 6. 分别下载，文件名存成`  首帧  `和`  尾帧  `  。
@@ -58,7 +60,7 @@ outline: [2, 3]
 
 现在你手上有两张角色一致的横屏图，下一步有三条路：
 
-- **走“首尾帧”视频：**在即梦选首尾帧入口，首帧传 start-frame.jpg、尾帧传 end-frame.jpg，中间的 5 秒动作会在两帧之间平滑过渡，全程不换人。
+- **走“首尾帧”视频：**在 [AICodeWith AI 视频](https://aicodewith.ai/zh/ai-video) 选支持首尾帧的模型，首帧传 start-frame.jpg、尾帧传 end-frame.jpg。生成后检查 5 秒动作是否平滑、角色是否一致。
 - **只传首帧自由发挥：**不想限定终点时，只用首帧做图生视频，尾帧当风格参考留着。
 - **当角色设定卡存档：**两张图就是一份角色档案，下次做这个角色的新镜头直接拿出来传，比重新描述省一大截。
 
@@ -104,8 +106,8 @@ outline: [2, 3]
 
 **解决的问题：**只有一张图，不知道下一镜拍什么。
 
-1. 打开[豆包](<https://www.doubao.com/>)，新建对话。
-2. 点击输入框旁的“上传”，上传 1 张人物、产品或场景图片。
+1. 打开 [AICodeWith AI 生图](https://aicodewith.ai/zh/ai-image)，选择支持参考图的模型。
+2. 上传 1 张人物、产品或场景图片作为参考图。
 3. 复制下方“发给 AI”的全部文字，粘贴并发送。
 4. 确认输出包含 9 个镜头，且人物、服装、背景一致。
 5. 下载图片，文件名保存为 storyboard-grid.png。
@@ -133,11 +135,13 @@ outline: [2, 3]
 
 **做出的东西：**一个 5 秒、9:16 的图生视频片段。
 
-1. 打开[即梦 AI](<https://jimeng.jianying.com/>)或[可灵 AI](<https://klingai.kuaishou.com/>)，选择“首尾帧”或“图生视频”。
+1. 打开 [AICodeWith AI 视频](https://aicodewith.ai/zh/ai-video)。按本例上传两张图时，选择支持首尾帧、5 秒和 9:16 的模型；没有合适的模型时，沿用前面的单首帧办法。
 2. 首帧上传 start-frame.jpg，尾帧上传 end-frame.jpg。
 3. 时长选择 5 秒，比例选择 9:16。
 4. 复制下方“发给 AI”的全部文字，粘贴并生成。
 5. 下载视频，文件名保存为 shot-01.mp4。
+
+> **可选：用 MiniMax 做镜头。**在 Codex 或其他兼容 Agent 中[接入 AICodeWith 生图生视频 MCP](https://docs.aicodewith.ai/zh/docs/mcp)，让 Agent 先用 `list_models` 查可用模型。如果有支持本次输入方式的 MiniMax 视频模型，就可以选择它；没有就继续用上面的官网步骤。
 
 ```text
 在最终视频中移除红线、箭头和所有辅助标记。
@@ -158,7 +162,9 @@ outline: [2, 3]
 
 **做出的东西：**一段可放进短视频的旁白音频。
 
-1. 打开[MiniMax](<https://www.minimaxi.com/audio>)，点击语言大模型中的“音色设计”打开[剪映专业版](<https://www.capcut.cn/download-guidance>)，新建草稿。
+生图生视频 MCP 不提供独立配音工具。本节用剪映的文本朗读，也可以导入已有的旁白音频。
+
+1. 打开[剪映专业版](<https://www.capcut.cn/download-guidance>)，新建草稿。
 2. 点击“文本”→“新建文本”，粘贴下方旁白文案。
 3. 点击“文本朗读”，选择年轻女声。
 4. 若工具支持音色描述，同时粘贴“音色要求”；不支持则按要求选择最接近的音色。
@@ -224,7 +230,7 @@ outline: [2, 3]
 | 悬疑旁白 | 成年女性，冷静疏离、神秘压抑；声音偏低、略带沙哑和气声；语速偏慢，转折前停顿以制造悬念。 |
 | 反派角色 | 中年男性，阴险冷酷、令人不安；声音低沉粗粝，带轻微鼻音；语速忽快忽慢，关键词前刻意停顿。 |
 
-**效果示范图片：**
+**效果示范图片（原 MiniMax 音色设计案例）：**仅用于参考音色描述，不是剪映的操作界面。
 
 ![图片展示的是Minimax平台的音色设计界面。左侧有导航栏，可选择AI生成、音色合成、音色创作等功能。右侧是音色设计页面，提示词为“自信刚毅、年轻女性短发偏旁音”，并有试听文本和生成音色结果展示，当前生成音色结果为3/5，有“生成音色”按钮。页面底部有会员订阅、API等入口。该图片与文档中“生成10～15秒旁白”内容相关，是生成旁白时可参考的平台操作界面。](../../public/course-assets/13/img-10.png)
 

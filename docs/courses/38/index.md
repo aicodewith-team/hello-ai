@@ -24,9 +24,17 @@ outline: [2, 3]
 
 ## 二、开工前，先备好三样东西
 
-> **AICodeWith 模型配置：**打开 WorkBuddy 准备教案前，可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)选用模型。课程标准、教材和模板仍放在原工作空间中；只处理有权使用的教学资料。
+> **AICodeWith 模型配置：**
+>
+> - **接入模型：**备课前，在 WorkBuddy 里按 [WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) 教程选用模型。
+> - **教学资料：**课程标准、教材和模板继续放在原工作空间，只处理有权使用的资料。
 
-**模型推荐：**Claude Sonnet 5.6（日常教案、结构化设计）；GPT-6.1 Sol（较多教学材料的整理和教案修改）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+### 模型推荐
+
+- **Claude Sonnet 5.6**（日常教案、结构化设计）
+- **GPT-6.1 Sol**（较多教学材料的整理和教案修改）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ### 1. 知识库：喂材料
 

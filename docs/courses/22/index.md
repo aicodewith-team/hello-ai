@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 用AI管理碎片化知识
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7945)
-
 > **随手捕捉灵感、收藏内容、重新发现价值**
 
 ## **一、总览**
@@ -47,7 +45,12 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**如需让 AI 整理已授权导出的笔记或本地 Markdown 文件，可使用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)，或者[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)选择专用笔记目录。flomo、ima、Obsidian 的原生功能不变；若 Obsidian 插件实际支持 OpenAI 兼容接口，参考[API 配置](https://docs.aicodewith.ai/zh/docs/developer-chat-completions)并按插件要求填写地址、模型和密钥。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
 
-**模型推荐：**GPT-6.1 Terra（碎片笔记标签和摘要）；GPT-6.1 Sol（多篇资料整理与知识关联）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+### 模型推荐
+
+- **GPT-6.1 Terra**（碎片笔记标签和摘要）
+- **GPT-6.1 Sol**（多篇资料整理与知识关联）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## 二、动手实操：三步搭一个随问随答的个人知识库
 

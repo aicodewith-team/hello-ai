@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 学术写作与论文辅助
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7942)
-
 ## 第一部分 总览
 
 ## Part 1｜AI辅助学术写作的高频场景与核心环节
@@ -21,21 +19,24 @@ outline: [2, 3]
 
 ## Part 2｜工具组合推荐：用什么来实现？
 
-**先用 **[**ChatGPT**](<https://chatgpt.com/>)** / **[**DeepSeek**](<https://chat.deepseek.com/>)** / **[**Kimi**](<https://www.kimi.com/>)** 作为主工具**
+**先用 [GPT（Codex 桌面版）](https://docs.aicodewith.ai/zh/docs/codex-app) / [DeepSeek Harness](https://docs.aicodewith.ai/zh/docs/deepseekharness) 作为主工具**
 
 → **如果要找真实论文**，用 [**中国知网 CNKI**](<https://www.cnki.net/>)** / **[**Google Scholar**](<https://scholar.google.com/>)
 
-→ **如果要快速读论文、提取重点**，用 [**Kimi**](<https://www.kimi.com/>)** / **[**通义智文**](<https://tongyi.aliyun.com/zhiwen>)
+→ **如果要快速读论文、提取重点**，推荐 **Gemini 4 Neon**。
 
 → **如果要整理多篇文献、辅助综述**，用 [**Elicit**](<https://elicit.com/>)
 
 → **如果要管理引用、生成参考文献**，用 [**Zotero**](<https://www.zotero.org/>)
 
-→ **如果要写作、改写、润色、检查逻辑**，继续用 [**ChatGPT**](<https://chatgpt.com/>)** / **[**DeepSeek**](<https://chat.deepseek.com/>)** / **[**Kimi**](<https://www.kimi.com/>)
+→ **如果要写作、改写、润色、检查逻辑**，推荐 **Gemini 4 Neon**（学术措辞、结构与润色）或 **GPT-6.3 Astra**（检查论证逻辑）。
 
-> **AICodeWith 模型配置：**在学术改写、结构分析和实际文档处理阶段，可使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)或[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)。保留知网、Google Scholar、Zotero 等原工具；先取得真实文献，再交给模型分析，引用需逐条核验。 已有官方配置先备份，避免直接覆盖原配置。
+### 模型推荐
 
-**模型推荐：**Gemini 4 Neon（学术措辞、结构与润色）；GPT-6.3 Astra（论证逻辑和综述框架检查，引用仍需人工核实）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+- **Gemini 4 Neon**（学术措辞、结构与润色）
+- **GPT-6.3 Astra**（论证逻辑和综述框架检查，引用仍需人工核实）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## 第二部分 动手实操：从找到一篇合适的参考范文，到搭建自己的论文框架
 

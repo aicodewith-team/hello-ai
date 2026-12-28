@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # AI辅助设计问卷
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7913)
-
 > 让 AI 帮你把一份问卷从想法做到能发放：理清调研目标、搭出问卷框架、生成题目、检查常见错误。
 
 ## **一、总览**
@@ -33,17 +31,22 @@ outline: [2, 3]
 
 只需要两类工具：一个能对话的 AI，一个能发问卷的平台。
 
-→ 设计问卷：[DeepSeek](<https://chat.deepseek.com/>)、[Kimi](<https://kimi.moonshot.cn/>)、[豆包](<https://www.doubao.com/>)、[腾讯元宝](<https://yuanbao.tencent.com/>) 等任意通用AI，都能免费用，直接按下面的提示词操作。
+→ 设计问卷：可选 [DeepSeek Harness](https://docs.aicodewith.ai/zh/docs/deepseekharness) 或 [WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)，接入后按下面的提示词操作。
 
 → 发放回收：[问卷星](<https://www.wjx.cn/>)、[飞书问卷](<https://wenjuan.feishu.cn/?utm_source=chatgpt.com>) 或 [腾讯问卷](<https://wj.qq.com/>)，把定稿的题目复制进去即可，检查和调整格式即可。
 
-→ 有条件使用国外工具：[ChatGPT](<https://chatgpt.com/>)，用法完全一样。
+→ 有条件使用国外工具：[GPT（Codex 桌面版）](https://docs.aicodewith.ai/zh/docs/codex-app)，接入后也可使用下方的提示词。
 
 推荐路线：AI 对话工具设计问卷 → 问卷星 / 腾讯问卷发放回收。
 
 > **AICodeWith 模型配置：**问卷结构、题目与选项的草拟可以直接在[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)中完成。问卷星、飞书问卷等仍负责发放与回收；不要把受访者信息或已经回收的敏感问卷数据交给未授权的模型。 已有官方配置先备份，避免直接覆盖原配置。
 
-**模型推荐：**GPT-6.1 Terra（问卷题目与选项）；GPT-6.3 Astra（跳题逻辑和诱导性问题检查）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+### 模型推荐
+
+- **GPT-6.1 Terra**（问卷题目与选项）
+- **GPT-6.3 Astra**（跳题逻辑和诱导性问题检查）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## **二、基础案例：从一句想法到一份能发放的问卷**
 

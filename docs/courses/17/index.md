@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 用AI管理系统化学习笔记
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7944)
-
 > **整理课程知识、建立知识体系、辅助理解与复习**
 
 ## 第一部分 总览
@@ -32,20 +30,23 @@ outline: [2, 3]
 
 ## Part 3｜工具组合推荐：用什么来实现？
 
-- **日常 AI 助手**：[DeepSeek](<https://www.deepseek.com/>) / [Kimi](<https://www.kimi.com/>) / [腾讯混元](<https://hunyuan.tencent.com/>)，有条件可用 [ChatGPT](<https://chatgpt.com/>) / [Claude](<https://claude.ai/>) —— 整理资料、总结重点、日常问答。
+- **日常 AI 助手**：[WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) / [DeepSeek Harness](https://docs.aicodewith.ai/zh/docs/deepseekharness)，有条件可用 [GPT（Codex 桌面版）](https://docs.aicodewith.ai/zh/docs/codex-app) —— 整理资料、总结重点、日常问答。
 - **读课程 / PDF / 论文**：[NotebookLM](<https://notebooklm.google.com/>)（原 Gemini Notebook）—— 资料集中导入，总结、提问、复习一站搞定。
 - **建个人知识库**：[Notion](<https://www.notion.so/>) / [Obsidian](<https://obsidian.md/>) —— 长期沉淀笔记与知识框架；Obsidian 可用 Web Clipper 保存和高亮网页。
 - **论文与文献管理**：[Zotero](<https://www.zotero.org/>) —— 资料收集、PDF 标注、分类笔记、引用管理。
 
 ## 第二部分 动手实操：学一堂网课**，进行笔记管理**
 
-**工具准备：下载WPS、**[**WorkBuddy**](<https://copilot.tencent.com/work/>)**（官网或者应用商店都可下载）**
+**工具准备：下载WPS、**[**WorkBuddy**](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)**（官网或者应用商店都可下载）**
 
-（也可以选择使用 [WPS](<https://www.wps.cn/>) + [Codex](<https://openai.com/codex/>) / [千问](<https://www.qianwen.com/>) / [Trae](<https://www.trae.ai/>)等）
+（也可以选择使用 [WPS](<https://www.wps.cn/>) + [Codex 桌面版](https://docs.aicodewith.ai/zh/docs/codex-app) / [Trae](https://docs.aicodewith.ai/zh/docs/trae)等）
 
-> **AICodeWith 模型配置：**本课已选 WorkBuddy 管理课程笔记，按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)完成模型配置即可；选择 Codex 或 Trae 的同学可分别查看[Codex](https://docs.aicodewith.ai/zh/docs/codex-app)、[Trae](https://docs.aicodewith.ai/zh/docs/trae)接入教程。WPS、NotebookLM、Zotero 等原有资料工具继续使用。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
+### 模型推荐
 
-**模型推荐：**GPT-6.1 Sol（多份课程资料整合）；GPT-6.1 Terra（日常笔记总结和问答）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+- **GPT-6.1 Sol**（多份课程资料整合）
+- **GPT-6.1 Terra**（日常笔记总结和问答）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 **素材下载：**
 

@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 选题发现：自动检索热点并找到值得做的选题
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7926)
-
 做自媒体最头疼的就是找选题。热点那么多，不知道哪些值得追，更不知道从哪个角度切入。读完这篇教程，你能用两个工具自动抓取热点、找到原始资料、筛选出真正值得做的选题，最后留下一张**选题清单**和一份**选题说明**。
 
 | 阶段 | 操作 |
@@ -15,29 +13,46 @@ outline: [2, 3]
 | 查找选题 | 看热点、查原文与讨论、选内容角度 |
 | 使用结果 | 保存选题和资料 |
 
-> **AICodeWith 模型配置：**原演示用千问办公安装工具。若要让模型请求走 AICodeWith，可选择已配置自定义模型的 WorkBuddy（[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)）或[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)；依旧按 Agent Reach 和 TrendRadar 的官方说明安装，并分别验证 Skill/MCP 工具能否调用，再继续练习。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
+> **AICodeWith 模型配置**
+>
+> 1. **先接上 WorkBuddy。**按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)添加自定义模型；已有配置先备份。发一条测试消息，到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对模型调用。
+> 2. **再分别验证两个工具。**按 [Agent Reach 安装说明](https://github.com/Panniantong/Agent-Reach/blob/main/docs/install.md)和 [TrendRadar 本地部署说明](https://trendradar.sandev.cc/zh/docs/local/)操作。Agent Reach 要能查到一条可打开的公开来源；TrendRadar 要能从 MCP 或本地报告读到本次新采集的数据。
+>
+> **模型配置和工具配置是两回事。**WorkBuddy 中的模型用于对话和整理；TrendRadar 若独立运行 AI 筛选、分析和翻译，要另配它自己的模型接口，见本课「拓展阅读」。
 
-**模型推荐：**DeepSeek V4.1 Flash（`deepseek-flash`，TrendRadar 独立 API 的高频摘要与筛选）；GPT-6.1 Sol（深入选题对比与信息组织）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+### 模型推荐
+
+- **DeepSeek V4.1 Flash**（`deepseek-flash`，TrendRadar 独立 API 的高频摘要与筛选）
+- **GPT-6.1 Sol**（深入选题对比与信息组织）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## 第一步｜安装 Agent Reach
 
-## 1. 打开 千问办公，新建任务
+## 1. 打开 WorkBuddy，新建任务
 
-复制下面的安装skill提示词：
+复制下面的安装提示词：
 
 ```text
-帮我安装 Agent Reach 到全局：https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/install.md --system
+请帮我按官方说明准备 Agent Reach：
+https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/install.md
+先告诉我需安装的依赖和权限，由我确认后再执行。
+只配置当前 WorkBuddy，不默认开启其他渠道。
 ```
 
 ## 2. 按提示完成安装
 
-千问办公会自动检查 Python、下载工具并处理依赖等安装skill的必要环境，遇到具体报错，也会先解决再往下走。当agent回复“安装成功”后，该skill便可以在电脑中的所有agent使用。
+让 WorkBuddy 先检查 Python 等所需依赖，并说明准备做什么。遇到安装受限或报错，按官方说明处理；别只凭“安装成功”的回复判断，也不要默认其他 Agent 能使用。
+
+*下图是原千问办公的安装示例，供参考；WorkBuddy 的界面和步骤以当前版本为准。*
 
 ![图片展示的是千问办公中安装Agent Reach技能后的任务完成界面。上方有技能安装链接及“--system”标识。下方显示“任务已完成”，并有绿色对勾标识，表明已把Agent Reach装到全局，版本为v1.5.0，运行在特定虚拟环境中。还说明全局技能注册成功，底层配置等均已就绪，当前状态有16个可用渠道，如YouTube、B站搜索等。该图片与上文安装Agent Reach技能的操作步骤相关，是安装成功后的反馈结果。](../../public/course-assets/33/img-01.png)
 
 ## 3. 重启后做一次真实搜索
 
-安装完成后，完全退出并重新打开千问办公。在会话话框输入“/”并输入“agent-reach”，该技能出现在技能栏，回车即可使用技能。
+安装后重启 WorkBuddy，再新建任务，请它检查 Agent Reach 的可用渠道，再用它打开一条公开资料并返回原始链接。若工具没有加载或报错，先排查当前环境；不要把普通网页搜索当作 Agent Reach 已接通。
+
+*下图是原千问办公的技能入口示例，不需要在 WorkBuddy 里寻找相同按钮。*
 
 ![图片展示的是千问办公中技能栏的界面。在“使用技能”输入框中输入“agent-reach”后，技能栏弹出列表，其中“agent-reach”技能被高亮显示，其下方有“MUST USE when...”字样。列表中还包括“xlsx”“pptx”“plugin-creator”等其他技能选项。该图片与上文“使用技能”内容相关，直观呈现了在千问办公中使用技能栏操作技能的场景，辅助说明了技能栏的使用情况。](../../public/course-assets/33/img-02.png)
 
@@ -48,20 +63,24 @@ outline: [2, 3]
 | 对比项 | Agent Reach | TrendRadar |
 | --- | --- | --- |
 | 类型 | Skill（AI 技能） | 独立热点采集工具 |
-| 安装方式 | MCP 注册到 AI | 本地运行 / Docker |
-| 运行位置 | AI Agent 内部 | 本机或服务器 |
+| 安装方式 | 按官方说明本地安装，再验证 Agent 能否调用 | 本地运行 / Docker |
+| 运行位置 | 本机，由 Agent 调用 | 本机或服务器 |
 | 核心功能 | 全网搜索、网页阅读 | 热榜采集、去重、推送 |
 
-## 1. 让 千问办公 完成本地安装
+## 1. 用 WorkBuddy 协助本地安装
 
-这里选择在本机运行，先完成一次采集。复制：
+这里选择在本机运行，先按[官方本地部署说明](https://trendradar.sandev.cc/zh/docs/local/)完成依赖准备，再采集一次。下面是 Windows 示例；macOS 或 Linux 同样按官方说明操作。复制：
 
 ```text
-帮我在 Windows 安装 TrendRadar：https://github.com/sansan0/TrendRadar
-用 setup-windows.bat 一键安装，跑一次采集让我看看结果
+帮我在 Windows 安装 TrendRadar：
+https://github.com/sansan0/TrendRadar
+用 setup-windows.bat 准备依赖，再按官方说明跑一次采集。
+只查看本次本地报告，先不启用定时任务或外部通知。
 ```
 
-当默认浏览器自动弹出采集结果，表明安装成功。
+以找到本次报告、采集时间和可回查的新数据为准；没有自动打开浏览器时，查看项目输出目录。
+
+*下图保留原安装案例，只参考采集结果。*
 
 ![图片展示了在Windows系统安装TrendRadar后的结果。上方提示在Windows安装TrendRadar，用setup - windows . bat一键安装，跑一次采集查看结果。下方显示任务已完成，采集时间为2026 - 09 - 17 21:08，包含新闻标题、来源、时间等信息，如“美国将宣布对俄罗斯实施石油禁运”等。图片与上文“让千问办公完成本地安装”内容对应，表明安装成功后可查看采集结果。](../../public/course-assets/33/img-03.png)
 
@@ -86,7 +105,7 @@ outline: [2, 3]
 
 ![这张图片展示的是TrendRadar工具的相关数据情况，包括工具的连接与数据来源信息、采集日期等内容。其中明确说明该工具未连接任何MCP，数据全部来源于本地文件，还给出了对应的文件路径。图片中还展示了工具的采集时间相关信息，有真实采集日期、仓库自带历史示例的时间范围、最后采集时间等，同时呈现了本次采集的热榜、RSS条数，以及库内的时间戳字段说明，最后列出了最新Top5的某赛事热榜第1单条目的相关信息，包括平台、排名、采集时间及链接，标注了该热榜为B站热搜。](../../public/course-assets/33/img-04.png)
 
-**过关判断：**至少一个数据源实际返回新数据，结果能回查，且知道 千问办公 是通过 MCP 还是本地报告读取。只显示"连接成功"或只有旧示例，不算完成。
+**过关判断：**至少一个数据源实际返回新数据，结果能回查，且知道 WorkBuddy 是通过 MCP 还是本地报告读取。只显示"连接成功"或只有旧示例，不算完成。
 
 ## 装好后，这两个工具能帮我做什么
 

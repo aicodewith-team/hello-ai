@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # AI 时代的信息辨别与独立判断
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7908)
-
 > **AI 写出来的内容越来越像真的：数字、专家、出处一应俱全，但很可能是查无此数、查无此人、查无此文。这篇教程中，让我们把一条可疑信息交给 AI 做拆解、查证、交叉对比和对账，帮助你高效验证真伪。**
 
 ## **一、总览**
@@ -37,19 +35,22 @@ outline: [2, 3]
 
 国内工具：
 
-→ 联网拆解、查证事实：[DeepSeek](<https://chat.deepseek.com>) / [Kimi](<https://kimi.moonshot.cn>) / [腾讯元宝](<https://yuanbao.tencent.com>) 等—— 都能联网搜索、中文友好
+→ 拆解信息、查证事实：用 [DeepSeek Harness](https://docs.aicodewith.ai/zh/docs/deepseekharness) 拆出待核查的事实点，再用浏览器或已启用的联网搜索工具查证，打开原始来源核对。
 
-→ 第二个模型交叉对比：[豆包](<https://www.doubao.com>) 等—— 换一家公司再问一遍，答案一致更可信，出现分歧就重点核查
+→ 第二个模型交叉对比：用 [WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) 接入 AICodeWith，换一个模型独立分析。有分歧就重点核查，结论一致也要核对原始来源。
 
 → 官方终审：[中国互联网联合辟谣平台](<https://www.piyao.org.cn>) / [国家反诈中心 APP](<https://www.bjdx.gov.cn/bjsdxqrmzf/zwfw/ztlm/2190537/bsfw21/2190814/index.html>) —— 谣言库里一搜便知，反诈中心还能鉴定 AI 内容
 
 → 图片视频找疑点：对照[加拿大网络安全局《识别 AI 内容 9 招》信息图](<https://www.getcybersafe.gc.ca/sites/default/files/gcs-spottingai-web2024.pdf>) —— 官方 PDF，逐条自查
 
-有条件也可用国外工具：[ChatGPT](<https://chat.openai.com>) / [Gemini](<https://gemini.google.com>)等。
+有条件也可用国外工具：[GPT（Codex 桌面版）](https://docs.aicodewith.ai/zh/docs/codex-app) / [Gemini（终端）](https://docs.aicodewith.ai/zh/docs/gemini-cli)。
 
-> **AICodeWith 模型配置：**如果想让不同模型分别分析同一条待核查信息，可按[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)配置多个模型，再逐个对比答案。需要联网核验时继续使用原搜索工具和原始来源；更换模型不等于获得联网能力或事实保证。 已有官方配置先备份，避免直接覆盖原配置。
+#### 模型推荐
 
-**模型推荐：**GPT-6.3 Astra（拆解论据与识别逻辑问题）；Gemini 4 Neon（作为另一模型交叉分析，但仍须核对真实来源）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+- **GPT-6.3 Astra**（拆解论据与识别逻辑问题）
+- **Gemini 4 Neon**（作为另一模型交叉分析，但仍须核对真实来源）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## **二、动手实操：一条可疑信息的四步核查**
 

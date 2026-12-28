@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # AI 准备面试
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7916)
-
 ## 第一部分：用 AI 准备面试
 
 本教程面向第一次求职或缺少系统面试经验的读者。你将用 AI 分析岗位要求、整理真实经历、预测问题并完成一次模拟面试，最终得到一份可复用的面试准备包。
@@ -45,14 +43,19 @@ AI 可以辅助整理、提问和反馈，但不能替你虚构经历，也不�
 
 初学者先选一个能够读取岗位描述和简历、支持连续对话的国内 AI 助手即可，不需要同时使用多个同类产品。
 
-1. **主要任务：**[Kimi](<https://www.kimi.com/>)。适合集中处理岗位描述、简历和面试素材，并持续进行多轮问答。官方帮助中心说明其支持常见文档上传和语音通话；具体能力与额度以当前页面为准。
+1. **主要任务：**[WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)。适合集中处理岗位描述、简历和面试素材，并进行多轮文字问答。支持的文件类型以客户端为准。
 2. **口头练习：手机自带录音。**不需要额外购买工具。录制回答后，自己检查停顿、口头语、语速和是否超出面试要求。
 
 如果你的材料已经存放在其他平台，也可以直接选用熟悉的国内 AI 助手。使用前查看该产品的隐私政策和数据处理说明。
 
 > **AICodeWith 模型配置：**面试问答模拟和简历文字润色可以使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)，需要处理文件时可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置；语音练习继续用手机录音。练习材料请删去联系方式、证件号等不必要的敏感信息。 已有官方配置先备份，避免直接覆盖原配置。
 
-**模型推荐：**Gemini 4 Neon（多轮模拟面试和回答润色）；GPT-6.1 Terra（日常题库练习及岗位分析）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+### 模型推荐
+
+- **Gemini 4 Neon**（多轮模拟面试和回答润色）
+- **GPT-6.1 Terra**（日常题库练习及岗位分析）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## 5. 基础案例：准备产品运营实习生面试
 

@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 数据分析与洞察
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7943)
-
 > 让 AI 帮你从繁琐的数据清洗中解脱出来，快速整理复杂的数据和文字，做出直观的图表，发现数据背后值得关注的问题。
 
 ## 一、总览
@@ -34,23 +32,26 @@ outline: [2, 3]
 
 ## Part 3｜可以使用什么工具
 
-可使用 [GPT](<https://chatgpt.com/>)，也可以选择国内的 [WPS AI](<https://ai.wps.cn/>)**、**[Kimi](<https://www.kimi.com/>) 等任何能够读取 Excel / 文件的 AI。
+可使用 [GPT（Codex 桌面版）](https://docs.aicodewith.ai/zh/docs/codex-app) 或 [WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)分析数据。
 
-→ **普通数据分析**： [GPT](<https://chatgpt.com/>) / [WPS AI](<https://ai.wps.cn/>) / [腾讯元宝](<https://yuanbao.tencent.com/chat/naQivTmsDa>) / [Kimi](<https://www.kimi.com/>) ，上传数据后直接按照本教程操作
+→ **普通数据分析**：用 Codex 桌面版或 WorkBuddy，按所选客户端的方式提供 Excel 文件，再按本教程操作。先用练习数据，不提供真实敏感业务表。
 
 → **需要查看、修改表格**：配合 [Excel](<https://www.microsoft.com/zh-cn/microsoft-365/excel>) / [WPS](<https://www.wps.cn/>)
 
 → **需要更专业的统计分析**：再使用 [SPSS](<https://www.ibm.com/cn-zh/products/spss>) / [R](<https://www.r-project.org/>)
 
-**推荐路线：GPT / 国内 AI + Excel / WPS → 有专业统计需求时再用 SPSS / R**
+**推荐路线：Codex 桌面版 / WorkBuddy + Excel / WPS → 有专业统计需求时再用 SPSS / R**
 
-如果需要把数据分析流程沉淀和复现，可以沉淀成skill，可以用[codex](<https://learn.chatgpt.com/docs/app>)、 [WorkBuddy](<https://www.workbuddy.cn>) 等
+如果需要把数据分析流程沉淀和复现，可以用 [Codex 桌面版](https://docs.aicodewith.ai/zh/docs/codex-app)、[WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) 等将流程整理成可复用的 Skill。
 
-> AI工具组合：**AI 工具（ChatGPT / Claude / Gemini） + Excel / WPS。有进一步统计分析需求时，再配合 SPSS ****、R、**** Python**
+> **AI 工具组合：**AI 工具（[GPT（Codex 桌面版）](https://docs.aicodewith.ai/zh/docs/codex-app) / [Claude（桌面版）](https://docs.aicodewith.ai/zh/docs/claude-app) / [Gemini（终端版）](https://docs.aicodewith.ai/zh/docs/gemini-cli)）+ Excel / WPS。有进一步统计分析需求时，再配合 SPSS、R、Python。
 
-> **AICodeWith 模型配置：**涉及 Excel 清洗、透视分析和可复用 Skill 时，可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)或[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)接入语言模型；文件处理和运行分析脚本由客户端完成。先以练习数据验证结果，不输入真实敏感业务表。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
+### 模型推荐
 
-**模型推荐：**GPT-6.2 Sol（数据清洗、透视分析和脚本）；GPT-6.3 Astra（深入分析和多维交叉检查）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+- **GPT-6.2 Sol**（数据清洗、透视分析和脚本）
+- **GPT-6.3 Astra**（深入分析和多维交叉检查）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## 二、基础案例：数据清洗及制作透视表
 

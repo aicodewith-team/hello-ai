@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # AI辅助撰写保研考研邮件
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7930)
-
 > **让 AI 帮你写出主题清晰、内容对口、没有低级错误的联系导师邮件。**
 > 
 > 
@@ -37,19 +35,22 @@ outline: [2, 3]
 
 ### **Part 3｜可以使用什么工具**
 
-国内工具：
+| 要做什么 | 工具与用法 |
+| --- | --- |
+| 查导师 | 用 [WorkBuddy 的 Web Search](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Web-Search)，让它去目标院校官网、导师主页或[中国知网](https://www.cnki.net/)查询。要求它附原文链接，查不到的标为「未核实」。 |
+| 写邮件 | 按教程将 [WorkBuddy 接入 AICodeWith](https://aicodewith.ai/zh/integrations/workbuddy)。先发一条测试消息，到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)确认接通，再起草或润色。<br>**极力推荐用 Gemini 4 Neon 润色。** |
+| 发邮件 | 由本人用学校邮箱或 [163 邮箱](<https://mail.163.com>)发送。发前核对收件人、主题和附件；不要把回执当作导师已读的证明。 |
 
-→ 写邮件：[豆包](<https://www.doubao.com>) / [DeepSeek](<https://www.deepseek.com>) / [Kimi](<https://kimi.moonshot.cn>) / [通义千问](<https://tongyi.aliyun.com>) / [腾讯元宝](<https://yuanbao.tencent.com>)等（任选其一即可）
+给 AI 的材料只留写这封邮件需要的信息，不上传无关的个人资料。
 
-→ 发邮件：学校 edu 学号邮箱，或 [163 邮箱](<https://mail.163.com>)等（自带“已读回执”，能知道导师是否已读）
+#### 模型推荐
 
-→ 查导师：[秘塔 AI 搜索](<https://metaso.cn>) / 目标院校官网“师资队伍”栏目 / [中国知网](<https://www.cnki.net>)等
+- **Gemini 4 Neon**：润色措辞、调整语气，保留原意。
+- **GPT-6.1 Terra**：根据已有材料起草自荐邮件。
 
-**推荐路线：**任一通用AI写邮件 + 163 / edu 邮箱发送 → 需要了解导师近况时配合秘塔 AI 搜索 → 简历附件需要润色时再回到 AI
+以上仅供参考，请按客户端支持情况、任务需求和预算选择。
 
-> **AICodeWith 模型配置：**邮件起草、润色推荐使用 [Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)。已有官方配置先备份；配置后先测试并核对 [使用记录](https://aicodewith.ai/zh/dashboard/usage-records)，再复制下文提示词。导师资料仍到院校官网核实，邮箱登录和发信仍由本人完成，避免输入不必要的个人信息。
-
-**模型推荐：**优先 Gemini 4 Neon（`gemini-4-neon`，适合邮件措辞、语气调整和文字润色）；GPT-6.1 Terra（日常自荐邮件初稿）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+[查看模型列表](https://aicodewith.ai/zh/models) · [咨询 AICodeWith 客服](https://aicodewith.ai/zh/contact)
 
 ## **二、动手实操：完成一封得体的自荐邮件**
 

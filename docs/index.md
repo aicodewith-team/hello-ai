@@ -26,7 +26,7 @@ import { withBase } from 'vitepress'
 <section class="acw-practice" aria-labelledby="acw-practice-title">
   <div class="acw-practice-heading">
     <h2 id="acw-practice-title">从学习到实战</h2>
-    <a class="acw-learn-button" :href="withBase('/chapter1/')">开始学习 <span aria-hidden="true">→</span></a>
+    <a class="acw-learn-button" :href="withBase('/courses/01/')">开始学习 <span aria-hidden="true">→</span></a>
   </div>
   <p class="acw-practice-subtitle">跟着 AICodeWith，用 AI 完成你的第一个作品</p>
   <p class="acw-practice-description">一个账号接入 Claude、GPT、Gemini 等模型，跟着教程直接动手实践。</p>

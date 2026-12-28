@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 数据复盘：小红书账号数据分析
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7924)
-
 作为自媒体创业者，常常觉得流量是个谜，发同一个热点，为什么其他人的帖子能够火起来，而自己的却不能。创作者平台虽然提供了部分数据，但依然看不透数据背后的原因。这里介绍一个skill：[**social-account-doctor**](<https://github.com/JuneYaooo/social-account-doctor>) **，**你可以对自己的小红书账号或的对标博主账号进行一次详细的账号内容诊断。
 
 > https://github.com/JuneYaooo/social-account-doctor
@@ -49,7 +47,12 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**先按照[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)接入 WorkBuddy 的语言模型。Skill 的多模态分析还需单独配置接口，见本课第二步；WorkBuddy 能回复不表示 Skill 已接通。
 
-**模型推荐：**GPT-6.1 Terra（WorkBuddy 中的账号数据归纳）；GPT-6.3 Astra（公开封面看图分析，Skill 端须验证图像输入兼容性）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+#### 模型推荐
+
+- **GPT-6.1 Terra**（WorkBuddy 中的账号数据归纳）
+- **GPT-6.3 Astra**（公开封面看图分析，Skill 端须验证图像输入兼容性）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ### 等待执行，按提示完成本机操作
 
