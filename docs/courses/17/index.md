@@ -30,7 +30,7 @@ outline: [2, 3]
 
 ## Part 3｜工具组合推荐：用什么来实现？
 
-- **日常 AI 助手**：[DeepSeek Harness](https://docs.aicodewith.ai/zh/docs/deepseekharness)，有条件可用 [GPT（Codex 桌面版）](https://docs.aicodewith.ai/zh/docs/codex-app) / [Claude 桌面版](https://docs.aicodewith.ai/zh/docs/claude-app) —— 整理资料、总结重点、日常问答。
+- **日常 AI 助手**：[WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) / [DeepSeek Harness](https://docs.aicodewith.ai/zh/docs/deepseekharness)，有条件可用 [GPT（Codex 桌面版）](https://docs.aicodewith.ai/zh/docs/codex-app) —— 整理资料、总结重点、日常问答。
 - **读课程 / PDF / 论文**：[NotebookLM](<https://notebooklm.google.com/>)（原 Gemini Notebook）—— 资料集中导入，总结、提问、复习一站搞定。
 - **建个人知识库**：[Notion](<https://www.notion.so/>) / [Obsidian](<https://obsidian.md/>) —— 长期沉淀笔记与知识框架；Obsidian 可用 Web Clipper 保存和高亮网页。
 - **论文与文献管理**：[Zotero](<https://www.zotero.org/>) —— 资料收集、PDF 标注、分类笔记、引用管理。
