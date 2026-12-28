@@ -45,13 +45,29 @@ Stop（先停一下，不急着转发）；Investigate the Source（了解发布
 | --- | --- |
 | WorkBuddy | [查看配置教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) |
 
-首次使用时，先[创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)，按上方教程完成 WorkBuddy 的模型配置。发送测试消息并到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对调用后，再继续下方的实操。
+#### 首次配置
 
-检索时可使用 WorkBuddy 的 [Web Search 技能](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Web-Search)（未安装时在技能市场搜索 `web-search`），必要时通过浏览器打开原始网页、官网或论文核验，模型回答不能替代多源核验。简报可在 [飞书文档](https://docs.feishu.cn/docs) 中归档（需相应授权）。
+1. 在 AICodeWith [创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)，按上方教程完成 WorkBuddy 的模型配置。
+2. 在 WorkBuddy 发一条测试消息，再到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对。看到记录后，就可以开始实操。
 
-资料较多时再增加 [Zotero](https://www.zotero.org/)，用它管理题录、全文、标签和笔记；普通新闻简报不必安装。
+#### 搜索与核验
 
-**模型推荐：**GPT-6.1 Terra（日常资讯摘要）；GPT-6.3 Astra（多来源信息对比和综合分析）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+- **先找资料：**用 [Web Search 技能](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Web-Search)。还没装的话，在 WorkBuddy 技能市场搜 `web-search`。
+- **再核实：**打开原始网页、官网或论文核对关键信息；遇到有争议的说法，再找一个独立来源。模型的回答不能代替核验。
+
+#### 按需归档
+
+- **保存简报：**可归档到[飞书文档](https://docs.feishu.cn/docs)，需要相应权限。
+- **整理大量资料：**用 [Zotero](https://www.zotero.org/) 管理题录、全文、标签和笔记。只做普通新闻简报，不必安装。
+
+#### 模型推荐
+
+- **GPT-6.1 Terra**：把日常资讯整理成简短摘要。
+- **GPT-6.3 Astra**：对照多份资料，梳理共识和分歧。
+
+以上仅供参考，请按客户端支持情况、任务需求和预算选择。
+
+[查看模型列表](https://aicodewith.ai/zh/models) · [咨询 AICodeWith 客服](https://aicodewith.ai/zh/contact)
 
 ## 4. 最基础案例：制作一份“本周 AI 办公产品更新”简报
 

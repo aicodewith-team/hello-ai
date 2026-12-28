@@ -17,9 +17,9 @@ outline: [2, 3]
 
 ## 第一部分
 
-1. 安装办公类 AI Agent
+### 安装办公工具
 
-本章以 [WorkBuddy](https://www.workbuddy.cn/) 为例，介绍日常文档、表格、PPT 及会议纪要的处理方法。也可使用 Codex 或 Claude 桌面版，选择其中一款即可。
+选一款即可，不必都装。本章用 [WorkBuddy](https://www.workbuddy.cn/) 演示如何处理文档、表格、PPT 和会议纪要；如果已在用 Codex 或 Claude 桌面版，也可以选它。
 
 ### AICodeWith 模型配置
 
@@ -29,15 +29,35 @@ outline: [2, 3]
 | Codex 桌面版 | [查看配置教程](https://docs.aicodewith.ai/zh/docs/codex-app) |
 | Claude 桌面版 | [查看配置教程](https://docs.aicodewith.ai/zh/docs/claude-app) |
 
-首次使用时，先[创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)。本章以 WorkBuddy 为例：打开「设置 → 模型 → 添加模型」，选择合适的供应商，按[配置教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)填写接口地址、API Key 及模型名称，再切换到该模型。Codex 和 Claude 桌面版请分别按上表教程配置。Claude 桌面版通过应用内的第三方推理配置填写 Gateway 地址、API Key 和模型 ID。Codex 已有官方登录或自定义配置时先备份，也可使用[CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch)切换。
+#### 首次配置
 
-配置后发送测试消息，并到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对调用。API 按实际使用计费；不要在聊天、截图或共享文件中暴露完整密钥。腾讯文档、腾讯会议、金山文档等连接器的授权仍需单独完成。飞书、钉钉等办公平台中的材料也可以在获得授权后导出到本地练习目录。
+1. 在 AICodeWith [创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)。
+2. 按所选工具配置模型：
+   - **WorkBuddy：**打开「设置 → 模型 → 添加模型」，选择供应商，按[配置教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)填写接口地址、API Key 和模型名称，再切换到该模型。
+   - **Codex 桌面版：**按上表教程配置；已有官方登录或自定义配置时先备份，也可用 [CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch) 切换。
+   - **Claude 桌面版：**按上表教程，在应用内的第三方推理配置填写 Gateway 地址、API Key 和模型 ID。
+3. 发一条测试消息，到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对调用。
 
-**模型推荐：**Claude Sonnet 5.6（日常报告、结构梳理）；GPT-6.1 Sol（较长的文档和多轮修改）。以上仅供参考，请根据所选客户端的模型协议、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+#### 计费与权限
 
-1. 安装文档相关skill（可跳过）
+- **计费与密钥：**API 按实际使用计费。不要在聊天、截图或共享文件中露出完整密钥。
+- **办公文件：**腾讯文档、腾讯会议和金山文档等连接器需要单独授权。飞书或钉钉里的材料，也可在获得授权后导出到本地练习目录。
 
-WorkBuddy 内置办公文档处理能力，先尝试使用；有需要时可通过 [SkillHub 技能商店](https://skillhub.cn/) 补充文档、表格、PPT 及会议纪要相关技能。如果网页暂时无法访问，也可在 WorkBuddy 左侧「专家·技能·连接器」的技能市场中搜索和安装，参见 [WorkBuddy 官方技能指南](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)。
+#### 模型推荐
+
+- **Claude Sonnet 5.6**：写日常报告、梳理文档结构。
+- **GPT-6.1 Sol**：处理较长的文档，或对同一份文档做多轮修改。
+
+以上仅供参考，请按所选客户端的模型协议、任务需求和预算选择。
+
+[查看模型列表](https://aicodewith.ai/zh/models) · [咨询 AICodeWith 客服](https://aicodewith.ai/zh/contact)
+
+### 安装文档技能（可选）
+
+先试试 WorkBuddy 内置的文档处理能力。确实需要补充时，再选一种安装方式：
+
+- **通过网页：**在 [SkillHub 技能商店](https://skillhub.cn/) 查找文档、表格、PPT 或会议纪要相关技能。
+- **在 WorkBuddy 内安装：**网页暂时打不开时，从左侧「专家·技能·连接器」进入技能市场搜索安装。具体步骤见 [WorkBuddy 官方技能指南](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)。
 
 | Skill 名称 | 适合处理 | 本章怎么用 | 注意点 |
 | --- | --- | --- | --- |
@@ -52,15 +72,15 @@ WorkBuddy 内置办公文档处理能力，先尝试使用；有需要时可通�
 ### 给 WorkBuddy 的安装指令
 
 ```text
-请先在 WorkBuddy 的技能市场中查找以下技能；如果确实需要单独安装 SkillHub，请参考 https://skillhub.cn/install/skillhub.md 的官方安装说明。
-然后搜索并安装：
+请先在 WorkBuddy 的技能市场中搜索并安装下列技能。
+如果需要单独安装 SkillHub，参考官方说明：https://skillhub.cn/install/skillhub.md
 Word / DOCX、Office Document Specialist Suite、腾讯文档 TENCENT DOCS、Markdown Converter、腾讯会议；
 如果我的日常文件也在 WPS / 金山文档中，再安装 wps 和 kdocs skill。
 安装后请逐项验证能否调用，并用表格返回 Skill 名称、安装状态、适用任务和缺失的授权；
 没有找到的 Skill 不要用相似名称代替，标为“未找到”。
 ```
 
-若选择 Codex 或 Claude 桌面版，请使用各自支持的文档技能或本地文件处理能力，不必照搬 WorkBuddy 的技能安装流程。处理在线办公文档时，需根据所选工具实际支持的连接器及授权操作。
+**如果用的是 Codex 或 Claude 桌面版：**使用各自支持的文档技能或本地文件处理能力，不用照搬上面的安装步骤。处理在线文档时，先确认工具支持相应连接器，再完成授权。
 
 1. 确认办公任务的需求
 

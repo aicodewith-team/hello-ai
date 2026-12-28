@@ -48,9 +48,9 @@ AI 可以帮助清洗、计算和制图，但指标口径与业务原因必须�
 
 ## 3. 产品组合推荐
 
-本章推荐使用 [WorkBuddy](https://www.workbuddy.cn/)，帮助清洗 Excel 或 CSV 数据、汇总指标、绘制图表并生成分析报告。[WorkBuddy 数据分析实践](<https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Practice-Cases/Practice-Three>)
-
-日常编辑与人工复核可使用 WPS 表格；多人协作可使用飞书电子表格或腾讯文档，并按需授权 [WorkBuddy 连接器](<https://open.workbuddy.cn/docs/connector>) 读取或回写数据（以实际支持的功能为准）。
+- **做分析：**用 [WorkBuddy](https://www.workbuddy.cn/) 清洗 Excel／CSV、汇总指标、绘图并生成报告。[查看 WorkBuddy 数据分析实践](<https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Practice-Cases/Practice-Three>)
+- **改表或人工复核：**用 WPS 表格。
+- **多人协作：**用飞书电子表格或腾讯文档。需要 WorkBuddy 读取或回写时，按需授权 [WorkBuddy 连接器](<https://open.workbuddy.cn/docs/connector>)，功能以实际支持为准。
 
 > 涉及身份证号、手机号、客户信息、薪资或未公开经营数据时，应先确认组织的数据安全要求；能脱敏的先脱敏，只授权任务需要的文件和字段。
 
@@ -60,9 +60,21 @@ AI 可以帮助清洗、计算和制图，但指标口径与业务原因必须�
 | --- | --- |
 | WorkBuddy | [查看配置教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) |
 
-首次使用时，先[创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)，按上方教程完成 WorkBuddy 的模型配置。发送测试消息并到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对调用后，再上传练习 Excel/CSV。模型接入不替代在线表格连接器授权，真实业务数据只在获得授权并脱敏后使用。
+#### 首次配置
 
-**模型推荐：**GPT-6.2 Sol（表格清洗、统计与图表）；GPT-6.3 Astra（较复杂的跨表分析和指标核验）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+1. 在 AICodeWith [创建 API Key](https://aicodewith.ai/zh/dashboard/api-keys)，按上方教程完成 WorkBuddy 的模型配置。
+2. 发一条测试消息，到[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对调用。确认后，再上传练习用的 Excel 或 CSV。
+
+**授权与脱敏：**配置模型不会自动开通在线表格的访问权限。真实业务数据只在获得授权并脱敏后使用。
+
+#### 模型推荐
+
+- **GPT-6.2 Sol**：清洗表格、做统计和图表。
+- **GPT-6.3 Astra**：做较复杂的跨表分析和指标核验。
+
+以上仅供参考，请按客户端支持情况、任务需求和预算选择。
+
+[查看模型列表](https://aicodewith.ai/zh/models) · [咨询 AICodeWith 客服](https://aicodewith.ai/zh/contact)
 
 ## 4. 基础案例：分析一份销售明细表
 
