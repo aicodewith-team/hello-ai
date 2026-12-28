@@ -1,10 +1,18 @@
-# 第1章的标题
-> [!CAUTION]
-> ⚠️ Alpha内测版本警告：此为早期内部构建版本，尚不完整且可能存在错误，欢迎大家提Issue反馈问题或建议。
+---
+title: "前往第 01 课：AI 辅助文档写作"
+search: false
+editLink: false
+prev: false
+next: false
+head:
+  - - meta
+    - http-equiv: refresh
+      content: "0; url=../courses/01/"
+  - - meta
+    - name: robots
+      content: noindex
+---
 
-或者
+# 第 01 课：AI 辅助文档写作
 
-> [!WARNING]
-> 🧪 Beta公测版本提示：教程主体已完成，正在优化细节，欢迎大家提Issue反馈问题或建议。
-
-写作语法支持Markdown语法及其扩展语法，具体参见：https://vitepress.dev/zh/guide/markdown
+[进入课程](../courses/01/)
