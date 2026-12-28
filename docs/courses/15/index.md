@@ -48,7 +48,12 @@ outline: [2, 3]
 
 不要为了“全平台运营”同时开很多账号。先连续更新一个平台，再决定是否扩展。
 
-> **AICodeWith 模型配置：**如果想让 AI 代写个人简介、README 或静态主页，可先按[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)配置，或用[Claude Code 终端](https://docs.aicodewith.ai/zh/docs/claude-code-cli)在专用项目目录中生成文件。GitHub Pages 发布仍使用自己的 GitHub 账号，不需要把 API Key 写进网页或仓库。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
+> **AICodeWith 模型配置**
+>
+> 1. 按[WorkBuddy 接入 AICodeWith 教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)安装并登录 WorkBuddy，添加自定义模型。
+> 2. 为数字名片新建一个项目文件夹，在 WorkBuddy 中打开它，再用本课提示词生成个人简介、README 和静态主页。
+>
+> GitHub Pages 仍用你自己的 GitHub 账号发布。API Key（密钥）只填在 WorkBuddy 的模型配置里，不要写进网页、README 或上传到仓库。
 
 #### 模型推荐
 
