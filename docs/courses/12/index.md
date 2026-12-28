@@ -32,14 +32,21 @@ outline: [2, 3]
 
 **找方向 → 整理素材 → 搭结构 → 写初稿 → 修改检查**
 
-| 工具 | 适合本课的用法 | AICodeWith 配置教程 |
-| --- | --- | --- |
-| WorkBuddy | 整理素材、处理文件、起草讲稿，或导出整理后的内容。 | [WorkBuddy 配置教程](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) |
-| Codex 桌面版 | 已有文字材料时，用来改写讲稿、调整段落和润色表达。 | [Codex 桌面版配置教程](https://docs.aicodewith.ai/zh/docs/codex-app) |
+→ **日常写作、整理资料、修改文章**：可用 [WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)
 
-**配置后再练习：**任选一个工具。已有配置先备份，按对应教程接入后，沿用下方同一套提示词。
+→ **如果已经习惯其他国内 AI：**[DeepSeek（通过 DeepSeek Harness 接入）](https://docs.aicodewith.ai/zh/docs/deepseekharness)
 
-**排版与交付：**确认内容后，再用 [Microsoft Word](<https://www.microsoft.com/microsoft-365/word>) 或 [WPS Office](<https://www.wps.cn/>) 排版、交付。
+→ **如果在国外，或者有条件：**[ChatGPT 模型（通过 Codex 桌面版接入）](https://docs.aicodewith.ai/zh/docs/codex-app) / [Claude 桌面版](https://docs.aicodewith.ai/zh/docs/claude-app)
+
+→ **最后排版和正式交付：**[Microsoft Word](<https://www.microsoft.com/microsoft-365/word>) / [WPS Office](<https://www.wps.cn/>)
+
+**参考路线**
+
+**国内：**WorkBuddy + Word / WPS
+
+**海外或有条件使用：**Codex 桌面版（ChatGPT 模型） + Word / WPS
+
+> **AICodeWith 模型配置：**课堂汇报稿可以使用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)处理文件与导出，也可以使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)完成文本改写。先选一个客户端配置好，再用下文同一套提示词。已有官方配置先备份，避免直接覆盖原配置。
 
 ### 模型推荐
 
