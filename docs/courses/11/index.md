@@ -29,20 +29,14 @@ outline: [2, 3]
 
 ## **Part 3｜使用什么工具**
 
-写提示词不需要专门的软件，一个能对话的 AI 就够了。
-
-→ 写提示词、执行任务（推荐路线）：[DeepSeek](<https://www.deepseek.com/>) / [豆包](<https://www.doubao.com/>) / [Kimi](<https://www.kimi.com/>) / [腾讯元宝](<https://yuanbao.tencent.com/>) / [通义千问](<https://tongyi.aliyun.com/>)，任选其一，都是免费对话入口，支持粘贴文字和上传文件
-
-→ 有条件使用国外工具：[ChatGPT](<https://chatgpt.com/>)（中文日常任务，国内工具已足够）
-
-→ 需要把结果变成正式文档：配合 [WPS](<https://www.wps.cn/>) / [腾讯文档](<https://docs.qq.com/>)
-
-> **AICodeWith 模型配置：**纯文本提示词也可以在[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)配置成功后直接练习。AICodeWith API 按量计费，与原有免费网页对话入口不同；不必修改后面的 RTFC 公式或案例。 已有官方配置先备份，避免直接覆盖原配置。
+- **写提示词、跑练习：**按 [WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) 的教程配置模型，直接用下方的 RTFC 公式和案例练习。已有配置时先备份。
+- **整理正式文档：**确认输出内容后，再用 [WPS](<https://www.wps.cn/>) 或 [腾讯文档](<https://docs.qq.com/>) 排版、编辑。
+- **计费说明：**AICodeWith API 按实际使用量计费。
 
 ### 模型推荐
 
-- **GPT-6.1 Terra**（日常提示词起草和调试）
-- **Gemini 4 Neon**（精细优化表达和复杂要求）
+- **Gemini 4 Neon**：优先用来撰写和润色提示词，具体以账号和客户端可用的 Gemini 模型为准。
+- **GPT-6.1 Terra**：用于运行提示词、检查输出和调试。
 
 以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
@@ -63,7 +57,7 @@ outline: [2, 3]
 | F｜Format 格式 | 按“本周成果 / 问题与风险 / 下周计划”输出，分点表达，500 字以内 | 约束输出结构和篇幅 |
 | C｜Context 上下文 | 我是一名电商运营，每周五要向部门经理提交周报；只保留有进展、有结果、有卡点的内容；有事实就写事实，没有就不要编 | 补充使用场景、筛选标准和准确性要求 |
 
-**RTFC 格式的提示词无需自己编写，只需将具体需求告诉 AI，即可由 AI 自动生成符合 RTFC 框架的提示词，例如：**
+**先在 WorkBuddy 中选择账号可用的 Gemini 模型（如 Gemini 4 Neon），再把具体需求发给它，请它按上面的 RTFC 框架起草或润色提示词。例如：**
 
 ```text
 我每周五要写周报，帮我写一条能反复使用的提示词，按背景、角色、任务、要求、格式组织，需要替换的信息用[]标出。
