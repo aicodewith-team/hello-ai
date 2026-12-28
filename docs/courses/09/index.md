@@ -56,19 +56,22 @@ LangGraph 的持久化和中断机制、Dify 的人工审核与运行追踪，�
 
 ## 4. 选择工具
 
-先看你平时主要把资料放在哪里，不需要同时安装多个工具：
+本课只用 [WorkBuddy](<https://www.workbuddy.cn/work/>)，不用同时安装其他工具、另学工作流平台或做私有部署。
 
-常用企业微信、腾讯文档或腾讯会议，选[WorkBuddy](<https://www.workbuddy.cn/work/>)。
+### 安装与模型配置
 
-常用钉钉和本地 Office，选[千问办公](<https://qwenwork.cn/>)。
+1. 安装并打开 WorkBuddy；已经安装的可直接进入下一步。
+2. 按 [WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) 的教程配置模型。
 
-主要使用飞书文档和飞书知识库，选[豆包工作](<https://www.doubao.com/work>)。
+### 创建专家与配置权限
 
-**本教程路线：**[WorkBuddy](<https://www.workbuddy.cn/work/>) → 创建“专家” → 配置必要的 Skill 和连接器 → 手动运行 2～3 次 → 结果稳定后设置自动化。
+1. 进入「专家 → 我的专家 → 创建专家」，按下面的案例填写职责和输出要求。
+2. 只添加任务所需的 Skill、知识库和连接器。模型接入不会自动开通这些权限，使用哪些资料、允许做哪些操作，需要按本课单独确认。
 
-如果你没有明确的办公生态，直接跟随本教程使用 WorkBuddy。先走通这一条路线，不需要同时学习工作流平台或私有部署框架。
+### 手动验证，再设置自动化
 
-> **AICodeWith 模型配置：**在 WorkBuddy 中创建专家前，可先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)选择模型；Skill、知识库、连接器及自动化权限继续按本课单独配置。先跑一次手动任务，在后台核对模型调用，再设置定时任务。
+1. 手动运行 **2～3 次**，检查简报内容、原文链接和操作权限；到 AICodeWith 的[使用记录](https://aicodewith.ai/zh/dashboard/usage-records)核对模型调用。
+2. 结果稳定后，再单独确认自动化权限并设置定时任务。本课只生成简报，不自动对外发布。
 
 ### 模型推荐
 
