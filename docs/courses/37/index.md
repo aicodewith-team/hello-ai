@@ -18,7 +18,16 @@ outline: [2, 3]
 
 在我的基础上直接修改：[个人工作台.zip](../../public/course-assets/37/个人工作台.zip)
 
-> **AICodeWith 模型配置：**本地迭代也可以使用[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)或[Claude Code 终端](https://docs.aicodewith.ai/zh/docs/claude-code-cli)，在独立项目目录中运行下面的提示词。已有配置建议备份后用[CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch)管理。AICodeWith 是联网模型服务，相关提示词和授权读取的内容可能发送给模型；不要将真实密钥写入最终静态 HTML。应用本身仍可本地运行，线上部署按原流程。
+### AICodeWith 模型配置
+
+1. **选一个工具：**[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app) 或 [Claude Code 终端](https://docs.aicodewith.ai/zh/docs/claude-code-cli)，二选一即可。
+2. **改配置前先备份：**如果已有配置，先备份，再按所选教程操作；也可以用 [CC Switch](https://docs.aicodewith.ai/zh/docs/cc-switch) 管理配置。
+3. **在独立目录练习：**新建或打开一个独立项目目录，再运行下面的提示词。
+
+- **联网与隐私：**AICodeWith 是联网模型服务，提示词和授权读取的内容可能发送给模型。
+- **密钥安全：**不要把真实密钥写入最终的静态 HTML。
+
+工作台仍可在本地运行；需要上线时，按本课后面的部署流程操作。
 
 ### 模型推荐
 
@@ -71,7 +80,15 @@ outline: [2, 3]
 
 UI的参考在哪里找？
 
-其实可以直接问有搜索功能的AI，这里推荐直接用 https://chat.deepseek.com/ 网页版开智能搜索问就行，不用付费额度。或微信搜一搜勾选AI搜索，有最新高质量的信息源。
+把这段指令发给支持联网搜索的 AI：
+
+```text
+请联网找 3 个能打开的个人工作台或任务仪表盘参考，优先选适合单页 HTML 工作台的设计。
+请逐个给出原始链接、布局特点，以及一处可借鉴的细节（如四象限、任务看板或侧边栏）。
+先确认链接可打开，不要编造。只参考设计，不直接照抄整页；要复用模板代码时，先查清许可，授权不明就不要复制。
+```
+
+下图是原来的联网搜索示例，不需要使用同一款工具。
 
 ![DeepSeek 智能搜索示例](../../public/course-assets/37/img-01.png)
 
