@@ -29,7 +29,7 @@ outline: [2, 3]
 
 ### **Part 3｜可以使用什么工具**
 
-**对话类 AI**（任选）：[腾讯元宝](<https://yuanbao.tencent.com/>) / [Kimi](<https://www.kimi.com/>) / [通义千问](<https://www.qianwen.com/>) / [文心一言](<https://yiyan.baidu.com/>) / [豆包](<https://www.doubao.com/>) / [ChatGPT](<https://chatgpt.com/>)
+**对话类 AI**（任选）：[WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) / [GPT（Codex 桌面版）](https://docs.aicodewith.ai/zh/docs/codex-app)
 
 **文档协作**：[Microsoft Word](<https://www.microsoft.com/microsoft-365/word>) / [WPS](<https://www.wps.cn/>)（本地编辑方案）+ 在线文档（可选，适合多人协作）。
 
@@ -38,9 +38,7 @@ outline: [2, 3]
 **推荐路线：**
 对话类 AI（任选其一）+ [WPS](<https://www.wps.cn/>) → 进阶时配合 [XMind](<https://xmind.app/>) + [创客贴](<https://www.chuangkit.com/>) / [稿定设计](<https://www.gaoding.com/>) / [Canva](<https://www.canva.com/>)
 
-如果社团想把活动策划 AI 流程沉淀成可复用的团队模板，可以使用 [WorkBuddy](<https://workbuddy.ai/>) / [Codex](<https://openai.com/codex/>) 等智能体工具，把整套提示词进一步封装成内部 Skill，方便之后的新成员直接复用。
-
-> **AICodeWith 模型配置：**社团策划的提示词、活动方案或后续团队 Skill 可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)或[Codex 桌面版接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)完成模型配置；文档排版、团队协作和实际活动审批仍沿用下方流程。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
+如果社团想把活动策划 AI 流程沉淀成可复用的团队模板，可以使用 [WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) / [Codex 桌面版](https://docs.aicodewith.ai/zh/docs/codex-app) 等智能体工具，把整套提示词进一步封装成内部 Skill，方便之后的新成员直接复用。
 
 #### 模型推荐
 
