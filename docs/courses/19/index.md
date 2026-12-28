@@ -34,17 +34,15 @@ AI for Science 是一个覆盖面很广的方向，本教程聚焦在「用 AI �
 
 **国内AI工具：**
 
-**→ 找文献 / 联网搜索：**[秘塔 AI 搜索](<https://metaso.cn>) ｜ [腾讯元宝](<https://yuanbao.tencent.com>)
+**→ 找文献 / 联网搜索：**[WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)。启用联网搜索后可找候选文献，再回期刊或学术数据库核对原文。
 
-**→ 读论文 / 解析 PDF：**[Kimi](<https://kimi.moonshot.cn>) ｜ [通义千问](<https://tongyi.aliyun.com>) ｜ [智谱清言](<https://chatglm.cn>)
+**→ 读论文 / 解析 PDF：**[WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)。如果当前客户端支持读取 PDF，可用来梳理已取得的论文；否则可粘贴相关原文。
 
-**→ 对话 / 推理 / 写作：**[DeepSeek](<https://www.deepseek.com>) ｜ [文心一言](<https://yiyan.baidu.com>)
+**→ 对话 / 推理 / 写作：**[DeepSeek Harness](https://docs.aicodewith.ai/zh/docs/deepseekharness)
 
-**国外 AI 工具：** [ChatGPT](<https://chatgpt.com/>)｜[Claude](<https://claude.ai/>)｜[Gemini](<https://gemini.google.com/>)｜[Perplexity](<https://www.perplexity.ai/>)
+**国外 AI 工具：** [GPT（Codex 桌面版）](https://docs.aicodewith.ai/zh/docs/codex-app) ｜ [Claude（桌面版）](https://docs.aicodewith.ai/zh/docs/claude-app) ｜ [Gemini（终端）](https://docs.aicodewith.ai/zh/docs/gemini-cli)
 
 **→ 动手玩 AI for Science（真跑一遍）：**[ColabFold](<https://colabfold.com>) ｜ [AlphaFold 蛋白质结构数据库](<https://alphafold.ebi.ac.uk>)
-
-> **AICodeWith 模型配置：**用于阅读已取得的研究资料、梳理问题和构思时，可使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)进行对话，并处理本地非敏感科研文件。论文检索、数据库与科学计算工具仍需按原途径使用，不能让模型编造研究证据。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
 
 ### 模型推荐
 
