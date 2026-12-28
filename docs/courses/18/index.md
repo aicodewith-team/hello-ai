@@ -35,15 +35,15 @@ outline: [2, 3]
 
 国内工具：
 
-→ 联网拆解、查证事实：[DeepSeek](<https://chat.deepseek.com>) / [Kimi](<https://kimi.moonshot.cn>) / [腾讯元宝](<https://yuanbao.tencent.com>) 等—— 都能联网搜索、中文友好
+→ 拆解信息、查证事实：用 [DeepSeek Harness](https://docs.aicodewith.ai/zh/docs/deepseekharness) 拆出待核查的事实点，再用浏览器或已启用的联网搜索工具查证，打开原始来源核对。
 
-→ 第二个模型交叉对比：[豆包](<https://www.doubao.com>) 等—— 换一家公司再问一遍，答案一致更可信，出现分歧就重点核查
+→ 第二个模型交叉对比：用 [WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) 接入 AICodeWith，换一个模型独立分析。有分歧就重点核查，结论一致也要核对原始来源。
 
 → 官方终审：[中国互联网联合辟谣平台](<https://www.piyao.org.cn>) / [国家反诈中心 APP](<https://www.bjdx.gov.cn/bjsdxqrmzf/zwfw/ztlm/2190537/bsfw21/2190814/index.html>) —— 谣言库里一搜便知，反诈中心还能鉴定 AI 内容
 
 → 图片视频找疑点：对照[加拿大网络安全局《识别 AI 内容 9 招》信息图](<https://www.getcybersafe.gc.ca/sites/default/files/gcs-spottingai-web2024.pdf>) —— 官方 PDF，逐条自查
 
-有条件也可用国外工具：[ChatGPT](<https://chat.openai.com>) / [Gemini](<https://gemini.google.com>)等。
+有条件也可用国外工具：[GPT（Codex 桌面版）](https://docs.aicodewith.ai/zh/docs/codex-app) / [Gemini（终端）](https://docs.aicodewith.ai/zh/docs/gemini-cli)。
 
 > **AICodeWith 模型配置：**如果想让不同模型分别分析同一条待核查信息，可按[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)配置多个模型，再逐个对比答案。需要联网核验时继续使用原搜索工具和原始来源；更换模型不等于获得联网能力或事实保证。 已有官方配置先备份，避免直接覆盖原配置。
 
