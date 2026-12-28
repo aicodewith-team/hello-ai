@@ -38,8 +38,6 @@ outline: [2, 3]
 
 **为什么是这套组合**：要按复习材料出题、讲清错题，选 WorkBuddy + GPT-6.1 Terra；想把题目做成浏览器里能操作的卡片，选 Codex 桌面版 + GPT-6.1 Sol。AI 负责按材料定制，题库负责核对知识点有没有覆盖、答案对不对。
 
-> **AICodeWith 模型配置：**对照复习材料生成小测和 HTML 交互卡片时，可以使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)进行出题、核验，并在独立文件夹生成和保存页面。题库仍是检查覆盖面、答案准确性的外部依据。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
-
 #### 模型推荐
 
 - **GPT-6.1 Terra**（依据材料出题、解释答案）
