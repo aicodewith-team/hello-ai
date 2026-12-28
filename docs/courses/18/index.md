@@ -45,8 +45,6 @@ outline: [2, 3]
 
 有条件也可用国外工具：[GPT（Codex 桌面版）](https://docs.aicodewith.ai/zh/docs/codex-app) / [Gemini（终端）](https://docs.aicodewith.ai/zh/docs/gemini-cli)。
 
-> **AICodeWith 模型配置：**如果想让不同模型分别分析同一条待核查信息，可按[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)配置多个模型，再逐个对比答案。需要联网核验时继续使用原搜索工具和原始来源；更换模型不等于获得联网能力或事实保证。 已有官方配置先备份，避免直接覆盖原配置。
-
 #### 模型推荐
 
 - **GPT-6.3 Astra**（拆解论据与识别逻辑问题）
