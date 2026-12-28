@@ -31,11 +31,11 @@ outline: [2, 3]
 
 只需要两类工具：一个能对话的 AI，一个能发问卷的平台。
 
-→ 设计问卷：[DeepSeek](<https://chat.deepseek.com/>)、[Kimi](<https://kimi.moonshot.cn/>)、[豆包](<https://www.doubao.com/>)、[腾讯元宝](<https://yuanbao.tencent.com/>) 等任意通用AI，都能免费用，直接按下面的提示词操作。
+→ 设计问卷：可选 [DeepSeek Harness](https://docs.aicodewith.ai/zh/docs/deepseekharness) 或 [WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)，接入后按下面的提示词操作。
 
 → 发放回收：[问卷星](<https://www.wjx.cn/>)、[飞书问卷](<https://wenjuan.feishu.cn/?utm_source=chatgpt.com>) 或 [腾讯问卷](<https://wj.qq.com/>)，把定稿的题目复制进去即可，检查和调整格式即可。
 
-→ 有条件使用国外工具：[ChatGPT](<https://chatgpt.com/>)，用法完全一样。
+→ 有条件使用国外工具：[GPT（Codex 桌面版）](https://docs.aicodewith.ai/zh/docs/codex-app)，接入后也可使用下方的提示词。
 
 推荐路线：AI 对话工具设计问卷 → 问卷星 / 腾讯问卷发放回收。
 
