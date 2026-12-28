@@ -33,18 +33,16 @@ outline: [2, 3]
 
 这份教程全程只用三类工具：
 
-→ 找角度、写文案、做图表：[Kimi](<https://kimi.moonshot.cn/>) / [腾讯元宝](<https://yuanbao.tencent.com/>) / [DeepSeek](<https://chat.deepseek.com/>) —— 支持上传 Excel，中文体验也不错
+→ 找角度、写文案、做图表：[WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) / [DeepSeek Harness](https://docs.aicodewith.ai/zh/docs/deepseekharness)。需要直接读取 Excel 时，优先使用配置好的 WorkBuddy。
 
-→ 把文字和图表排成作品：[Napkin AI](<https://www.napkin.ai/>) / [Canva 可画](<https://www.canva.cn/>) / [Gamma](<https://gamma.app/>)
+→ 把文字和图表排成作品：用 PPT 或其他排版工具排成海报。
 
-→ 把静态图做成短视频：[剪映“图文成片”](<https://www.capcut.cn/>) / [即梦 AI](<https://jimeng.jianying.com/>)
+→ 把静态图做成短视频：需要补画面时，用 [AICodeWith AI 生图](https://aicodewith.ai/zh/ai-image)制作图片素材；再用 [AICodeWith AI 视频](https://aicodewith.ai/zh/ai-video)，选择支持图生视频的模型制作短片。
 
-如果能用国外工具：[ChatGPT](<https://chatgpt.com/>) / [Claude](<https://claude.ai/>) / [Gemini](<https://gemini.google.com/>) 也很好用；想做动态数据图，可以用 [Flourish](<https://flourish.studio/>)。
+其他模型的配置教程：[GPT（Codex 桌面版）](https://docs.aicodewith.ai/zh/docs/codex-app) / [Claude（桌面版）](https://docs.aicodewith.ai/zh/docs/claude-app) / [Gemini（终端版）](https://docs.aicodewith.ai/zh/docs/gemini-cli)。
 
-| **推荐路线：**Kimi/DeepSeek等主流AI（找角度 + 写文案 + 出图）→ Canva 可画（排成海报）→ 剪映图文成片（改成视频）。 |
+| **推荐路线：**WorkBuddy（找角度 + 写文案 + 出图）→ PPT 或其他排版工具（排成海报）→ 按需用 AICodeWith AI 生图补素材，再用 AI 视频做成短片。 |
 | --- |
-
-> **AICodeWith 模型配置：**想由 AI 读取 Excel 并输出图表文件，可使用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)，选择支持任务所需能力的模型。Flourish、PPT 或其他排版工具继续负责最终展示，图表数字必须回到原始数据核对。
 
 #### 模型推荐
 
