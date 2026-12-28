@@ -19,7 +19,10 @@ outline: [2, 3]
 
 ## 二、第一种方式：WorkBuddy 内置资料库
 
-> **AICodeWith 模型配置：**WorkBuddy 可按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置语言模型，用于问答和资料整理。其中 ima、企业微信等知识库连接器各有独立授权，模型 Key 不能代替连接器凭据。
+> **AICodeWith 模型配置：**
+>
+> - **接入模型：**按 [WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) 配置语言模型，用于问答和资料整理。
+> - **连接器授权：**ima、企业微信等知识库连接器要单独授权，模型 Key 不能代替连接器凭据。
 
 ### 模型推荐
 

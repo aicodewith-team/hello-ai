@@ -21,7 +21,10 @@ outline: [2, 3]
 
 ## 二、把文件放进空间
 
-> **AICodeWith 模型配置：**精读前先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)配置模型，选取适合长文的模型。仅导入获授权公开或脱敏资料，重点结论按原文位置核对。
+> **AICodeWith 模型配置：**
+>
+> - **接入模型：**精读前，按 [WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) 配置，并选择适合长文的模型。
+> - **资料与校对：**只导入有权使用的公开或脱敏资料，重点结论回到原文核对。
 
 ### 模型推荐
 
