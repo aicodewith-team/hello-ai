@@ -43,7 +43,12 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**访谈记录（已授权、脱敏）及公开评论的归纳可以用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)；访谈录音转写、问卷发放等仍采用本课对应工具，不把真实受访者身份或隐私材料发给模型。
 
-**模型推荐：**GPT-6.1 Terra（访谈提纲和分类）；GPT-6.3 Astra（多组反馈的聚类分析、需求比较）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+#### 模型推荐
+
+- **GPT-6.1 Terra**（访谈提纲和分类）
+- **GPT-6.3 Astra**（多组反馈的聚类分析、需求比较）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## **二、动手实操：用 AI 走完一次用户访谈调研的小闭环**
 

@@ -57,7 +57,12 @@ outline: [2, 3]
 
 > **AICodeWith 模型配置：**按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)设置 WorkBuddy 的语言模型，再手动跑通热点新闻流程。后续定时执行前确认所选模型与预算；飞书多维表格、通知渠道仍使用自己的授权。
 
-**模型推荐：**GPT-6.1 Sol（自动化步骤和脚本）；GPT-6.3 Astra（复杂条件分支和失败处理）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+### 模型推荐
+
+- **GPT-6.1 Sol**（自动化步骤和脚本）
+- **GPT-6.3 Astra**（复杂条件分支和失败处理）
+
+以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
 
 ## 5. 基础案例：自动收集关注领域的热点新闻
 
