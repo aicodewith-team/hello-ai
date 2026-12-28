@@ -44,9 +44,7 @@ outline: [2, 3]
 
 **国内：**WorkBuddy + Word / WPS
 
-**海外或有条件使用：**Codex 桌面版（ChatGPT 模型） + Word / WPS
-
-> **AICodeWith 模型配置：**课堂汇报稿可以使用[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)处理文件与导出，也可以使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)完成文本改写。先选一个客户端配置好，再用下文同一套提示词。已有官方配置先备份，避免直接覆盖原配置。
+**海外：**Codex 桌面版（ChatGPT 模型） + Word / WPS
 
 ### 模型推荐
 
