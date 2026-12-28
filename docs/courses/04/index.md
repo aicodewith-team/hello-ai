@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 会议纪要自动化
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7925)
-
 ## 第一部分：会议纪要自动化入门
 
 ## 1. 什么时候适合使用

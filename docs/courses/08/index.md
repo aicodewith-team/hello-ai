@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 应用快速开发
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7933)
-
 > 用时：首次约 50 分钟（含下载安装），熟悉后 20 分钟
 > 
 > 

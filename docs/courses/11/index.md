@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 如何写好AI提示词
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7936)
-
 ## **一、总览**
 
 ## **Part 1｜主要应用场景与人群**

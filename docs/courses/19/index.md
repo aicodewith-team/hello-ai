@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # AI for Science入门
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7941)
-
 > AI for Science，帮助我们寻找科学证据、理解研究方法、识别结论的适用范围。
 
 ## **一、总览**

@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 表格数据分析
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7923)
-
 ## 第一部分
 
 > **适用人群：**第一次使用 AI 分析表格的学习者；**预计用时：**30～45 分钟；**主要工具：**WorkBuddy、WPS 表格；**最终产出：**一份可复核的销售分析工作簿和 Markdown 报告。

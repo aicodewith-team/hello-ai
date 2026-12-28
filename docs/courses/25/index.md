@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 做社团活动策划方案
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7914)
-
 ## **一、总览**
 
 ### **Part 1｜主要应用场景与人群**

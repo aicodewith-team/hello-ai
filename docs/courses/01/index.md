@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # AI辅助文档写作
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7917)
-
 > 用时：首次30分钟，长期15分钟
 > 
 > 

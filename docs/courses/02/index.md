@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 辅助PPT与演示
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7921)
-
 ## 第一部分
 
 ### 需要制作PPT的场景：

@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 学术写作与论文辅助
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7942)
-
 ## 第一部分 总览
 
 ## Part 1｜AI辅助学术写作的高频场景与核心环节

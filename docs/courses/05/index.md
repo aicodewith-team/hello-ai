@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 信息检索与整理
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7928)
-
 ## 第一部分
 
 ## 1. 什么时候适合使用

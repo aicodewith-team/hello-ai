@@ -5,8 +5,6 @@ outline: [2, 3]
 
 # 用AI管理碎片化知识
 
-[官网课程](https://www.datawhale.cn/learn/content/382/7945)
-
 > **随手捕捉灵感、收藏内容、重新发现价值**
 
 ## **一、总览**
