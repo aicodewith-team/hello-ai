@@ -29,14 +29,14 @@ outline: [2, 3]
 
 ### 1.3 产品组合（一条明确路线）
 
-**路线**：豆包/千问（生成）+ 题库（刷题）组合。
+**路线**：WorkBuddy 或 Codex 桌面版（按用途选一个）+ 题库（刷题、核验）。
 
-| 环节 | 工具 | 用途 | 链接 |
+| 环节 | 工具 | 模型选择 | 用途 |
 | --- | --- | --- | --- |
-| 出题+交互材料生成 | **deepseek** | 上传材料、生成测验、产出HTML卡片代码 | [跳转安装](<https://chat.deepseek.com/>) |
-| 备选出题工具 | **千问** | 拍题答疑、举一反三精准练 | [跳转安装](<https://www.tongyi.com>) |
+| 出题与加练 | [WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) | GPT-6.1 Terra | 按复习材料出题、解释答案，再针对同一知识点加练。 |
+| 制作交互卡片 | [Codex 桌面版](https://docs.aicodewith.ai/zh/docs/codex-app) | GPT-6.1 Sol | 把题目做成可交互的 HTML 测验卡片，并保存到本地。 |
 
-**为什么是这套组合**：千问/Deepseek免费、支持长文本、能生成HTML代码；有国内考试题库，避免纯AI出题"飘"的问题。两者配合，AI负责"根据你的材料定制"，题库负责"验证知识点覆盖"。
+**为什么是这套组合**：要按复习材料出题、讲清错题，选 WorkBuddy + GPT-6.1 Terra；想把题目做成浏览器里能操作的卡片，选 Codex 桌面版 + GPT-6.1 Sol。AI 负责按材料定制，题库负责核对知识点有没有覆盖、答案对不对。
 
 > **AICodeWith 模型配置：**对照复习材料生成小测和 HTML 交互卡片时，可以使用[Codex 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/codex-app)进行出题、核验，并在独立文件夹生成和保存页面。题库仍是检查覆盖面、答案准确性的外部依据。 如已有官方登录或自定义配置，先备份配置，再参考[CC Switch 切换教程](https://docs.aicodewith.ai/zh/docs/cc-switch)操作。
 
