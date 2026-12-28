@@ -25,7 +25,10 @@ outline: [2, 3]
 
 ## 二、还是那个备课空间，多请一位专家
 
-> **AICodeWith 模型配置：**已经完成备课空间设置的老师无需重复配置。如果第一次使用 WorkBuddy，先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)接入模型，再继续分层作业和随堂测。使用练习资料，生成试题需教师核验。
+> **AICodeWith 模型配置：**
+>
+> - **接入模型：**沿用已配置的备课空间；首次用 WorkBuddy，按 [WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) 教程配置。
+> - **试题核验：**使用练习资料出题，生成的试题由教师核验。
 
 ### 模型推荐
 
