@@ -34,9 +34,9 @@ AI for Science 是一个覆盖面很广的方向，本教程聚焦在「用 AI �
 
 **国内AI工具：**
 
-**→ 找文献 / 联网搜索：**[WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)。启用联网搜索后可找候选文献，再回期刊或学术数据库核对原文。
+**→ 找文献 / 联网搜索：**[WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)
 
-**→ 读论文 / 解析 PDF：**[WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)。如果当前客户端支持读取 PDF，可用来梳理已取得的论文；否则可粘贴相关原文。
+**→ 读论文 / 解析 PDF：**[WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)
 
 **→ 对话 / 推理 / 写作：**[DeepSeek Harness](https://docs.aicodewith.ai/zh/docs/deepseekharness)
 
