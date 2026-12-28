@@ -48,9 +48,21 @@ outline: [2, 3]
 
 如果文件属于单位、客户或研究项目，应先遵守所在组织的数据规定。未经允许，不要让任何 AI 工具读取机密文件、身份证件、账号凭据或含个人隐私的材料。
 
-> **AICodeWith 模型配置：**用 WorkBuddy 整理前，先按[WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)验证模型接通；只选练习文件夹和默认权限。Windows 文件备份、PowerRename 等辅助工具无需更改。
+### AICodeWith 模型配置
 
-**模型推荐：**Claude Sonnet 5.6（文件分类规则和安全执行）；GPT-6.1 Sol（批量整理与文件索引）。以上仅供参考，请根据客户端支持情况、任务需求和预算选择（[查看模型列表](https://aicodewith.ai/zh/models)），有疑问可咨询 [AICodeWith 客服](https://aicodewith.ai/zh/contact)。
+1. 按 [WorkBuddy 接入 AICodeWith](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI) 的教程完成配置。
+2. 在 WorkBuddy 发一条测试消息，确认模型能正常回复，再开始整理。
+
+**文件夹与权限：**只选择本次练习文件夹，保持默认权限。Windows 文件备份和 PowerRename 等辅助工具照常使用，不用改设置。
+
+### 模型推荐
+
+- **Claude Sonnet 5.6**：拟定文件分类规则，梳理安全执行步骤。
+- **GPT-6.1 Sol**：批量整理文件、生成文件索引。
+
+以上仅供参考，请按客户端支持情况、任务需求和预算选择。
+
+[查看模型列表](https://aicodewith.ai/zh/models) · [咨询 AICodeWith 客服](https://aicodewith.ai/zh/contact)
 
 ## 5. 基础案例：整理一个杂乱的下载文件夹
 
