@@ -32,7 +32,7 @@ outline: [2, 3]
 
 ## Part 3｜可以使用什么工具
 
-→ AI：优先使用能够处理长文本和代码的 AI，例如[豆包](<https://www.doubao.com/>)、[Kimi](<https://www.kimi.com/>)、[腾讯元宝](<https://yuanbao.tencent.com/>)、[通义](<https://tongyi.aliyun.com/>)，也可以使用 [ChatGPT](<https://chatgpt.com/>)、[Claude](<https://claude.ai/>)、[Gemini](<https://gemini.google.com/>)。
+→ AI：优先使用能够处理长文本和代码的 AI，例如 [DeepSeek Harness](https://docs.aicodewith.ai/zh/docs/deepseekharness)、[WorkBuddy](https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI)，也可以使用 [GPT（Codex 桌面版）](https://docs.aicodewith.ai/zh/docs/codex-app)、[Claude（桌面版）](https://docs.aicodewith.ai/zh/docs/claude-app)、[Gemini（终端）](https://docs.aicodewith.ai/zh/docs/gemini-cli)。
 
 → LaTeX 模板：优先从 [Overleaf](<https://www.overleaf.com/>) 的 CV / Résumé 模板库中选择现成模板。
 
