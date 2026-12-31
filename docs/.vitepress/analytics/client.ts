@@ -1,5 +1,6 @@
 import { createTracker, SITE, type TrackingEvent } from './events'
 import { createCampaign } from './campaign'
+import { mountCampaignLinks } from './links'
 import campaigns from './campaigns.json'
 import type { PostHog } from 'posthog-js/dist/module.slim.no-external'
 
@@ -10,6 +11,13 @@ function allowed() {
   const nav = navigator as Navigator & { globalPrivacyControl?: boolean }
   return !nav.globalPrivacyControl && nav.doNotTrack !== '1' && nav.doNotTrack !== 'yes'
 }
+
+// VitePress installs its own window capture handler after importing the theme.
+// In campaign builds place the existing click delegate ahead of that handler.
+let campaignClick: ((event: MouseEvent) => void) | undefined
+const campaignEnabled = import.meta.env.PROD && !import.meta.env.SSR &&
+  import.meta.env.VITE_HELLO_CAMPAIGN_ENABLED === 'true' && location.origin === 'https://' + SITE && allowed()
+if (campaignEnabled) window.addEventListener('click', event => campaignClick?.(event), true)
 
 // Only events built by our tracker can pass before_send. The SDK enriches events
 // with page and person data, so reconstruct the payload instead of filtering URLs.
@@ -66,10 +74,11 @@ export function mountAnalytics() {
   const config = typeof crypto.randomUUID === 'function' ? __HELLO_ANALYTICS__ : null
   const consent = allowed()
   const source = createCampaign(campaigns)
-  const campaign = consent && import.meta.env.VITE_HELLO_CAMPAIGN_ENABLED === 'true' ? source : undefined
+  const campaign = consent && campaignEnabled ? source : undefined
   if (!campaign) source.clear()
   if (!consent || (!config && !campaign)) return
   campaign?.restore()
+  const links = campaign && mountCampaignLinks(campaign, import.meta.env.BASE_URL, permitted)
 
   let client: PostHog | undefined
   let pending: TrackingEvent[] | undefined = config ? [] : undefined
@@ -77,6 +86,7 @@ export function mountAnalytics() {
   function permitted() {
     if (allowed()) return true
     campaign?.clear()
+    links?.sync()
     pending = undefined
     return false
   }
@@ -120,6 +130,7 @@ export function mountAnalytics() {
     if (!permitted()) return
     if (tracker) tracker.visit(path, !document.hidden, search)
     else campaign?.visit(search, false)
+    links?.sync(true)
   }
   // Direct pushState/replaceState calls bypass VitePress. Observe only same-path
   // query changes here, leaving page transitions to the existing route watcher.
@@ -130,18 +141,22 @@ export function mountAnalytics() {
     const previous = new URL(from)
     if (previous.pathname === location.pathname && previous.search !== location.search) {
       campaign.visit(location.search, false)
+      links?.sync()
     }
   }, { signal })
   const click = (event: MouseEvent) => {
     if (event.button !== (event.type === 'auxclick' ? 1 : 0) || !permitted()) return
     campaign?.touch()
+    links?.activate(event)
     if (event.target instanceof Element) tracker?.click(event.target)
   }
-  document.addEventListener('click', click, { capture: true, signal })
+  if (campaign) campaignClick = click
+  else document.addEventListener('click', click, { capture: true, signal })
   document.addEventListener('auxclick', click, { capture: true, signal })
   document.addEventListener('visibilitychange', () => {
     if (!permitted()) return
     campaign?.visibility(document.hidden)
+    links?.sync()
     tracker?.visibility(!document.hidden)
   }, { signal })
   window.addEventListener('pagehide', () => {
@@ -156,6 +171,7 @@ export function mountAnalytics() {
   window.addEventListener('scroll', () => {
     if (!permitted()) return
     if (!document.hidden) campaign?.touch(true)
+    links?.sync()
     tracker?.scroll(window.scrollY, document.documentElement.scrollHeight - window.innerHeight)
   }, { signal, passive: true })
 
@@ -163,6 +179,8 @@ export function mountAnalytics() {
     visit, watchQuery: !!campaign && !navigation,
     dispose() {
       listeners.abort()
+      if (campaignClick === click) campaignClick = undefined
+      links?.dispose()
       tracker?.leave()
       clearTimeout(timeout)
       pending = undefined

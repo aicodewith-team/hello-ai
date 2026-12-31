@@ -87,6 +87,9 @@ export function createCampaign(manifest: Manifest, storage = () => sessionStorag
 
   return {
     visit, touch, current, clear, restore,
+    remaining() {
+      return active ? Math.max(0, active.lastActive + lifetime - now()) : 0
+    },
     visibility(hidden: boolean) {
       if (current() && hidden && active?.lastActive !== savedAt) persist()
     },
