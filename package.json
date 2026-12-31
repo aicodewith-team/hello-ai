@@ -14,6 +14,7 @@
     "video:check": "node scripts/video/cli.mts check",
     "test:video": "node --test tests/video/*.test.mjs",
     "test:analytics": "node --test tests/analytics.test.mjs",
+    "test:e2e:analytics": "node --test tests/video/analytics.e2e.mjs",
     "docs:dev": "vitepress dev docs",
     "docs:build": "node scripts/video/cli.mts check && vitepress build docs",
     "docs:preview": "vitepress preview docs"

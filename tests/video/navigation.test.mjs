@@ -1,11 +1,10 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import { tmpdir } from 'node:os'
-import { join, relative, resolve } from 'node:path'
+import { join } from 'node:path'
 import { chromium } from 'playwright-core'
-import { campaigns } from '../../scripts/video/publication.mts'
+import { build } from './site-fixture.mjs'
 import contract from './short-codes.fixture.json' with { type: 'json' }
 
 const { A, B } = contract.videos
@@ -13,32 +12,6 @@ const site = 'https://hello.aicodewith.ai'
 const keys = 'https://aicodewith.ai/zh/dashboard/api-keys'
 const guide = 'https://docs.aicodewith.ai/zh/docs/WorkBuddy-AI'
 const models = 'https://aicodewith.ai/zh/models'
-const repo = resolve(import.meta.dirname, '../..')
-
-function build(root, base) {
-  const docs = join(repo, 'docs')
-  fs.cpSync(docs, join(root, 'docs'), {
-    recursive: true, mode: fs.constants.COPYFILE_FICLONE,
-    filter: path => !/^(?:\.vitepress\/(?:cache|dist|\.temp)$|.*\.env(?:\.|$))/.test(relative(docs, path))
-  })
-  fs.symlinkSync(join(repo, 'node_modules'), join(root, 'node_modules'), 'dir')
-  fs.mkdirSync(join(root, 'scripts/video'), { recursive: true })
-  fs.copyFileSync(join(repo, 'scripts/video/registry.mts'), join(root, 'scripts/video/registry.mts'))
-  const registry = {
-    version: 1, lessons: {},
-    bindings: [A, B].map(row => ({ ...row, verified: true, primary: true, active: true, lessons: ['02'] }))
-  }
-  fs.mkdirSync(join(root, 'content'))
-  fs.writeFileSync(join(root, 'content/videos.json'), JSON.stringify(registry))
-  fs.writeFileSync(join(root, 'docs/.vitepress/analytics/campaigns.json'), JSON.stringify(campaigns(registry)))
-  execFileSync(process.execPath, [join(repo, 'node_modules/vitepress/bin/vitepress.js'), 'build', 'docs'], {
-    cwd: root, stdio: 'pipe', env: {
-      PATH: process.env.PATH, EDGEONE: base === '/' ? '1' : '0',
-      VITE_HELLO_CAMPAIGN_ENABLED: 'true', VITE_HELLO_POSTHOG_KEY: 'phc_' + 'fixture'.repeat(4)
-    }
-  })
-  return join(root, 'docs/.vitepress/dist')
-}
 
 for (const base of ['/', '/hello-ai/']) test('offline campaign navigation at ' + base, async t => {
   const root = fs.mkdtempSync(join(tmpdir(), 'hello-links-'))
