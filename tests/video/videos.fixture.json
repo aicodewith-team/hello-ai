@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "lessons": {
+    "02": [{ "bvid": "BV1362yz2E9B" }],
+    "03": [{ "bvid": "BV1HJsb6JE7b", "page": 2, "cid": 123456 }],
+    "04": [{ "bvid": "BV1HJsb6JE7b", "page": 2, "cid": 123456 }]
+  }
+}
