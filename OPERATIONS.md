@@ -102,3 +102,41 @@ docker service logs --tail 80 "$SERVICE"
 | `ui_clicked` | `element` 区分 `open_setup_guide`、`open_api_keys`、`copy_code` 等，点击不证明复制、注册、建钥或支付成功 |
 
 未见数据时先核对构建版本、域名和隐私设置，再检查请求是否被浏览器或网络拦截。不要为排障关闭访客隐私保护。以 Activity 中能检索到预期事件作为入库依据。
+
+## 课程视频与推广链接
+
+用 Node 24 和 npm，在已审核的本机副本操作。先核对分支、课程目录和视频分 P，确认 `git status --short` 中待发布的文件没有未提交修改。构建、预览、测试和页面访问均无需管理凭据。普通 `docs:build` 先做离线检查。
+
+### 预览与授权
+
+第 02 课和 BV 仅作演示。预览只显示播放器、候选码及文件计划。省略 `--input` 可在终端粘贴完整链接或单个官方 iframe，避免写进命令历史。不能使用 b23.tv 短链。分 P 与 cid 不确定时，重新复制对应分 P 的官方嵌入代码。
+
+~~~sh
+npm ci
+npm run video:embed -- --lesson 02 --input 'https://www.bilibili.com/video/BV1362yz2E9B/'
+npm run video:check
+~~~
+
+正式操作前，确认账号具备 admin、operator 或 operations 角色。使用本人获准的网站 API Key。Mac 上执行 `npm run video:key:set`，在不回显的提示中输入并回车，保存到当前用户钥匙串。用 `npm run video:auth:check` 做一次只读检查。用 `npm run video:key:clear` 仅删除本机项。钥匙串不可用时可在授权命令的隐藏提示输入，或仅向受信任的 Node 工具进程临时注入 `ACW_UTM_API_KEY`，其优先级高于钥匙串。不要在 shell 全局导出、命令参数、仓库、日志、聊天、截图、CI 或 Vite 变量中放 Key。泄漏时由持有人立即在网站撤销和更换。
+
+### 一次嵌入
+
+首次投放前，由运营核实既有视频的旧码、别名、四项 UTM 与启用状态，保留已审核的绑定。不要拿测试夹具当作真实旧码。仅在获准为该视频建码后运行以下命令，按提示粘贴视频，核对正式管理环境 `admin.cods.cc`、目标站点、课号、BV 及变更计划，输入提示中的完整确认文字。取消或非交互执行不会写码。
+
+~~~sh
+npm run video:embed -- --lesson 02 --apply
+npm run video:check
+git diff -- content/videos.json docs/.vitepress/analytics/campaigns.json
+~~~
+
+- 同课已有视频时，用 `--append` 追加，或用 `--replace 旧BV` 指定唯一的旧视频。参数放在 npm 的 `--` 后面。旧 BV 命中多个分 P 时停止，不能猜测。完全相同的播放器重跑不会重复加入。跨课、换分 P 复用同一 BV 的主码。
+- `content/videos.json` 版本 1 的 `lessons` 仅存当前播放器字段。每条 `bindings` 保留 BV、公开码、四项 UTM、审核标记 `verified`、主码标记 `primary`、投放状态 `active` 和历史课号 `lessons`。同一 BV 仅一个主码。按码排序的 `docs/.vitepress/analytics/campaigns.json` 仅包含生效记录的四项 UTM。换视频不转移旧码、不删除旧投放。请勿手改派生文件、复制后台整行或直接把 iframe 粘进 Markdown。
+- 仅在回读、解析和临时站点构建成功后更新文件。审核并一起提交登记与派生清单的变更，再开始下一次修改。只想重看结果时，用 `npm run video:embed -- --show BV1362yz2E9B` 离线查看对应课程及历史投放，无需再次请求接口。
+- 输出的推广地址形如 `https://hello.aicodewith.ai/courses/02/?s=bili_49b1f38127127cf98e76`，状态为“待部署验证”。工具不会提交、部署或修改视频简介。按原流程评审和部署，核对视频、推广地址和主站第一跳后再投放。当前只有静态清单，链接透传和浏览器来源属性仍待后续接入。
+
+### 复核、撤下与故障处理
+
+- 获准后执行 `npm run video:check -- --remote`，逐项核对所有生效主码和别名。只有列表 GET 与只读的 POST /resolve。发现停用、丢失、冲突或解析异常时立即停止新投放。核实环境与后台启用状态，审核确认后用 `npm run video:embed -- --withdraw 短码` 预览，再加 `--apply` 确认撤下本地投放，复查并重新部署。该操作保留播放器和历史绑定，影响共用该码的所有课程，不会操作后台开关。
+- 401 检查本机 Key，403 请管理员核对角色，429 按提示冷却后从查询重试。写后结果待核对时先人工核实，勿重复创建。建码后构建或磁盘失败，修复后用原 BV 重跑。回滚时还原同一版本的两份文件，重新构建、部署并刷新缓存。Git 无法撤销后台建码，切勿删除、覆盖、启停或重建已有短码。
+- 工作区独占目录 `.video-publish.lock` 内完成临时构建，不覆盖现有 dist。中断或恢复失败时暂停操作，确认无发布进程后核对 Git、后台记录及该目录中的 `backup-0`（登记）、`backup-1`（清单）。人工恢复成对文件并移走残留目录，勿提交临时文件。若系统临时目录的单 BV 锁仍在占用，同样先排除其他运行中的进程。
+- 离线回归用 `npm run test:video` 与 `npm run test:analytics`。前者需预装锁定版 Playwright Core 对应的 Chromium headless shell，可提前执行 `npx playwright-core install --only-shell chromium`。测试使用临时用户目录、模拟钥匙串和拦截请求，管理接口与凭据全部模拟。不要为测试配置真实 Key。

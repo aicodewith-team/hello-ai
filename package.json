@@ -3,15 +3,19 @@
     "@napi-rs/keyring": "2.1.3",
     "markdown-it-mathjax3": "^4.3.2",
     "parse5": "6.0.1",
+    "playwright-core": "1.62.0",
     "vitepress": "^2.0.0-alpha.15"
   },
   "scripts": {
     "video:key:set": "node scripts/video/auth.mts set",
     "video:key:clear": "node scripts/video/auth.mts clear",
     "video:auth:check": "node scripts/video/auth.mts check",
+    "video:embed": "node scripts/video/cli.mts embed",
+    "video:check": "node scripts/video/cli.mts check",
+    "test:video": "node --test tests/video/*.test.mjs",
     "test:analytics": "node --test tests/analytics.test.mjs",
     "docs:dev": "vitepress dev docs",
-    "docs:build": "vitepress build docs",
+    "docs:build": "node scripts/video/cli.mts check && vitepress build docs",
     "docs:preview": "vitepress preview docs"
   },
   "dependencies": {
