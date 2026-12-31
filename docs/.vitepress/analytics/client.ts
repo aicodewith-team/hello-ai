@@ -1,4 +1,6 @@
 import { createTracker, SITE, type TrackingEvent } from './events'
+import { createCampaign } from './campaign'
+import campaigns from './campaigns.json'
 import type { PostHog } from 'posthog-js/dist/module.slim.no-external'
 
 type Config = { projectKey: string; apiHost: string }
@@ -60,18 +62,26 @@ async function loadClient(config: Config) {
 }
 
 export function mountAnalytics() {
-  const config = __HELLO_ANALYTICS__
-  if (!import.meta.env.PROD || !config || location.origin !== 'https://' + SITE ||
-      !allowed() || !crypto.randomUUID) return
+  if (!import.meta.env.PROD || location.origin !== 'https://' + SITE) return
+  const config = typeof crypto.randomUUID === 'function' ? __HELLO_ANALYTICS__ : null
+  const consent = allowed()
+  const source = createCampaign(campaigns)
+  const campaign = consent && import.meta.env.VITE_HELLO_CAMPAIGN_ENABLED === 'true' ? source : undefined
+  if (!campaign) source.clear()
+  if (!consent || (!config && !campaign)) return
+  campaign?.restore()
 
   let client: PostHog | undefined
-  let pending: TrackingEvent[] | undefined = []
-  const timeout = window.setTimeout(() => { pending = undefined }, 10000)
+  let pending: TrackingEvent[] | undefined = config ? [] : undefined
+  let timeout: number | undefined
+  function permitted() {
+    if (allowed()) return true
+    campaign?.clear()
+    pending = undefined
+    return false
+  }
   function capture(event: TrackingEvent) {
-    if (!allowed()) {
-      pending = undefined
-      return
-    }
+    if (!permitted()) return
     if (!client) {
       if (pending && pending.length < 20) pending.push(event)
       return
@@ -88,41 +98,72 @@ export function mountAnalytics() {
       current = undefined
     }
   }
-  loading ??= loadClient(config)
-  loading.then(sdk => {
-    if (!pending) return
-    client = sdk
-    pending.forEach(capture)
-  }).catch(() => { /* Keep the tutorial usable if the SDK cannot load. */ })
-    .finally(() => {
-      clearTimeout(timeout)
-      pending = undefined
-    })
+  if (config) {
+    timeout = window.setTimeout(() => { pending = undefined }, 10000)
+    loading ??= loadClient(config)
+    loading.then(sdk => {
+      if (!pending) return
+      client = sdk
+      pending.forEach(capture)
+    }).catch(() => { /* Keep the tutorial usable if the SDK cannot load. */ })
+      .finally(() => {
+        clearTimeout(timeout)
+        pending = undefined
+        permitted()
+      })
+  }
 
-  const tracker = createTracker(capture)
+  const tracker = config ? createTracker(capture, undefined, undefined, campaign) : undefined
   const listeners = new AbortController()
   const { signal } = listeners
-  const visit = (path: string) => tracker.visit(path, !document.hidden)
+  const visit = (path: string, search = location.search) => {
+    if (!permitted()) return
+    if (tracker) tracker.visit(path, !document.hidden, search)
+    else campaign?.visit(search, false)
+  }
+  // Direct pushState/replaceState calls bypass VitePress. Observe only same-path
+  // query changes here, leaving page transitions to the existing route watcher.
+  const navigation = (window as Window & { navigation?: EventTarget }).navigation
+  if (campaign) navigation?.addEventListener('currententrychange', event => {
+    const from = (event as Event & { from?: { url?: string } }).from?.url
+    if (!from || !permitted()) return
+    const previous = new URL(from)
+    if (previous.pathname === location.pathname && previous.search !== location.search) {
+      campaign.visit(location.search, false)
+    }
+  }, { signal })
   const click = (event: MouseEvent) => {
-    if (event.button !== (event.type === 'auxclick' ? 1 : 0)) return
-    if (event.target instanceof Element) tracker.click(event.target)
+    if (event.button !== (event.type === 'auxclick' ? 1 : 0) || !permitted()) return
+    campaign?.touch()
+    if (event.target instanceof Element) tracker?.click(event.target)
   }
   document.addEventListener('click', click, { capture: true, signal })
   document.addEventListener('auxclick', click, { capture: true, signal })
-  document.addEventListener('visibilitychange', () => tracker.visibility(!document.hidden), { signal })
-  window.addEventListener('pagehide', tracker.leave, { signal })
+  document.addEventListener('visibilitychange', () => {
+    if (!permitted()) return
+    campaign?.visibility(document.hidden)
+    tracker?.visibility(!document.hidden)
+  }, { signal })
+  window.addEventListener('pagehide', () => {
+    if (permitted()) tracker?.leave()
+  }, { signal })
   window.addEventListener('pageshow', event => {
-    if (event.persisted) visit(location.pathname)
+    if (!event.persisted || !permitted()) return
+    // A cached document may still show its original query after expiry or replacement.
+    campaign?.restore()
+    visit(location.pathname, '')
   }, { signal })
   window.addEventListener('scroll', () => {
-    tracker.scroll(window.scrollY, document.documentElement.scrollHeight - window.innerHeight)
+    if (!permitted()) return
+    if (!document.hidden) campaign?.touch(true)
+    tracker?.scroll(window.scrollY, document.documentElement.scrollHeight - window.innerHeight)
   }, { signal, passive: true })
 
   return {
-    visit,
+    visit, watchQuery: !!campaign && !navigation,
     dispose() {
       listeners.abort()
-      tracker.leave()
+      tracker?.leave()
       clearTimeout(timeout)
       pending = undefined
     }

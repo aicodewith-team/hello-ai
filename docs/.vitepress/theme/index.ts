@@ -27,7 +27,8 @@ export default {
         onMounted(() => {
             const tracker = mountAnalytics()
             if (!tracker) return
-            const stop = watch(() => route.path, tracker.visit, { immediate: true, flush: 'post' })
+            const stop = watch([() => route.path, () => tracker.watchQuery && route.query],
+                ([path]) => tracker.visit(path), { immediate: true, flush: 'post' })
             dispose = () => {
                 stop()
                 tracker.dispose()
