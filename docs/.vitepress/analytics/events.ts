@@ -16,15 +16,18 @@ const mainLinks = new Map([
 ])
 
 // Never pass text, query strings, download names or raw destinations to the SDK.
-export function linkAction(url: URL, start: boolean): Record<string, string> | undefined {
+export function linkAction(url: URL, start: boolean, sourcePath?: string): Record<string, string> | undefined {
   if (url.protocol !== 'https:' || url.username || url.password) return
   const path = url.pathname.replace(/\/$/, '')
   switch (url.host) {
     case SITE: {
       if (path.startsWith('/course-assets/')) return { element: 'download_asset' }
-      const lesson = pageInfo(url.pathname)?.lesson_id
+      // Heading anchors resolve to this lesson too. Count only a different destination.
+      const destination = pageInfo(url.pathname)
+      if (!destination || destination.page_path === sourcePath) return
+      const lesson = destination.lesson_id
       if (lesson) return { element: start ? 'start_learning' : 'open_lesson', target_lesson_id: lesson }
-      if (path === '/courses') return { element: 'open_catalog' }
+      if (destination.surface === 'hello_catalog') return { element: 'open_catalog' }
       break
     }
     case 'aicodewith.ai': {
@@ -114,7 +117,7 @@ export function createTracker(
       if (!control) return
       const action = control.matches('button.copy')
         ? { element: 'copy_code' }
-        : linkAction(new URL(control.getAttribute('href')!, document.baseURI), control.matches('.acw-learn-button'))
+        : linkAction(new URL(control.getAttribute('href')!, document.baseURI), control.matches('.acw-learn-button'), page.page_path)
       if (!action) return
       const location = control.closest('.VPSidebar') ? 'sidebar'
         : control.closest('.VPNav') ? 'nav'

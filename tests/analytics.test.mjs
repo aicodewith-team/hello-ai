@@ -85,3 +85,13 @@ test('only known actions, without URLs, text, file names, or business conversion
   assert.deepEqual(linkAction(new URL('https://hello.aicodewith.ai/courses/01/'), true),
     { element: 'start_learning', target_lesson_id: '01' })
 })
+
+test('in-page headings and same-course links do not count as opening a lesson', () => {
+  const base = 'https://hello.aicodewith.ai/courses/02/'
+  for (const href of ['#VPContent', '#第一部分', '?q=x#section', '/courses/02/index.html', '']) {
+    assert.equal(linkAction(new URL(href, base), false, '/courses/02/'), undefined)
+  }
+  assert.equal(linkAction(new URL('/courses/#group', base), false, '/courses/'), undefined)
+  assert.deepEqual(linkAction(new URL('/courses/03/#section', base), false, '/courses/02/'),
+    { element: 'open_lesson', target_lesson_id: '03' })
+})
