@@ -7,7 +7,9 @@ import contract from './short-codes.fixture.json' with { type: 'json' }
 const { A, B } = contract.videos
 const repo = resolve(import.meta.dirname, '../..')
 
-export function build(root, base, { instrument = false, campaign = true, collect = base === '/' } = {}) {
+/** @param {{ instrument?: boolean, campaign?: boolean, collect?: boolean, registry?: import('../../scripts/video/publication.mts').Registry }} [options] */
+export function build(root, base, options = {}) {
+  const { instrument = false, campaign = true, collect = base === '/' } = options
   const docs = join(repo, 'docs')
   fs.cpSync(docs, join(root, 'docs'), {
     recursive: true, mode: fs.constants.COPYFILE_FICLONE,
@@ -16,7 +18,7 @@ export function build(root, base, { instrument = false, campaign = true, collect
   fs.symlinkSync(join(repo, 'node_modules'), join(root, 'node_modules'), 'dir')
   fs.mkdirSync(join(root, 'scripts/video'), { recursive: true })
   fs.copyFileSync(join(repo, 'scripts/video/registry.mts'), join(root, 'scripts/video/registry.mts'))
-  const registry = {
+  const registry = options.registry ?? {
     version: 1, lessons: instrument ? { '02': [{ bvid: A.bvid }] } : {},
     bindings: [A, B].map(row => ({ ...row, verified: true, primary: true, active: true, lessons: ['02'] }))
   }
