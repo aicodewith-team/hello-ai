@@ -1,3 +1,5 @@
+import type { Campaign } from './campaign'
+
 export const SITE = 'hello.aicodewith.ai'
 
 export function pageInfo(path: string) {
@@ -55,7 +57,8 @@ export type TrackingEvent = {
 export function createTracker(
   emit: (event: TrackingEvent) => void,
   now = () => performance.now(),
-  uuid: () => string = () => crypto.randomUUID()
+  uuid: () => string = () => crypto.randomUUID(),
+  campaign?: Campaign
 ) {
   let page: ReturnType<typeof pageInfo>
   let viewId: string
@@ -70,7 +73,7 @@ export function createTracker(
       site: 'hello_ai', environment: 'production', event_version: 1, locale: 'zh-CN',
       page_path, page_view_id: viewId, occurred_at: Date.now(),
       $host: SITE, $pathname: page_path, $current_url: 'https://' + SITE + page_path,
-      ...(lesson_id && { lesson_id }), ...extra
+      ...(lesson_id && { lesson_id }), ...extra, ...campaign?.properties(name === 'page_left')
     } })
   }
 
@@ -92,11 +95,12 @@ export function createTracker(
 
   return {
     visibility, leave,
-    visit(path: string, visible: boolean) {
+    visit(path: string, visible: boolean, search = '') {
       const next = pageInfo(path)
-      if (page?.page_path === next?.page_path) return
-      leave()
-      if (!next) return
+      const changed = page?.page_path !== next?.page_path
+      if (changed) leave()
+      campaign?.visit(search, changed)
+      if (!changed || !next) return
       page = next
       viewId = uuid()
       duration = highest = 0
