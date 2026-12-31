@@ -5,11 +5,15 @@ import 'viewerjs/dist/viewer.min.css';
 import imageViewer from 'vitepress-plugin-image-viewer';
 import vImageViewer from 'vitepress-plugin-image-viewer/lib/vImageViewer.vue';
 import { useRoute } from 'vitepress';
-import { onMounted, onUnmounted, watch } from 'vue'
+import { h, onMounted, onUnmounted, watch } from 'vue'
 import { mountAnalytics } from '../analytics/client'
+import CourseVideos from './CourseVideos.vue'
 
 export default {
     extends: DefaultTheme,
+    Layout: () => h(DefaultTheme.Layout, null, {
+        'doc-before': () => h(CourseVideos)
+    }),
     enhanceApp({ app }) {
         // 注册全局组件（可选）
         app.component('vImageViewer', vImageViewer);
