@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "videos": {
+    "A": {
+      "bvid": "BV1362yz2E9B",
+      "code": "bili_49b1f38127127cf98e76",
+      "utm_source": "bilibili",
+      "utm_medium": "video",
+      "utm_campaign": "hello_ai_novice",
+      "utm_content": "novice_49b1f38127127cf98e76"
+    },
+    "B": {
+      "bvid": "BV1HJsb6JE7b",
+      "code": "bili_c0f55a9361916a6bd65b",
+      "utm_source": "bilibili",
+      "utm_medium": "video",
+      "utm_campaign": "hello_ai_novice",
+      "utm_content": "novice_c0f55a9361916a6bd65b"
+    },
+    "legacy": {
+      "bvid": "BV1legacy001",
+      "code": "bili_001",
+      "utm_source": "bilibili",
+      "utm_medium": "video",
+      "utm_campaign": "hello_ai_novice",
+      "utm_content": "novice_001"
+    }
+  },
+  "bindings": [
+    {
+      "bvid": "BV1legacy001",
+      "code": "old-001",
+      "utm_source": "bilibili",
+      "utm_medium": "video",
+      "utm_campaign": "hello_ai_novice",
+      "utm_content": "novice_001",
+      "verified": true,
+      "primary": false
+    },
+    {
+      "bvid": "BV1legacy001",
+      "code": "bili_001",
+      "utm_source": "bilibili",
+      "utm_medium": "video",
+      "utm_campaign": "hello_ai_novice",
+      "utm_content": "novice_001",
+      "verified": true,
+      "primary": true
+    }
+  ],
+  "cases": [
+    {
+      "name": "new A",
+      "video": "A",
+      "items": [{ "enabled": true, "notes": "hello-ai/v1/BV1362yz2E9B" }],
+      "expected": "A"
+    },
+    {
+      "name": "new B",
+      "video": "B",
+      "items": [{ "enabled": true, "notes": "hello-ai/v1/BV1HJsb6JE7b" }],
+      "expected": "B"
+    },
+    {
+      "name": "reviewed legacy without notes",
+      "video": "legacy",
+      "items": [{ "enabled": true, "notes": null }],
+      "expected": "legacy"
+    },
+    {
+      "name": "missing legacy primary, alias still present",
+      "video": "legacy",
+      "items": [{ "code": "old-001", "enabled": true, "notes": null }],
+      "expected": null
+    },
+    {
+      "name": "disabled",
+      "video": "A",
+      "items": [{ "enabled": false, "notes": "hello-ai/v1/BV1362yz2E9B" }],
+      "expected": null
+    },
+    {
+      "name": "duplicate exact matches",
+      "video": "A",
+      "items": [
+        { "enabled": true, "notes": "hello-ai/v1/BV1362yz2E9B" },
+        { "enabled": true, "notes": "hello-ai/v1/BV1362yz2E9B" }
+      ],
+      "expected": null
+    },
+    {
+      "name": "near match only",
+      "video": "A",
+      "items": [{ "code": "bili_49b1f38127127cf98e76x", "enabled": true, "notes": "hello-ai/v1/BV1362yz2E9B" }],
+      "expected": null
+    },
+    {
+      "name": "near match before exact match",
+      "video": "A",
+      "items": [
+        { "code": "bili_49b1f38127127cf98e76x", "enabled": true, "notes": null },
+        { "enabled": true, "notes": "hello-ai/v1/BV1362yz2E9B" }
+      ],
+      "expected": "A"
+    },
+    {
+      "name": "A code with B content",
+      "video": "A",
+      "items": [{ "enabled": true, "notes": "hello-ai/v1/BV1362yz2E9B", "utm_content": "novice_c0f55a9361916a6bd65b" }],
+      "expected": null
+    },
+    {
+      "name": "wrong BV",
+      "video": "A",
+      "items": [{ "enabled": true, "notes": "hello-ai/v1/BV1HJsb6JE7b" }],
+      "expected": null
+    },
+    {
+      "name": "forged attribution without an enabled row",
+      "video": "A",
+      "items": [],
+      "attribution": {
+        "utm_source": "bilibili",
+        "utm_medium": "video",
+        "utm_campaign": "hello_ai_novice",
+        "utm_content": "novice_49b1f38127127cf98e76"
+      },
+      "expected": null
+    }
+  ]
+}
