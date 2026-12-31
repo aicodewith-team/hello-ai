@@ -9,6 +9,14 @@ import { fileURLToPath } from 'node:url'
 const isEdgeOne = process.env.EDGEONE === '1'
 const baseConfig = isEdgeOne ? '/' : '/hello-ai/'
 
+// Public browser project token shared with aicodewith.ai. Never pass a personal API key.
+const projectKey = process.env.VITE_HELLO_POSTHOG_KEY ?? 'phc_VrvPJQlfmVMO0hm8fK4e1fmbXoMMKKY5dZUa9iC7rYw'
+const apiHost = process.env.VITE_HELLO_POSTHOG_HOST ?? 'https://us.i.posthog.com'
+const analyticsEnabled = isEdgeOne && (process.env.VITE_HELLO_POSTHOG_ENABLED ?? 'true') === 'true'
+if (analyticsEnabled && (!/^phc_[a-zA-Z0-9_]{20,100}$/.test(projectKey) ||
+    !['https://us.i.posthog.com', '/ingest'].includes(apiHost))) {
+  throw new Error('Invalid public PostHog project token or ingestion host for hello-ai')
+}
 
 // Source Markdown uses relative paths so images and downloads work on GitHub.
 // VitePress serves public files from the site root; attachments are downloads.
@@ -41,6 +49,11 @@ export default defineConfig({
   title: "AI新手村",
   description: "48 门 AI 入门课，从真实场景开始动手实践",
   base: baseConfig,
+  vite: {
+    define: {
+      __HELLO_ANALYTICS__: JSON.stringify(analyticsEnabled ? { projectKey, apiHost } : null)
+    }
+  },
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: `${baseConfig}favicon.svg` }]
   ],

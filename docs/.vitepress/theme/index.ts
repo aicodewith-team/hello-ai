@@ -5,6 +5,9 @@ import 'viewerjs/dist/viewer.min.css';
 import imageViewer from 'vitepress-plugin-image-viewer';
 import vImageViewer from 'vitepress-plugin-image-viewer/lib/vImageViewer.vue';
 import { useRoute } from 'vitepress';
+import { onMounted, onUnmounted, watch } from 'vue'
+import { mountAnalytics } from '../analytics/client'
+
 export default {
     extends: DefaultTheme,
     enhanceApp({ app }) {
@@ -15,5 +18,17 @@ export default {
         const route = useRoute();
         // 启用插件
         imageViewer(route);
+
+        let dispose: (() => void) | undefined
+        onMounted(() => {
+            const tracker = mountAnalytics()
+            if (!tracker) return
+            const stop = watch(() => route.path, tracker.visit, { immediate: true, flush: 'post' })
+            dispose = () => {
+                stop()
+                tracker.dispose()
+            }
+        })
+        onUnmounted(() => dispose?.())
     }
 } satisfies Theme

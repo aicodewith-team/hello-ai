@@ -81,3 +81,24 @@ docker service logs --tail 80 "$SERVICE"
 复制下面这段到能读取仓库的助手。若客户端没有自动发现 Skill，直接让它读取指定文件。
 
 > 请按 .agents/skills/hello-ai-ops/SKILL.md 排查 hello.aicodewith.ai。目标提交为 ___，现象和发生时间为 ___。只读核对发布链和线上结果，报告首个失败点、证据、最小修复和回滚方式。无法访问的环节请明确标注，先不要改动。
+
+## 新手村 PostHog 埋点
+
+只有 `EDGEONE=1` 的生产构建在 `https://hello.aicodewith.ai` 上运行时才会加载 SDK。开发服务器、其他预览域名、GitHub Pages、浏览器开启 DNT 或 GPC 时不采集。本站使用独立的本地匿名标识，不跨站合并用户，不请求短码接口，不改写链接。
+
+- 复用主站公开的浏览器项目令牌，默认直连 `https://us.i.posthog.com`。主站的 `/ingest` 是相对路径，新手村没有自动继承该代理。
+- 暂停采集时，在构建环境设置 `VITE_HELLO_POSTHOG_ENABLED=false`，重新构建部署。可用 `VITE_HELLO_POSTHOG_KEY` 覆盖公开项目令牌。不要放个人 API Key 或管理凭据。仅在本站部署并验证同源代理后，才将 `VITE_HELLO_POSTHOG_HOST` 设为 `/ingest`。
+- 使用 Node 24 运行 `npm ci`、`npm run test:analytics`、`npm run docs:build` 和 `EDGEONE=1 npm run docs:build`。两个构建会依次覆盖同一份 dist。上线前检查隐私告知及采集许可要求，确认正式访客网络能访问采集域名。
+
+### 发布后核验
+
+在普通浏览器打开首页，点开始学习，再从侧栏进入 02 课，滚动并点击配置教程。打开 [PostHog Activity](https://us.posthog.com/project/277915/activity/events)，筛选事件属性 `site = hello_ai` 和测试时间。用 `lesson_id = 02` 筛选第 02 课。首页与目录没有课号。每次浏览用 `page_view_id` 关联。
+
+| 事件 | 核验方法 |
+| --- | --- |
+| `$pageview` | 首页、01 和 02 各一条，页内锚点不重复，路径无查询串和片段 |
+| `page_left` | 切课或离开时归给旧页，`active_ms` 扣除隐藏时间，浏览器强制关闭可能丢失 |
+| `scroll_depth` | `percent` 按 25、50、75、100 记录本次到达的新最高档位 |
+| `ui_clicked` | `element` 区分 `open_setup_guide`、`open_api_keys`、`copy_code` 等，点击不证明复制、注册、建钥或支付成功 |
+
+未见数据时先核对构建版本、域名和隐私设置，再检查请求是否被浏览器或网络拦截。不要为排障关闭访客隐私保护。以 Activity 中能检索到预期事件作为入库依据。
