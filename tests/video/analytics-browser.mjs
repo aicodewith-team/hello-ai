@@ -11,10 +11,11 @@ const storageKey = 'acw_hello_campaign_v1'
 export const base = process.env.EDGEONE === '1' ? '/' : '/hello-ai/'
 
 function decode(buffer) {
-  if (buffer[0] === 31) return JSON.parse(gunzipSync(buffer))
+  if (buffer[0] === 31) return JSON.parse(gunzipSync(buffer).toString())
   const text = buffer.toString()
   if (!text.startsWith('data=')) return JSON.parse(text)
   const data = new URLSearchParams(text).get('data')
+  assert.ok(data)
   return JSON.parse(data.startsWith('{') ? data : Buffer.from(data, 'base64').toString())
 }
 
@@ -70,7 +71,7 @@ export async function browser(t, dist, options = {}) {
     }
     if (denied) Object.defineProperty(window, 'sessionStorage', { get() { throw Error('denied') } })
     Object.defineProperty(navigator, 'clipboard', {
-      value: { async writeText(text) { window.copiedMarker = text.includes('private-marker') } }
+      value: { async writeText(text) { Reflect.set(window, 'copiedMarker', text.includes('private-marker')) } }
     })
   }, { privacy: options.privacy, denied: options.denied, key: storageKey, seed: options.seed })
 
@@ -125,15 +126,17 @@ export async function browser(t, dist, options = {}) {
   }
   async function open(path, search = '') {
     await page.goto(origin + base + path + search)
-    await page.waitForFunction(() => !!document.querySelector('#app').__vue_app__)
+    await page.waitForFunction(() => !!Reflect.get(document.querySelector('#app') ?? {}, '__vue_app__'))
     assert.ok(await page.locator(path ? '.vp-doc h1' : '.acw-learn-button').first().isVisible(), path)
   }
   async function hop(locator, expected) {
     const [tab] = await Promise.all([context.waitForEvent('page'), locator.click()])
     await tab.waitForLoadState('domcontentloaded')
     assert.ok(tab.url() === expected, 'first hop URL including fragment')
-    assert.ok(hops.length === 1 && hops.pop() === expected.split('#')[0], 'one exact first request')
+    const request = hops.shift()
+    assert.ok(!hops.length && request === expected.split('#')[0], 'one exact first request')
     await tab.close()
+    return new URL(request)
   }
   return { page, open, events, expectCount, stats, packets, hop,
     stored: () => page.evaluate(k => sessionStorage.getItem(k), storageKey) }
