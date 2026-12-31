@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import { existsSync } from 'node:fs'
 import { createTracker, linkAction, pageInfo } from '../docs/.vitepress/analytics/events.ts'
 import { createCampaign } from '../docs/.vitepress/analytics/campaign.ts'
+import { campaignLink } from '../docs/.vitepress/analytics/links.ts'
 import contract from './video/short-codes.fixture.json' with { type: 'json' }
 
 function session() {
@@ -286,4 +287,57 @@ test('new activity cannot extend the previous entry after a switch or revive it 
   source.restore()
   source.visit('', true)
   assert.equal(source.current(), undefined)
+})
+
+test('both deployment bases allow only home, catalog and known lessons, without copying entry data', () => {
+  for (const base of ['/', '/hello-ai/']) {
+    const origin = 'https://hello.aicodewith.ai'
+    const from = origin + base + 'courses/02/' + query
+    const paths = ['', 'courses/', ...Array.from({ length: 48 }, (_, i) =>
+      'courses/' + String(i + 1).padStart(2, '0') + '/')]
+    for (const path of [...paths.map(p => base + p), '../01/', './index.html', origin + base + 'courses/']) {
+      const result = campaignLink(path, from, base, A.code)
+      assert.equal(result.internal, true)
+      assert.equal(result.href, path + '?s=' + A.code)
+    }
+    for (const path of ['#title', ' #VPContent', '', '../00/', '../49/', '../02index.html', '../02/private',
+      base + 'course-assets/02/source-01.pptx', base + 'logo.png', base + 'redirect', base + 'index.html/']) {
+      assert.equal(campaignLink(path, from, base, A.code), undefined, path)
+    }
+    const outside = base === '/' ? '/hello-ai/courses/02/' : '/courses/02/'
+    assert.equal(campaignLink(outside, from, base, A.code), undefined)
+  }
+})
+
+test('only audited HTTPS destinations get a code and author query bytes and fragments survive', () => {
+  const from = 'https://hello.aicodewith.ai/' + query
+  const main = 'https://aicodewith.ai/zh'
+  const docs = 'https://docs.aicodewith.ai/zh/docs'
+  for (const path of [
+    ...['', '/models', '/contact', '/dashboard/api-keys', '/dashboard/usage-records', '/ai-image',
+      '/ai-video', '/integrations/workbuddy'].map(p => main + p),
+    ...['', '/WorkBuddy-AI', '/cc-switch', '/claude-app', '/claude-code-cli', '/codex-app',
+      '/deepseekharness', '/developer-chat-completions', '/gemini-cli', '/mcp', '/trae'].map(p => docs + p)
+  ]) {
+    const business = '?tab=all&x=a%20b~&x=two?'
+    const hash = '#price?x=#part'
+    assert.equal(campaignLink(path + business + hash, from, '/', A.code).href,
+      path + business + '&s=' + A.code + hash)
+    assert.equal(campaignLink(path + '?#', from, '/', B.code).href, path + '?s=' + B.code + '#')
+  }
+  for (const path of [main, docs, '/courses/01/']) {
+    for (const conflict of ['s=', 's=author&s=other', '%73=other', 'utm_source=x', 'utm_custom',
+      'q=x&UTM_id=y', 'u%74m_medium=']) {
+      assert.equal(campaignLink(path + '?' + conflict + '#price', from, '/', A.code), undefined)
+    }
+  }
+  for (const href of [
+    'http://aicodewith.ai/zh', 'https://aicodewith.ai:444/zh', 'https://aicodewith.ai.example.org/zh',
+    'https://example.org@aicodewith.ai/zh', 'https://a:b@aicodewith.ai/zh', 'https://@aicodewith.ai/zh',
+    'https://aicodewith.ai@outside.invalid/zh', 'https://aicodewith.com/zh', 'https://www.workbuddy.cn/',
+    'https://www.bilibili.com/video/' + B.bvid + '/?p=11', 'https://aicodewith.ai/en/models',
+    main + '/models/', main + '/models%2fother', main + '/login', main + '/redirect?to=x',
+    docs + '/WorkBuddy-AI/redirect', docs + '/workbuddy-ai', docs + '/unknown', docs + '/setup.pdf',
+    'https://[bad', 'mailto:item@example.invalid', 'javascript:void(0)', 'data:text/plain,value'
+  ]) assert.equal(campaignLink(href, from, '/', A.code), undefined, href)
 })
